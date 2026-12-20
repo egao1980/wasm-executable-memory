@@ -68,29 +68,13 @@
    "fixtures/wasm-loop-reuse/cl-repo.lock",
    "cfd48d4ca08e1ab0b6a96eb0a62d54d2220daad3007436c0ca346ab7f3488344"
   ],
-  "client.lisp": [
-   "@pipelines/embeddings/client.lisp",
-   "a2e08b9e7174ae5f6883dd2899f1ab680c0ca878640b65309194f4894be7a060"
-  ],
-  "compile.lisp": [
-   "@pipelines/loops/compile.lisp",
-   "9c24c0be813cb4e5b95f0dd823ce6f98bc10c6701046f8f0df0daaae769e5a15"
-  ],
   "controls.txt": [
    "fixtures/wasm-loop-reuse/controls.txt",
    "b8a3f5b20a2a2b872ad0e09ac35f48d5a08986ef3dbccb30ea19c9bb50693d21"
   ],
-  "corpus.lisp": [
-   "@pipelines/loops/corpus.lisp",
-   "ae7492804d1a7ebebb675ad1648393221643b49692b0988bac0f1302b1e2f10e"
-  ],
   "demo.html": [
    "fixtures/wasm-loop-reuse/demo.html",
    "ca0b6ef8b903f6af364286c6c943b9caeb221262ba3a948f1e55eca8dcdb30be"
-  ],
-  "embed.lisp": [
-   "@pipelines/loops/embed.lisp",
-   "21a095e3a8f6858ec870045da70a42fc6a4b410e97c903788d71ee789b5706cc"
   ],
   "holdout.mjs": [
    "fixtures/wasm-loop-reuse/holdout.mjs",
@@ -132,33 +116,13 @@
    "fixtures/wasm-loop-reuse/notices/rgb2rgb_template.c.notice",
    "4a7a7bddb59e3077a237f90c3227562cddc53f95a6b0daa10b184c4f985c0a2d"
   ],
-  "profile.lisp": [
-   "@pipelines/loops/profile.lisp",
-   "78ce7fee5c60b39b6fc8a334ae82f1913b842fb9ad9462135f5ca0086139dd4d"
-  ],
-  "rank.lisp": [
-   "@pipelines/loops/rank.lisp",
-   "eace0c122226343a46b465073a49dec295f4c0a7a1823172a31b5a93b0b54a5f"
-  ],
   "run.lisp": [
    "fixtures/wasm-loop-reuse/run.lisp",
-   "f5e0d380bde63b7ba3b1656788c875f854f90461a9ba5edaae06d2efa70ce964"
-  ],
-  "runner.lisp": [
-   "@pipelines/loops/runner.lisp",
-   "14f0fca94cfc80b6ec832ef8b8b635a7389cbbce8903c328d42f94a779c9c380"
+   "1b0ffa539e35e60ef5e92ba48a98097506ef393c8539bbc060492b7d87a1179e"
   ],
   "sources.txt": [
    "fixtures/wasm-loop-reuse/sources.txt",
    "3643ae9deebe3f6f54b68a562b0ea4ac923129225d601fe6c2ad49ea02336831"
-  ],
-  "summary.lisp": [
-   "@pipelines/loops/summary.lisp",
-   "4423389b9ee81c7ef28b6dfc970bdea5d1c8b11bf019a6e1b169fb1850b1d210"
-  ],
-  "transplant.lisp": [
-   "@pipelines/loops/transplant.lisp",
-   "c9e965afa93baa472a3c71683d4c8b3315b919b5d5dc4717deddb789fb65d789"
   ],
   "vectors/effects-0000.sexp": [
    "fixtures/wasm-loop-reuse/vectors/effects-0000.sexp",
@@ -823,6 +787,50 @@
   "wasm-retrieval-run.asd": [
    "fixtures/wasm-loop-reuse/wasm-retrieval-run.asd",
    "76b195c1bc5d89fd0ece53d14e5d36b26ade17f2aeaf425803e2154f0cd03763"
+  ],
+  "pipeline.lisp": [
+   "@pipeline.lisp",
+   "cd52715d388f4ee690947a56bd35f19d7d7a82d01252a699221873e0595fd3c3"
+  ],
+  "api/loops.lisp": [
+   "@api/loops.lisp",
+   "1a96c1c04b1a6b58b3413530b293a2e9dedad0781e49236c6ff801b0d3203f9f"
+  ],
+  "pipelines/embeddings/client.lisp": [
+   "@pipelines/embeddings/client.lisp",
+   "97edd6c8b045a37912c29d08e18b8657aa87f624a614add10fb695f2a3f91c0e"
+  ],
+  "pipelines/loops/corpus.lisp": [
+   "@pipelines/loops/corpus.lisp",
+   "a5500736cc7973fd987482e9cd32a20ff187c65cc8c3e56b029200d4165429d0"
+  ],
+  "pipelines/loops/compile.lisp": [
+   "@pipelines/loops/compile.lisp",
+   "685646a7d815550747aa47e6d26e8aff2d9c5a6161e1794b16a35e6adf0b29c8"
+  ],
+  "pipelines/loops/transplant.lisp": [
+   "@pipelines/loops/transplant.lisp",
+   "cd4055ba58e18edb34b4421fea141bb43d5c8388605dd0eb941f4b6d77150497"
+  ],
+  "pipelines/loops/embed.lisp": [
+   "@pipelines/loops/embed.lisp",
+   "805c8dbfdf1b99fa9f03d1ce0314160707f14892120089a197cf7aefa3d75809"
+  ],
+  "pipelines/loops/profile.lisp": [
+   "@pipelines/loops/profile.lisp",
+   "7f36b2d763723209f5bf885d795c9d420140755f8995b1513badfc41ee53b7d2"
+  ],
+  "pipelines/loops/rank.lisp": [
+   "@pipelines/loops/rank.lisp",
+   "b672786114506240d0747c041805b949049cd91704ce4b24166893b5e2e85655"
+  ],
+  "pipelines/loops/summary.lisp": [
+   "@pipelines/loops/summary.lisp",
+   "66d20f155a1309dc9df297ab98835649b8595c7b40344a89ec3988e039dc47a2"
+  ],
+  "pipelines/loops/runner.lisp": [
+   "@pipelines/loops/runner.lisp",
+   "c5ac0eb4232451e590dd9a85cce08eb1710f39f230c7bc8160aa573125b2409f"
   ]
  },
  "expected": {

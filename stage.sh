@@ -14,4 +14,4 @@ if [ -n "$paths" ] && [ -z "${CL_SOURCE_REGISTRY-}" ]; then export CL_SOURCE_REG
 
 set -o pipefail
 export CROSS_STAGE="$1"
-awk '/^```lisp$/ {on=1; next} /^```$/ {on=0; next} on {print}' COMPILER.md verification/tools/pipelines/active/am-decode.md PLANNER.md | sbcl --script /dev/stdin
+awk '/^```lisp$/ {on=1; next} /^```$/ {on=0; next} on {print}' COMPILER.md PLANNER.md | sbcl --script /dev/stdin

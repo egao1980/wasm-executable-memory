@@ -719,8 +719,8 @@
    "d254b5ebede5bb83bcb17da4afbdc26491f8f23d2af16990506e3deb011c5e92"
   ],
   "ANALYZER.md": [
-   "fixtures/procedures/ANALYZER.in.md",
-   "db9c349c86e1fb19e8cedc91b501ce21c30a03cffb05b9539b5a7b427dbcc2ed"
+   "drivers/procedures/ANALYZER.md",
+   "e8bd2079ab373819e5f9a0f483f90ee0207644856f33fe6eeebee0de392753bb"
   ],
   "README.md": [
    "fixtures/procedures/README.md",
@@ -1093,6 +1093,66 @@
   "workloads.mjs": [
    "fixtures/procedures/workloads.mjs",
    "4b9d343686b3dc987102da40b2ded91f0a54309814f4815b7481b686a7271905"
+  ],
+  "pipeline.lisp": [
+   "@pipeline.lisp",
+   "cd52715d388f4ee690947a56bd35f19d7d7a82d01252a699221873e0595fd3c3"
+  ],
+  "api/procedures.lisp": [
+   "@api/procedures.lisp",
+   "e9255438486940b13238e4c9abf32adef85f25443e5b21c6e1479fdbdbce9afe"
+  ],
+  "pipelines/resize/fields-of.lisp": [
+   "@pipelines/resize/fields-of.lisp",
+   "a9f3fdc649a98a354682c5b38fa2541b4afda3fa3e3db594f5a95a7f752bbda1"
+  ],
+  "pipelines/blind/emit-module.lisp": [
+   "@pipelines/blind/emit-module.lisp",
+   "8c3ef57b2f0f144bb48e06bce870b534c398a5028ec5a0261856d676cc9a5101"
+  ],
+  "pipelines/heldout/anon-scan.lisp": [
+   "@pipelines/heldout/anon-scan.lisp",
+   "b9d80868d53f6aaa3de908f2d578ed1cc44b25fb9ca41293db412ef32c30bf5a"
+  ],
+  "pipelines/heldout/mod-fields.lisp": [
+   "@pipelines/heldout/mod-fields.lisp",
+   "32e5d0aae2372981f12d278a7e0780bedf6ab3129142dce082a5b54207aec502"
+  ],
+  "pipelines/procedures/occ.lisp": [
+   "@pipelines/procedures/occ.lisp",
+   "8a1726aef0204ea42410131ebd1b74151dfa6d0f1e18086d643defcbfeffe8cf"
+  ],
+  "pipelines/procedures/curve-panel.lisp": [
+   "@pipelines/procedures/curve-panel.lisp",
+   "8acf3ccab90650c9bc2150c272c74c33d0d29d7c2f2f8b85b6edfbc2d1c080df"
+  ],
+  "pipelines/procedures/mem-attr.lisp": [
+   "@pipelines/procedures/mem-attr.lisp",
+   "51162ff1c333c398f29e06ed6a217c3e33e5a8079aed29d00b540c0ab10ed630"
+  ],
+  "pipelines/procedures/p-type.lisp": [
+   "@pipelines/procedures/p-type.lisp",
+   "29e0c4a9ba052824f96cd72cb1b2ba22338859ca5092efcc7c126b42bb65c949"
+  ],
+  "pipelines/procedures/p-row.lisp": [
+   "@pipelines/procedures/p-row.lisp",
+   "8af45805b1f03ee90531afd254ffa546cab93ea6322737e6fee332ab294987f2"
+  ],
+  "pipelines/procedures/p-gather.lisp": [
+   "@pipelines/procedures/p-gather.lisp",
+   "7f59223a3e248eb733c4dc9e9f0a18edd95277d13cfd7ae275b49d47be37d399"
+  ],
+  "pipelines/procedures/p-provider.lisp": [
+   "@pipelines/procedures/p-provider.lisp",
+   "0b47e99a32e31ed70bc04dd3896ae8306109662ff3d63b5dc1c3334a97942591"
+  ],
+  "pipelines/procedures/p-load.lisp": [
+   "@pipelines/procedures/p-load.lisp",
+   "aa999a19bae2d7d05abd5ca7e0f19e79c451a962a4e6e702c24d626a8055fcb1"
+  ],
+  "pipelines/procedures/p-instrument.lisp": [
+   "@pipelines/procedures/p-instrument.lisp",
+   "75a26bba6b8b8193d5dd98694cd55c88d2b923208dd995a978d5231572d23688"
   ]
  },
  "expected": {

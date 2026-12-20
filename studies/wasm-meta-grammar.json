@@ -31,11 +31,11 @@
  "files": {
   "README.md": [
    "fixtures/wasm-meta-grammar/README.md",
-   "1d89d3afc4228908e572697f1800e34513b4d6a505a476a8b556ebaa75b291cc"
+   "d73d8bf2a1ab1c39fabdc802920eb16d08dbf6900acc7b8093ca2504b3fa3ea2"
   ],
   "README.ru.md": [
    "fixtures/wasm-meta-grammar/README.ru.md",
-   "df04de22f62f29da64c2d73f75c8570ada90c98bad37c1b0f3b34a35acd09f7e"
+   "54a9627660a0e6a84294cd6e52f8a2a465cdf02de544c6dbb4f3fec74c612e4d"
   ],
   "SHA256SUMS": [
    "fixtures/wasm-meta-grammar/SHA256SUMS",
@@ -2061,10 +2061,6 @@
    "fixtures/wasm-recursive-abi/bank/zigsmall-z083.wasm",
    "9d6614084230b1e39ce2d6a82f36e6e99d21982639a9ad26a4368e165828a50d"
   ],
-  "base.lisp": [
-   "@pipelines/abi/base.lisp",
-   "e34927ffab1fa25744a6254b64e8f89e8bba07b04d8c9b4cae11efdd1ef9359a"
-  ],
   "build/apple0.wasm": [
    "fixtures/wasm-loop-reuse/build/apple0.wasm",
    "521734caaee65b65c912149852cee3a91ceeeea83007b8aefab226b73cbbd688"
@@ -2097,10 +2093,6 @@
    "fixtures/wasm-meta-grammar/cl-repo.lock",
    "cfd48d4ca08e1ab0b6a96eb0a62d54d2220daad3007436c0ca346ab7f3488344"
   ],
-  "collect.lisp": [
-   "@pipelines/meta/collect.lisp",
-   "c7e0fba180db961dfe56594bf20c92e627dc3b8d6295cc1fa5551186579f5978"
-  ],
   "controls.txt": [
    "fixtures/wasm-loop-reuse/controls.txt",
    "b8a3f5b20a2a2b872ad0e09ac35f48d5a08986ef3dbccb30ea19c9bb50693d21"
@@ -2109,29 +2101,9 @@
    "fixtures/wasm-meta-grammar/demo.html",
    "d1870f8a6d8a6c0aedb48b50a830eb9303906cb0727d704ef7033aaedfa0fb8c"
   ],
-  "emit.lisp": [
-   "@pipelines/meta/emit.lisp",
-   "db9bcfea2f82477f7518a6aa638dca6b63be52887642afd4b31ad1d4c145dee7"
-  ],
-  "factor.lisp": [
-   "@pipelines/meta/factor.lisp",
-   "0e7dc0f7fdb4c060985dfa0d892792d78b7fd6e52bb96ece24ef6909f9a9e6c2"
-  ],
-  "induce.lisp": [
-   "@pipelines/meta/induce.lisp",
-   "2c715ee68537ed269d82610b67e2ec97fef7bc70ce4014ec42f3c394ff6015a9"
-  ],
   "manifest.csv": [
    "fixtures/wasm-loop-reuse/manifest.csv",
    "d794dafc1dbf83b3c51792420219e7b98368d9392881251d83bcad01e2225ddf"
-  ],
-  "match.lisp": [
-   "@pipelines/meta/match.lisp",
-   "8a5aad4c3eb0f13e06821ac1c70a5260314c94039bb7c196261fdb6cca2d8f17"
-  ],
-  "meter.lisp": [
-   "@pipelines/meta/meter.lisp",
-   "f2ed9134c6edba6d24717c15c78d0ba5984346702e30ba4b87a5f1688de43194"
   ],
   "notices/FFmpeg-LGPL-2.1": [
    "fixtures/wasm-loop-reuse/notices/FFmpeg-LGPL-2.1",
@@ -2165,13 +2137,9 @@
    "fixtures/wasm-loop-reuse/notices/rgb2rgb_template.c.notice",
    "4a7a7bddb59e3077a237f90c3227562cddc53f95a6b0daa10b184c4f985c0a2d"
   ],
-  "observations.lisp": [
-   "@pipelines/meta/observations.lisp",
-   "56cc8159d0f06c9ffdcb3fe5283edf63a808d09d970f08c52218f932515a2836"
-  ],
   "run.lisp": [
    "fixtures/wasm-meta-grammar/run.lisp",
-   "f5505f0a7f0068670b9f082d1c79498ca91b915259e43c502e621e55759a9db8"
+   "cd94fc8ff249fc836cce76d5cd3f594fe2fc9a5520d8ba2a9071b987b84fe9fd"
   ],
   "scoring/extra-controls/s000.wasm": [
    "fixtures/wasm-recursive-abi/extra-controls/s000.wasm",
@@ -5209,10 +5177,6 @@
    "fixtures/wasm-meta-grammar/scoring/summary.csv",
    "343c99ec90168dc85b39be4a195c4e7a8bd42274c819b41b89032b5447c6a5c0"
   ],
-  "search.lisp": [
-   "@pipelines/meta/search.lisp",
-   "e6727c3c9e494868a4845ec7540f68d25c2dfa33fc9d6321d3dfbadebade89ed"
-  ],
   "sources.txt": [
    "fixtures/wasm-loop-reuse/sources.txt",
    "3643ae9deebe3f6f54b68a562b0ea4ac923129225d601fe6c2ad49ea02336831"
@@ -6396,6 +6360,50 @@
   "wasm-retrieval-run.asd": [
    "fixtures/wasm-meta-grammar/wasm-retrieval-run.asd",
    "76b195c1bc5d89fd0ece53d14e5d36b26ade17f2aeaf425803e2154f0cd03763"
+  ],
+  "pipeline.lisp": [
+   "@pipeline.lisp",
+   "cd52715d388f4ee690947a56bd35f19d7d7a82d01252a699221873e0595fd3c3"
+  ],
+  "api/meta.lisp": [
+   "@api/meta.lisp",
+   "d65f677ad314e614308a573290c24a08b3e6bf880cd0519baa7526744aca20be"
+  ],
+  "pipelines/abi/base.lisp": [
+   "@pipelines/abi/base.lisp",
+   "bb9eb0f22c23be534bd52528fa663d44165bc330898040acc4bde49769134446"
+  ],
+  "pipelines/meta/meter.lisp": [
+   "@pipelines/meta/meter.lisp",
+   "3f8c056e57f8b97b12320e20effd0f48751bc1bff805be61d3a6066ff96d9697"
+  ],
+  "pipelines/meta/observations.lisp": [
+   "@pipelines/meta/observations.lisp",
+   "07f14afc1f7fbd866b85396de7ad880f205f8e9a89301a8d5825847573ff9ec5"
+  ],
+  "pipelines/meta/collect.lisp": [
+   "@pipelines/meta/collect.lisp",
+   "211af095cbd578f4b91fa6075b3b0483f15f310ca31148ff0514273b2e0d8236"
+  ],
+  "pipelines/meta/induce.lisp": [
+   "@pipelines/meta/induce.lisp",
+   "cec55f7543d9b8e018e7bdabf2389ab5a0546409fa5461b8c5d146e50ef37fcc"
+  ],
+  "pipelines/meta/emit.lisp": [
+   "@pipelines/meta/emit.lisp",
+   "d73a29d7babb21791ebf346fefd0e5cb850d00be5e5df2b5008c59c8a7c863c8"
+  ],
+  "pipelines/meta/factor.lisp": [
+   "@pipelines/meta/factor.lisp",
+   "fbe38170820bf229fa4f4b3517fcfec263773f7274ebfe471c223050a5d1b4b9"
+  ],
+  "pipelines/meta/match.lisp": [
+   "@pipelines/meta/match.lisp",
+   "78dca5611980d473b9f8d283fac4a9aac7c036262058031376edf3f38d2639c4"
+  ],
+  "pipelines/meta/search.lisp": [
+   "@pipelines/meta/search.lisp",
+   "b8c3132fd1ed1b67f05da211632a5f7532cae94d8f493386fe20ae82a93202d8"
   ]
  },
  "expected": {

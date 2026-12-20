@@ -26,11 +26,11 @@
  "files": {
   "README.md": [
    "fixtures/wasm-recursive-abi/README.md",
-   "de86d3c2b8a8bafc7156defa4641c318b6202c4baadeb3dfa7f803d3b20053fb"
+   "c5637eae2a1c3da929e48f8777f51dbdb195aa0e8e891f407fd84d51bb45fa6a"
   ],
   "README.ru.md": [
    "fixtures/wasm-recursive-abi/README.ru.md",
-   "1b157a5a68306bcd9806cb7e787773b1038e7504dec8173d110f947ec99d20b4"
+   "2aed2849210db9e6e3dc7e77a2622eb4ffa5d28f91bf6366c2b2e23f40231c99"
   ],
   "SHA256SUMS": [
    "fixtures/wasm-recursive-abi/SHA256SUMS",
@@ -39,10 +39,6 @@
   "alternatives.txt": [
    "fixtures/wasm-loop-reuse/alternatives.txt",
    "8f92af4e778e91ae740841734fba1dd59f22100213d9a373909b13c809735278"
-  ],
-  "base.lisp": [
-   "@pipelines/abi/base.lisp",
-   "e34927ffab1fa25744a6254b64e8f89e8bba07b04d8c9b4cae11efdd1ef9359a"
   ],
   "build/apple0.wasm": [
    "fixtures/wasm-loop-reuse/build/apple0.wasm",
@@ -74,7 +70,7 @@
   ],
   "challenge.lisp": [
    "fixtures/wasm-recursive-abi/challenge.lisp",
-   "8678d0e1d22102780ba98206fda4426db02845a41b55503ae0fec6825a42203e"
+   "5c5fb2a63d5f4cf02541c3074df101c406274f7f9ad937e2bf3d7a679dbf4c8a"
   ],
   "cl-repo.lock": [
    "fixtures/wasm-recursive-abi/cl-repo.lock",
@@ -87,14 +83,6 @@
   "demo.html": [
    "fixtures/wasm-recursive-abi/demo.html",
    "5195ff79162d40f48da5fb39075046b6f9c17bddc65f55934b6782c4b0380f75"
-  ],
-  "discovery.lisp": [
-   "@pipelines/abi/discovery.lisp",
-   "afddd4624e3cc866cf3c97c8143d66c7fd158df2a3a436a7b8d30cd11cf155c2"
-  ],
-  "emit.lisp": [
-   "@pipelines/recursive-abi/emit.lisp",
-   "fb60370af42ab5630b7f57de26f42fb045ed564960eb2aa2f4b9faa0ca08bca7"
   ],
   "manifest.csv": [
    "fixtures/wasm-loop-reuse/manifest.csv",
@@ -132,41 +120,17 @@
    "fixtures/wasm-loop-reuse/notices/rgb2rgb_template.c.notice",
    "4a7a7bddb59e3077a237f90c3227562cddc53f95a6b0daa10b184c4f985c0a2d"
   ],
-  "observe.lisp": [
-   "@pipelines/recursive-abi/observe.lisp",
-   "0d85a103b714f5db453075a62ace46f3d6f79edf7194ac9261259670e9c95658"
-  ],
   "previous.csv": [
    "fixtures/wasm-recursive-abi/previous.csv",
    "a2bafc5df6bbbbadf64eefb9fb8b36da378c3fea232ab274c01588f095a2dba0"
   ],
-  "profiles.lisp": [
-   "@pipelines/abi/profiles.lisp",
-   "c5b8aa101d2d65db4f78ea78604ea8352ffecc7748b28252ec0ad3b0aefaa20f"
-  ],
-  "rules.lisp": [
-   "@pipelines/recursive-abi/rules.lisp",
-   "1f694f0f1c9b0ba124d722c912856600357015df6803a7ed75746a0838a050fe"
-  ],
   "run.lisp": [
    "fixtures/wasm-recursive-abi/run.lisp",
-   "2833b7fe1880fcd771e8504fa565d984f3dee4de8af24c9cf27060cd1bb90c33"
-  ],
-  "search.lisp": [
-   "@pipelines/recursive-abi/search.lisp",
-   "4446be0ca7297d5135b6149faa7cafe252d0abbf7ed10b76a98bd57bb81dde43"
-  ],
-  "solve.lisp": [
-   "@pipelines/abi/solve.lisp",
-   "ba68c1f29244e8e656a477f2e7c33022e05762c37775b6f98fa4c3661ffe22f0"
+   "6e88d93e8938a9213f9da95f33b35cee04d9660f4c1ea0ede14e3593391d6ca7"
   ],
   "sources.txt": [
    "fixtures/wasm-loop-reuse/sources.txt",
    "3643ae9deebe3f6f54b68a562b0ea4ac923129225d601fe6c2ad49ea02336831"
-  ],
-  "stress.lisp": [
-   "@pipelines/recursive-abi/stress.lisp",
-   "0e8e35ee708f28c91effb38c841fa5827a5e61242202591725030f3f55988c08"
   ],
   "verify.mjs": [
    "fixtures/wasm-recursive-abi/verify.mjs",
@@ -175,6 +139,50 @@
   "wasm-retrieval-run.asd": [
    "fixtures/wasm-recursive-abi/wasm-retrieval-run.asd",
    "76b195c1bc5d89fd0ece53d14e5d36b26ade17f2aeaf425803e2154f0cd03763"
+  ],
+  "pipeline.lisp": [
+   "@pipeline.lisp",
+   "cd52715d388f4ee690947a56bd35f19d7d7a82d01252a699221873e0595fd3c3"
+  ],
+  "api/recursive-abi.lisp": [
+   "@api/recursive-abi.lisp",
+   "82462e950f52f59ebb35f53f56e73487ce6f546e10d13fc7a86b0c61656ee06a"
+  ],
+  "pipelines/abi/base.lisp": [
+   "@pipelines/abi/base.lisp",
+   "bb9eb0f22c23be534bd52528fa663d44165bc330898040acc4bde49769134446"
+  ],
+  "pipelines/abi/discovery.lisp": [
+   "@pipelines/abi/discovery.lisp",
+   "61e5589686b66c4e9e98bbd192ca38d5ad622d56c529a4ff6980eeb750cd637b"
+  ],
+  "pipelines/abi/solve.lisp": [
+   "@pipelines/abi/solve.lisp",
+   "c7940de2531f76616043267402e2f7ebca7365cb4770736476e0a638447f7f74"
+  ],
+  "pipelines/abi/profiles.lisp": [
+   "@pipelines/abi/profiles.lisp",
+   "25a894100ccea2d11cec14f7966670bd0ae66f986b482ceb27d92eed211645d3"
+  ],
+  "pipelines/recursive-abi/emit.lisp": [
+   "@pipelines/recursive-abi/emit.lisp",
+   "3da13119f27bfc4c4c7b712c2f5648f9aecb7efc1f038742437e4d143099a629"
+  ],
+  "pipelines/recursive-abi/observe.lisp": [
+   "@pipelines/recursive-abi/observe.lisp",
+   "4398031fb8acca4f94cb8a6cd3808c6a023d8b0f507b0050930f04a1a203321f"
+  ],
+  "pipelines/recursive-abi/rules.lisp": [
+   "@pipelines/recursive-abi/rules.lisp",
+   "f97b7973e2a7ca62d2ec759ab808e0c7baa8b86a9572fdff1a3f39b71959b051"
+  ],
+  "pipelines/recursive-abi/search.lisp": [
+   "@pipelines/recursive-abi/search.lisp",
+   "9a96b9841e9ddec2ba6c96da5ac64c34fadc5b23231e404a32db3e4cdf407e55"
+  ],
+  "pipelines/recursive-abi/stress.lisp": [
+   "@pipelines/recursive-abi/stress.lisp",
+   "74aa0d421a16b37848cc8d37c1b2b49328fc4a5469df2bed00a70e3da6f11772"
   ]
  },
  "expected": {

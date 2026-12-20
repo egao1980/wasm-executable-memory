@@ -1,8 +1,12 @@
 (require :asdf)
 (asdf:load-asd (truename "wasm-retrieval-run.asd"))
 (asdf:load-system "wasm-retrieval-run")
-(dolist (file '("base" "meter" "induce" "emit" "retrieve"))
- (load (format nil "~a.lisp" file)))
+(progn
+  (load "pipeline.lisp")
+  (load "analysis.lisp")
+  (load "api/contracts-abi.lisp"))
+
+(in-package #:wasm-analysis.contracts-abi)
 (dolist (dir '("metered" "adapters"))
  (ensure-directories-exist (format nil "~a/out" dir)))
 (defun run-contract-stage (name)

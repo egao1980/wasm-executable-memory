@@ -1,8 +1,11 @@
 (require :asdf)
 (asdf:load-asd (truename "wasm-retrieval-run.asd"))
 (asdf:load-system "wasm-retrieval-run")
-(dolist (file '("client" "corpus" "compile" "transplant" "embed" "profile" "rank" "summary" "runner"))
- (load (format nil "~a.lisp" file)))
+(progn
+  (load "pipeline.lisp")
+  (load "api/loops.lisp"))
+
+(in-package #:wasm-analysis.loops)
 (cond
  ((member "rebuild" (uiop:command-line-arguments) :test #'equal)
   (when (uiop:getenv "SOURCE_ROOT")

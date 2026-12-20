@@ -44,8 +44,8 @@
    "420bacb5e7bd5faa10010d7d3d0bace85f6ac3b3efd3aa6a806453c480638628"
   ],
   "README.md": [
-   "fixtures/blind-study/README.in.md",
-   "b1d0fb685f8feb478e3138db48fabebd536eef41148a26c51aacef6f941a5547"
+   "drivers/blind-study/README.md",
+   "2d22a35b871b998745add9dcc5321f46f7ccb233b7c38d4a710683d88277228d"
   ],
   "before-reveal.sha256": [
    "fixtures/blind-study/before-reveal.sha256",
@@ -86,6 +86,34 @@
   "verify.mjs": [
    "fixtures/blind-study/verify.mjs",
    "ee2588d25133a452131c9847b543985c4d84ba3c5b2d268dae80ccc561bf2e9f"
+  ],
+  "pipeline.lisp": [
+   "@pipeline.lisp",
+   "cd52715d388f4ee690947a56bd35f19d7d7a82d01252a699221873e0595fd3c3"
+  ],
+  "api/blind.lisp": [
+   "@api/blind.lisp",
+   "71dd702be6224d57705fc92ad47c56efec2a9fff840b5f28257d9c44587ed4bd"
+  ],
+  "pipelines/resize/fields-of.lisp": [
+   "@pipelines/resize/fields-of.lisp",
+   "a9f3fdc649a98a354682c5b38fa2541b4afda3fa3e3db594f5a95a7f752bbda1"
+  ],
+  "pipelines/blind/emit-module.lisp": [
+   "@pipelines/blind/emit-module.lisp",
+   "8c3ef57b2f0f144bb48e06bce870b534c398a5028ec5a0261856d676cc9a5101"
+  ],
+  "pipelines/blind/anon-scan.lisp": [
+   "@pipelines/blind/anon-scan.lisp",
+   "2bfdc17b754b0914b94bdee8df26f8f5364b90e6b0d837fdd9ad672345e9b10d"
+  ],
+  "pipelines/blind/raw-site.lisp": [
+   "@pipelines/blind/raw-site.lisp",
+   "1b63a4d19482bb3c4cd2f8ae583185b53952e294b3a385dc4b41854b550877c4"
+  ],
+  "pipelines/blind/blind-copy.lisp": [
+   "@pipelines/blind/blind-copy.lisp",
+   "f49563decf4eecdda28ff37dea00df371c84d8290068a49b3250fb23d9712357"
   ]
  },
  "expected": {
