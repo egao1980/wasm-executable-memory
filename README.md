@@ -4,6 +4,8 @@ A running program can keep what it learns. This experiment extracts functions fr
 
 ## Try it
 
+Run `git submodule update --init verification/tools` and then `node verification/replay.mjs --saved` to reproduce 70 incorrect Wasm substitutions that survived ordinary tests. The [experiment](verification/README.md) uses a pinned revision of the [public Wasm analysis tools](https://github.com/egao1980/wasm-analysis-tools) to check 756 equivalent pairs under an explicit memory contract.
+
 Run `node inspect.mjs` with Node.js to load [the second image](memory-v2.wasm) and compare its tile address calculation with the original. Run `node inspect.mjs k3 7 9` to call a recovered fragment. It returns 25.
 
 The image needs no imports. Its [index](memory-v2.json) is also inside the Wasm file. The external planner uses [wasm-protocol](https://github.com/egao1980/wasm-protocol), [wasm-backend-lisp](https://github.com/egao1980/wasm-backend-lisp) and [logic-protocol](https://github.com/egao1980/logic-protocol) with Datalog.
