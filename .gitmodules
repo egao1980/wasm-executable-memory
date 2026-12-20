@@ -1,0 +1,3 @@
+[submodule "verification/tools"]
+	path = verification/tools
+	url = https://github.com/egao1980/wasm-analysis-tools.git
