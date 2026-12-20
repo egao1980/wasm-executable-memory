@@ -24,7 +24,7 @@
  "files": {
   "BUILD.md": [
    "drivers/discovery/BUILD.md",
-   "88509b13e60589d09944dbe3c553ae3c0ccbac3a98ecd1da3cf49739f74716de"
+   "99533010fa468f28736e9831d8057f08096e190b7058f17dac2279d007ac0b55"
   ],
   "README.md": [
    "fixtures/discovery/README.md",
@@ -298,57 +298,61 @@
    "fixtures/discovery/verify.mjs",
    "9af27932470f1a0174634d3e7f955803bb6c35fbcf7bd679a5c000f3af4d8d9b"
   ],
-  "pipeline.lisp": [
-   "@pipeline.lisp",
-   "cd52715d388f4ee690947a56bd35f19d7d7a82d01252a699221873e0595fd3c3"
+  "toolkit/api/pipeline.lisp": [
+   "@api/pipeline.lisp",
+   "47c322a6b142494374559bee66141a4e61879a7eb32e5547903d9a46674cf204"
   ],
-  "api/discovery.lisp": [
+  "toolkit/api/discovery.lisp": [
    "@api/discovery.lisp",
-   "90969def131d11b005e86b7e789915fde09d05afd4a17d1390b65f14f0a0892f"
+   "0927d310feddce42da0872928756c432345dce65d405c52e0062ee270bc4e1b3"
   ],
-  "pipelines/discovery/map-path.lisp": [
+  "toolkit/pipelines/discovery/map-path.lisp": [
    "@pipelines/discovery/map-path.lisp",
    "ab2e0b92e7074e550f57e06dda1b6e2835f38dc5d4ec04b4520228af22304bfa"
   ],
-  "pipelines/discovery/disc-transfer.lisp": [
+  "toolkit/pipelines/discovery/disc-transfer.lisp": [
    "@pipelines/discovery/disc-transfer.lisp",
    "c1d13a1fb614b741aa656fec7c77f1b90a0e2e5f5978753387f0ee379f9b436f"
   ],
-  "pipelines/discovery/disc-tail.lisp": [
+  "toolkit/pipelines/discovery/disc-tail.lisp": [
    "@pipelines/discovery/disc-tail.lisp",
    "b3d17cb3797614937ef88267592a808ad0b252bda3735889a5e60e4500889909"
   ],
-  "pipelines/discovery/dv.lisp": [
+  "toolkit/pipelines/discovery/dv.lisp": [
    "@pipelines/discovery/dv.lisp",
    "341d2c6c5e9ef1defc29580fff7247357878d8189da3a5a130e2a3812877fcab"
   ],
-  "pipelines/discovery/disc-sample.lisp": [
+  "toolkit/pipelines/discovery/disc-sample.lisp": [
    "@pipelines/discovery/disc-sample.lisp",
    "245d627042fed48e5dacc77866fee9916dd82edad124dac907b9ca54695db233"
   ],
-  "pipelines/discovery/disc-leaves.lisp": [
+  "toolkit/pipelines/discovery/disc-leaves.lisp": [
    "@pipelines/discovery/disc-leaves.lisp",
    "8fafd6952d9cd0cdfb26bd9c0186739c4813ca670a1a445a3b3e7e7a74eaa543"
   ],
-  "pipelines/discovery/disc-uses.lisp": [
+  "toolkit/pipelines/discovery/disc-uses.lisp": [
    "@pipelines/discovery/disc-uses.lisp",
    "c3484df6d07ba34862a726bd2f1f681439a9a66016ec038988ee5f765527d62b"
   ],
-  "pipelines/discovery/disc-move.lisp": [
+  "toolkit/pipelines/discovery/disc-move.lisp": [
    "@pipelines/discovery/disc-move.lisp",
    "83c3e4158145fe70259f9071ba9536930647825a6b2fe73e700087254ff4313f"
   ],
-  "pipelines/discovery/disc-guard.lisp": [
+  "toolkit/pipelines/discovery/disc-guard.lisp": [
    "@pipelines/discovery/disc-guard.lisp",
    "651bdb156004bef0a4fb6887ffae469599c924959bb56382e0e0a9d3a82d102d"
   ],
-  "pipelines/discovery/disc-make.lisp": [
+  "toolkit/pipelines/discovery/disc-make.lisp": [
    "@pipelines/discovery/disc-make.lisp",
    "2fa63d145207df845ac7eff8d0b18bf10556c0f66e716bd6752b60491377ca75"
   ],
-  "pipelines/discovery/disc-trace.lisp": [
+  "toolkit/pipelines/discovery/disc-trace.lisp": [
    "@pipelines/discovery/disc-trace.lisp",
    "b17cc225e0006bf31c76ab6c4ca396b8284b4f5b8f6ad90c6f824c0438c401cd"
+  ],
+  "toolkit/wasm-analysis-tools.asd": [
+   "@wasm-analysis-tools.asd",
+   "915634548d05280a2d3d39b59e2db8418007c4334e4fc1b73d1fa3e8ad17d012"
   ]
  },
  "expected": {

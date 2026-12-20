@@ -22,7 +22,7 @@
  "files": {
   "BUILD.md": [
    "drivers/contracts/BUILD.md",
-   "e1e2de56c52da289ea6f84657b6aac9964f74d2c402c3ffb2f206112ecd4328a"
+   "8d311db83fff5d89715e22847b6963de18a18976f13c32b4de251d56169fa224"
   ],
   "CONTRACT.md": [
    "fixtures/contracts/CONTRACT.md",
@@ -156,41 +156,45 @@
    "fixtures/contracts/verify.mjs",
    "655e8376a869418b14dcfcc7cbd1820f5f821db8d1cb346672fa734ca53099d1"
   ],
-  "pipeline.lisp": [
-   "@pipeline.lisp",
-   "cd52715d388f4ee690947a56bd35f19d7d7a82d01252a699221873e0595fd3c3"
+  "toolkit/api/pipeline.lisp": [
+   "@api/pipeline.lisp",
+   "47c322a6b142494374559bee66141a4e61879a7eb32e5547903d9a46674cf204"
   ],
-  "api/contracts.lisp": [
+  "toolkit/api/contracts.lisp": [
    "@api/contracts.lisp",
-   "4956c6ba1e996c34dc02fd8a16674c64f442b175db663afbf30461bd54b6c430"
+   "1ba4a1d58cdd64d185a3896cbce74b32118250bb206e985831a32dbddcd2cb28"
   ],
-  "pipelines/contracts/map-path.lisp": [
+  "toolkit/pipelines/contracts/map-path.lisp": [
    "@pipelines/contracts/map-path.lisp",
    "2056223af61506084b39bc594a3f219a53c81af04b776328bbaec29fd1702993"
   ],
-  "pipelines/contracts/map-bounds.lisp": [
+  "toolkit/pipelines/contracts/map-bounds.lisp": [
    "@pipelines/contracts/map-bounds.lisp",
    "4b059f4e722ea0b11d2e6a721e54e5e0d626d424edaa957fd101fc2915796075"
   ],
-  "pipelines/contracts/map-options.lisp": [
+  "toolkit/pipelines/contracts/map-options.lisp": [
    "@pipelines/contracts/map-options.lisp",
    "5d0c1ca00267429a31e268196996d62eaee87649d67ad3821dc5117388cd33f4"
   ],
-  "pipelines/contracts/map-run-prefix.lisp": [
+  "toolkit/pipelines/contracts/map-run-prefix.lisp": [
    "@pipelines/contracts/map-run-prefix.lisp",
    "13752422da5511f69a428fcde0f77d0d93e32c86ee7f8f3669220811a66d5e72"
   ],
-  "pipelines/contracts/map-check.lisp": [
+  "toolkit/pipelines/contracts/map-check.lisp": [
    "@pipelines/contracts/map-check.lisp",
    "d00156f946dedf6e7e7d1f3effeb6341c7ce7822dca351744063249105c8353f"
   ],
-  "pipelines/contracts/map-tests.lisp": [
+  "toolkit/pipelines/contracts/map-tests.lisp": [
    "@pipelines/contracts/map-tests.lisp",
    "ab6da444da1ea1f3582dcff9baae1a86ac77da468722d26516cf8c6663dd7d1f"
   ],
-  "pipelines/contracts/map-rejected.lisp": [
+  "toolkit/pipelines/contracts/map-rejected.lisp": [
    "@pipelines/contracts/map-rejected.lisp",
    "4e42a5de9369e0ce8dc10c429f3451160d0e21e0e8b79e1342c3442914d4d190"
+  ],
+  "toolkit/wasm-analysis-tools.asd": [
+   "@wasm-analysis-tools.asd",
+   "915634548d05280a2d3d39b59e2db8418007c4334e4fc1b73d1fa3e8ad17d012"
   ]
  },
  "expected": {

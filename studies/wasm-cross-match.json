@@ -38,7 +38,7 @@
   ],
   "README.md": [
    "drivers/wasm-cross-match/README.md",
-   "684178bd3f8a46c2c81b5afbf3c5575b61d07f03779f678113238c71a686d41f"
+   "b43d5fc9665c9c527d0c42627b7c771fc9cc8b02c9f1727d15000badd79655a7"
   ],
   "blind.wasm": [
    "fixtures/wasm-cross-match/blind.wasm",
@@ -64,53 +64,57 @@
    "fixtures/resize-discovery/squoosh_resize_bg.wasm",
    "5b1f702d502c4d0a70b99f78691bd554d566ba95859e4c57af5435955a1d74a5"
   ],
-  "pipeline.lisp": [
-   "@pipeline.lisp",
-   "cd52715d388f4ee690947a56bd35f19d7d7a82d01252a699221873e0595fd3c3"
+  "toolkit/api/pipeline.lisp": [
+   "@api/pipeline.lisp",
+   "47c322a6b142494374559bee66141a4e61879a7eb32e5547903d9a46674cf204"
   ],
-  "api/match.lisp": [
+  "toolkit/api/match.lisp": [
    "@api/match.lisp",
-   "b73f0dfdf4f3145e577701c2fa720339580d2c13eda717b001f4c8702a13ae82"
+   "a6c38df7607190b12927df8721630adebeda36db7287257330b42599e19f83d3"
   ],
-  "pipelines/resize/fields-of.lisp": [
+  "toolkit/pipelines/resize/fields-of.lisp": [
    "@pipelines/resize/fields-of.lisp",
    "a9f3fdc649a98a354682c5b38fa2541b4afda3fa3e3db594f5a95a7f752bbda1"
   ],
-  "pipelines/resize/direct-calls.lisp": [
+  "toolkit/pipelines/resize/direct-calls.lisp": [
    "@pipelines/resize/direct-calls.lisp",
    "e865dcdfd325d83b09e0a8c7340d1c77c3b6c3d4b9690ece837c3aa86c609c36"
   ],
-  "pipelines/match/closed-indices.lisp": [
+  "toolkit/pipelines/match/closed-indices.lisp": [
    "@pipelines/match/closed-indices.lisp",
    "760c08b284b98efcab3700a1be3d501a1c594fa1032083aaabd63da9077f96df"
   ],
-  "pipelines/match/pb.lisp": [
+  "toolkit/pipelines/match/pb.lisp": [
    "@pipelines/match/pb.lisp",
    "d500a9f46e8398b37c092f408e9a90071c8acbbd82827a8778ba0db6ed39ffa6"
   ],
-  "pipelines/match/unary-p.lisp": [
+  "toolkit/pipelines/match/unary-p.lisp": [
    "@pipelines/match/unary-p.lisp",
    "d809c62abe0e4a55f902b36b80b81ece08f2b694ff5a44a6f81c242295074757"
   ],
-  "pipelines/match/body-matches.lisp": [
+  "toolkit/pipelines/match/body-matches.lisp": [
    "@pipelines/match/body-matches.lisp",
    "3192aa9f182f2d7c31e12722c57411683113d21f148b56438baf45dfc54fcac6"
   ],
-  "pipelines/match/emit-module.lisp": [
+  "toolkit/pipelines/match/emit-module.lisp": [
    "@pipelines/match/emit-module.lisp",
    "b10ac37dc1183c462f03466e576b2bcb344d602b282694b9cc82bc9ff39369f4"
   ],
-  "pipelines/match/wrapper-of.lisp": [
+  "toolkit/pipelines/match/wrapper-of.lisp": [
    "@pipelines/match/wrapper-of.lisp",
    "9f62ede237aab7ec659fb53e52f11a79a7ee0a925c943be4c544b4929fc6c6ca"
   ],
-  "pipelines/match/match-facts.lisp": [
+  "toolkit/pipelines/match/match-facts.lisp": [
    "@pipelines/match/match-facts.lisp",
    "06d2942a06a937944d6c8ee641ceb8eb90ab123212b6ad64368d2338b9742dec"
   ],
-  "pipelines/match/relink.lisp": [
+  "toolkit/pipelines/match/relink.lisp": [
    "@pipelines/match/relink.lisp",
    "d342a28a0af412e8f4f41e322620d6f5c0989e922753a56326874c0d0f4b1508"
+  ],
+  "toolkit/wasm-analysis-tools.asd": [
+   "@wasm-analysis-tools.asd",
+   "915634548d05280a2d3d39b59e2db8418007c4334e4fc1b73d1fa3e8ad17d012"
   ]
  },
  "expected": {

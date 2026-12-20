@@ -196,7 +196,7 @@
   ],
   "ANALYZER.md": [
    "drivers/learning-curve/ANALYZER.md",
-   "c359faf72ecd2f4c636ba978c58502f1e751df7b39ae453d8f44f88ac8820c3d"
+   "9e2a1eaf8269ea78d788caa19603af6e3afa0c39ba0cbc5c370ee81ccc2e86f3"
   ],
   "README.md": [
    "fixtures/learning-curve/README.md",
@@ -562,37 +562,41 @@
    "fixtures/learning-curve/01/masked.wasm",
    "62fad572722acda142939c625a774c31cd26761f3ff5ff7053bfb80e02cc617a"
   ],
-  "pipeline.lisp": [
-   "@pipeline.lisp",
-   "cd52715d388f4ee690947a56bd35f19d7d7a82d01252a699221873e0595fd3c3"
+  "toolkit/api/pipeline.lisp": [
+   "@api/pipeline.lisp",
+   "47c322a6b142494374559bee66141a4e61879a7eb32e5547903d9a46674cf204"
   ],
-  "api/curve.lisp": [
+  "toolkit/api/curve.lisp": [
    "@api/curve.lisp",
-   "37a6d77eb292860237c60cee63bf06767ce73d894e848ed3e0bc58b6620a3d02"
+   "7d1693e745e9314382ad28a463c6717feb90437bee9d90245a398cb199d29484"
   ],
-  "pipelines/resize/fields-of.lisp": [
+  "toolkit/pipelines/resize/fields-of.lisp": [
    "@pipelines/resize/fields-of.lisp",
    "a9f3fdc649a98a354682c5b38fa2541b4afda3fa3e3db594f5a95a7f752bbda1"
   ],
-  "pipelines/blind/emit-module.lisp": [
+  "toolkit/pipelines/blind/emit-module.lisp": [
    "@pipelines/blind/emit-module.lisp",
    "8c3ef57b2f0f144bb48e06bce870b534c398a5028ec5a0261856d676cc9a5101"
   ],
-  "pipelines/heldout/anon-scan.lisp": [
+  "toolkit/pipelines/heldout/anon-scan.lisp": [
    "@pipelines/heldout/anon-scan.lisp",
    "b9d80868d53f6aaa3de908f2d578ed1cc44b25fb9ca41293db412ef32c30bf5a"
   ],
-  "pipelines/heldout/mod-fields.lisp": [
+  "toolkit/pipelines/heldout/mod-fields.lisp": [
    "@pipelines/heldout/mod-fields.lisp",
    "32e5d0aae2372981f12d278a7e0780bedf6ab3129142dce082a5b54207aec502"
   ],
-  "pipelines/curve/occ.lisp": [
+  "toolkit/pipelines/curve/occ.lisp": [
    "@pipelines/curve/occ.lisp",
    "b593431ecf739ee93106fd6ed45ae1c8de1fc151f161cf219049b2d38497294a"
   ],
-  "pipelines/curve/link-bank.lisp": [
+  "toolkit/pipelines/curve/link-bank.lisp": [
    "@pipelines/curve/link-bank.lisp",
    "4496f34633bac0168c78d4994467cb5031b7e9d0b7bf22189d271390d8d446f5"
+  ],
+  "toolkit/wasm-analysis-tools.asd": [
+   "@wasm-analysis-tools.asd",
+   "915634548d05280a2d3d39b59e2db8418007c4334e4fc1b73d1fa3e8ad17d012"
   ]
  },
  "expected": {

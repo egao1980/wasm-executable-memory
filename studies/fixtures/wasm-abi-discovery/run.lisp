@@ -1,11 +1,9 @@
 (require :asdf)
-(asdf:load-asd (truename "wasm-retrieval-run.asd"))
-(asdf:load-system "wasm-retrieval-run")
-(progn
-  (load "pipeline.lisp")
-  (load "api/abi.lisp"))
+(asdf:load-asd (truename "toolkit/wasm-analysis-tools.asd"))
+(asdf:load-system "wasm-analysis-tools/abi")
+(in-package #:wasm-analysis-tools/abi)
 
-(in-package #:wasm-analysis.abi)
+(asdf:load-system "cl-ppcre")
 
 (load "challenge.lisp")
 (ensure-directories-exist "adapters/out")

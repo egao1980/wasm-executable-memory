@@ -5,8 +5,8 @@ The first stage admits the approved scalar subset and recovers nontrivial expres
 The [planner implementation](verification/tools/pipelines/active/am-decode.lisp) comes from the pinned toolkit. The demo creates a fresh context at each stage.
 
 ```lisp
-(wasm-analysis.active:with-context ()
+(wasm-analysis-tools/active:with-context ()
   (ecase (parse-integer (uiop:getenv "CROSS_STAGE"))
-    (7 (print (wasm-analysis.active:am-mine)))
-    (8 (print (wasm-analysis.active:am-jit)))))
+    (7 (print (wasm-analysis-tools/active:am-mine)))
+    (8 (print (wasm-analysis-tools/active:am-jit)))))
 ```

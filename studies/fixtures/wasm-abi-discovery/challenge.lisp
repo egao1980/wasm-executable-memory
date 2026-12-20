@@ -1,4 +1,4 @@
-(in-package #:wasm-analysis.abi)
+(in-package #:wasm-analysis-tools/abi)
 ;; Benchmark generator. Only the evaluator sees the key and constructs trial pools.
 (defun a-foreign (kind slots id)
   (let* ((packed (eq kind :pack)) (out (eq kind :out))

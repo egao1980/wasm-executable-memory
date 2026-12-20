@@ -6,11 +6,9 @@ Run sh build.sh inside this directory to replay the experiment or sh build.sh re
 
 ```lisp
 (require :asdf)
-(asdf:load-system "wasm-backend-lisp")
-(asdf:load-system "logic-backend-datalog")
-(load "pipeline.lisp")
-(load "api/retrieval.lisp")
-(in-package #:wasm-analysis.retrieval)
+(asdf:load-asd (truename "toolkit/wasm-analysis-tools.asd"))
+(asdf:load-system "wasm-analysis-tools/retrieval")
+(in-package #:wasm-analysis-tools/retrieval)
 (defparameter *map-home* (truename #P"./"))
 ```
 

@@ -23,11 +23,9 @@ This walkthrough assumes this exact binary layout. It has one type, no imports, 
 ### Load the binary and obtain folded WAT forms
 
 ```lisp
-(asdf:load-system "wasm-backend-lisp")
-(asdf:load-system "logic-backend-datalog")
-(load "pipeline.lisp")
-(load "api/extraction.lisp")
-(in-package #:wasm-analysis.extraction)
+(asdf:load-asd (truename "toolkit/wasm-analysis-tools.asd"))
+(asdf:load-system "wasm-analysis-tools/extraction")
+(in-package #:wasm-analysis-tools/extraction)
 (defparameter *example* #p"./")
 (defparameter *pixels* (stack-wasm:validate-module (stack-wasm:read-wasm (merge-pathnames "pixels.wasm" *example*))))
 (defparameter *form* (first (stack-wasm:wat-forms *pixels*)))

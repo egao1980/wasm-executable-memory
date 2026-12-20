@@ -1,4 +1,4 @@
-(in-package #:wasm-analysis.recursive-abi)
+(in-package #:wasm-analysis-tools/recursive-abi)
 ;; Challenge side. Each decoder reads its fields from the wire, then advances
 ;; to the enclosed record. Guarded header lengths are part of this corpus.
 (defun r-foreign (layout id)

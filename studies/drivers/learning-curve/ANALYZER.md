@@ -12,11 +12,9 @@ Use SBCL 2.6.11 in the pipeline package selected by the first block with the pub
 
 ```lisp
 
-(asdf:load-system "wasm-backend-lisp")
-(asdf:load-system "logic-backend-datalog")
-(load "pipeline.lisp")
-(load "api/curve.lisp")
-(in-package #:wasm-analysis.curve)
+(asdf:load-asd (truename "toolkit/wasm-analysis-tools.asd"))
+(asdf:load-system "wasm-analysis-tools/curve")
+(in-package #:wasm-analysis-tools/curve)
 
 (defvar *fields* nil)
 (defparameter *out-dir* #p"./")

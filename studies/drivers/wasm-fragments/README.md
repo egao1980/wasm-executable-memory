@@ -44,11 +44,9 @@ Use a scratch copy of this directory as your working directory. Evaluate the blo
 
 ```lisp
 
-(asdf:load-system "wasm-backend-lisp")
-(asdf:load-system "logic-backend-datalog")
-(load "pipeline.lisp")
-(load "api/fragments.lisp")
-(in-package #:wasm-analysis.fragments)
+(asdf:load-asd (truename "toolkit/wasm-analysis-tools.asd"))
+(asdf:load-system "wasm-analysis-tools/fragments")
+(in-package #:wasm-analysis-tools/fragments)
 (defparameter *source-bin* #p"squoosh_resize_bg.wasm")
 (defparameter *original* (stack-wasm:validate-module (stack-wasm:read-wasm *source-bin*)))
 (defparameter *fields* (rest (first (stack-wasm:wat-forms *original* :style :flat))))

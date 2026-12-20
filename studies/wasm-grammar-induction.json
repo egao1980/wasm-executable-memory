@@ -24,11 +24,11 @@
  "files": {
   "README.md": [
    "fixtures/wasm-grammar-induction/README.md",
-   "624d035a7748413ceb12cfa85dce18aef82b5fab4040c8a942c04d1d085816c5"
+   "815cc4e9f291db5cf4a91cc867df5719c87216b41c27ad7af2ecf4e5ad3299d6"
   ],
   "README.ru.md": [
    "fixtures/wasm-grammar-induction/README.ru.md",
-   "78c37dbb67005fa2f178126cbb797f9bdc80620d620c1197b441d4cab9857eef"
+   "31ee04dcc73482932f260841db37bc2f9ae181e8726a9d1cf71319511db9a456"
   ],
   "SHA256SUMS": [
    "fixtures/wasm-grammar-induction/SHA256SUMS",
@@ -120,7 +120,7 @@
   ],
   "run.lisp": [
    "fixtures/wasm-grammar-induction/run.lisp",
-   "2678e9cdd2935945c135b644ea264b0fbbe5ec994a7a427a50181d86240e9898"
+   "d129e43f003b140bff1dd2c824d2b558b215fc0ef3e419d2b667e2408ee9cd62"
   ],
   "sources.txt": [
    "fixtures/wasm-loop-reuse/sources.txt",
@@ -134,53 +134,57 @@
    "fixtures/wasm-grammar-induction/wasm-retrieval-run.asd",
    "76b195c1bc5d89fd0ece53d14e5d36b26ade17f2aeaf425803e2154f0cd03763"
   ],
-  "pipeline.lisp": [
-   "@pipeline.lisp",
-   "cd52715d388f4ee690947a56bd35f19d7d7a82d01252a699221873e0595fd3c3"
+  "toolkit/api/pipeline.lisp": [
+   "@api/pipeline.lisp",
+   "47c322a6b142494374559bee66141a4e61879a7eb32e5547903d9a46674cf204"
   ],
-  "api/grammar.lisp": [
+  "toolkit/api/grammar.lisp": [
    "@api/grammar.lisp",
-   "d1f4b3ba91ed1924406cb76497f1d3b52b85e2afbb1eb58d1e1c6030a935955e"
+   "c1f3097b881e095c13874cd0cdd09f7a9b5085e84d587b46c96344172d9571cb"
   ],
-  "pipelines/abi/base.lisp": [
+  "toolkit/pipelines/abi/base.lisp": [
    "@pipelines/abi/base.lisp",
    "bb9eb0f22c23be534bd52528fa663d44165bc330898040acc4bde49769134446"
   ],
-  "pipelines/abi/discovery.lisp": [
+  "toolkit/pipelines/abi/discovery.lisp": [
    "@pipelines/abi/discovery.lisp",
    "61e5589686b66c4e9e98bbd192ca38d5ad622d56c529a4ff6980eeb750cd637b"
   ],
-  "pipelines/abi/solve.lisp": [
+  "toolkit/pipelines/abi/solve.lisp": [
    "@pipelines/abi/solve.lisp",
    "c7940de2531f76616043267402e2f7ebca7365cb4770736476e0a638447f7f74"
   ],
-  "pipelines/abi/profiles.lisp": [
+  "toolkit/pipelines/abi/profiles.lisp": [
    "@pipelines/abi/profiles.lisp",
    "25a894100ccea2d11cec14f7966670bd0ae66f986b482ceb27d92eed211645d3"
   ],
-  "pipelines/grammar/infer.lisp": [
+  "toolkit/pipelines/grammar/infer.lisp": [
    "@pipelines/grammar/infer.lisp",
    "197338b3a65c6c2795d28ab2bd57644b84b1dbfc53d2afd4e6379e112b410025"
   ],
-  "pipelines/grammar/generate.lisp": [
+  "toolkit/pipelines/grammar/generate.lisp": [
    "@pipelines/grammar/generate.lisp",
    "970c7fe5978496cd3cea07b9ee83dc5d4ac721ba9a96d7f50bcd3e8592e0c241"
   ],
-  "pipelines/grammar/emit.lisp": [
+  "toolkit/pipelines/grammar/emit.lisp": [
    "@pipelines/grammar/emit.lisp",
    "e74dcf6a7b1f5dadd36a1943cb8969e2f0d929daf92b47d1afe0e8528994fea4"
   ],
-  "pipelines/grammar/learn.lisp": [
+  "toolkit/pipelines/grammar/learn.lisp": [
    "@pipelines/grammar/learn.lisp",
    "44b9a470817b0aa7c4afef720d08b4f821b71ad09346e396c8f3e4243d8e8336"
   ],
-  "pipelines/grammar/grammar.lisp": [
+  "toolkit/pipelines/grammar/grammar.lisp": [
    "@pipelines/grammar/grammar.lisp",
    "b39761457dcd5ca91bd0c12b0b018b606a59787825b7715014cb8cb932b1dc95"
   ],
-  "pipelines/grammar/search.lisp": [
+  "toolkit/pipelines/grammar/search.lisp": [
    "@pipelines/grammar/search.lisp",
    "47d6c05880c956877c8e5bf0d5449c5bce68fbf41c632ed27ad6868c1cf1c73d"
+  ],
+  "toolkit/wasm-analysis-tools.asd": [
+   "@wasm-analysis-tools.asd",
+   "915634548d05280a2d3d39b59e2db8418007c4334e4fc1b73d1fa3e8ad17d012"
   ]
  },
  "expected": {
