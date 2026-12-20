@@ -17,8 +17,8 @@
  "directories": [],
  "files": {
   "README.md": [
-   "fixtures/wasm-reuse/README.in.md",
-   "db23d891006c62dbe94bf4a88f193eecd8b7fe274977fe4778c2a2c30568ae3c"
+   "drivers/wasm-reuse/README.md",
+   "f3368fecdca5b6b0e5da3d00bf722f2853f0b33b62ddddc9dd23d6456e5ce39b"
   ],
   "inline.c": [
    "fixtures/wasm-reuse/inline.c",
@@ -39,6 +39,18 @@
   "verify.mjs": [
    "fixtures/wasm-reuse/verify.mjs",
    "0d8ad19c2522a4090a13234bf772c2fa9a7857af5b46f7e03d15c49bdbe4142d"
+  ],
+  "pipeline.lisp": [
+   "@pipeline.lisp",
+   "cd52715d388f4ee690947a56bd35f19d7d7a82d01252a699221873e0595fd3c3"
+  ],
+  "api/extraction.lisp": [
+   "@api/extraction.lisp",
+   "3077e43923c7f2c7fe7a8e99321c7bc398ac5fa07c39e5a93f89aa095d9cb0d5"
+  ],
+  "pipelines/extraction/reload-example.lisp": [
+   "@pipelines/extraction/reload-example.lisp",
+   "ca015860a11ae2e73355c6ce12ad8ccd89073c9e3f0b88b403aaeea8a268688b"
   ]
  },
  "expected": {

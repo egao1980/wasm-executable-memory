@@ -1,9 +1,13 @@
 (require :asdf)
 (asdf:load-asd (truename "wasm-retrieval-run.asd"))
 (asdf:load-system "wasm-retrieval-run")
-(dolist (file '("base" "discovery" "solve" "profiles" "emit" "challenge"
-                "observe" "rules" "search" "stress"))
- (load (format nil "~a.lisp" file)))
+(progn
+  (load "pipeline.lisp")
+  (load "api/recursive-abi.lisp"))
+
+(in-package #:wasm-analysis.recursive-abi)
+
+(load "challenge.lisp")
 (dolist (dir '("bank" "oracle" "training" "stress" "extra-controls" "adapters"))
  (ensure-directories-exist (format nil "~a/out" dir)))
 (m-load-assets)

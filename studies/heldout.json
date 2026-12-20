@@ -40,8 +40,8 @@
    "2ed58a713f0be65d9e1c951d783a56c78cdf6c32a019206d105a33ac05a2aecc"
   ],
   "README.md": [
-   "fixtures/heldout/README.in.md",
-   "c3713c0c388fc355afd5fb14b4533a5d63a5ceed87b2228450be0e964acc160a"
+   "drivers/heldout/README.md",
+   "59a034b6d9e4546f57daf7d8d82796768d0eebaff4b404948049faf6f49a1cfb"
   ],
   "audit.mjs": [
    "fixtures/heldout/audit.mjs",
@@ -174,6 +174,54 @@
   "verify.mjs": [
    "fixtures/heldout/verify.mjs",
    "b7310bfcd6df4c9705cd94ab2be64918c1eb2b96e6962f5ac0801786f3757b1f"
+  ],
+  "pipeline.lisp": [
+   "@pipeline.lisp",
+   "cd52715d388f4ee690947a56bd35f19d7d7a82d01252a699221873e0595fd3c3"
+  ],
+  "api/heldout.lisp": [
+   "@api/heldout.lisp",
+   "ec8002f9d417f8df973875e1a87afcced8c870eeffbb2d63b795b97d55a5b099"
+  ],
+  "pipelines/resize/fields-of.lisp": [
+   "@pipelines/resize/fields-of.lisp",
+   "a9f3fdc649a98a354682c5b38fa2541b4afda3fa3e3db594f5a95a7f752bbda1"
+  ],
+  "pipelines/blind/emit-module.lisp": [
+   "@pipelines/blind/emit-module.lisp",
+   "8c3ef57b2f0f144bb48e06bce870b534c398a5028ec5a0261856d676cc9a5101"
+  ],
+  "pipelines/heldout/anon-scan.lisp": [
+   "@pipelines/heldout/anon-scan.lisp",
+   "b9d80868d53f6aaa3de908f2d578ed1cc44b25fb9ca41293db412ef32c30bf5a"
+  ],
+  "pipelines/heldout/mod-fields.lisp": [
+   "@pipelines/heldout/mod-fields.lisp",
+   "32e5d0aae2372981f12d278a7e0780bedf6ab3129142dce082a5b54207aec502"
+  ],
+  "pipelines/heldout/curated.lisp": [
+   "@pipelines/heldout/curated.lisp",
+   "2fc320cc03809c9d175a1b5d1b5585c130e54f25dd9fe8ad692ec6719875df7a"
+  ],
+  "pipelines/heldout/tree-size.lisp": [
+   "@pipelines/heldout/tree-size.lisp",
+   "96d4b11f9b9706514c39fce7840e3ff02022d9c65bdde48cbb0018a2aba9fe10"
+  ],
+  "pipelines/heldout/key-selection.lisp": [
+   "@pipelines/heldout/key-selection.lisp",
+   "c7694cd719af4c75657e5e8dbbf39a48cf3b2af4ae83dc013dbbd513c2aa9118"
+  ],
+  "pipelines/heldout/hplan.lisp": [
+   "@pipelines/heldout/hplan.lisp",
+   "2a85ec8488799160e189b77fa53fdd07c77c4e179fd388f76bfaf20f87162114"
+  ],
+  "pipelines/heldout/write-d.lisp": [
+   "@pipelines/heldout/write-d.lisp",
+   "b6147cf9a52d6cf2458d47873a6408b13e8a602e3857ce049fc1eb986ebfa367"
+  ],
+  "pipelines/heldout/link-bank.lisp": [
+   "@pipelines/heldout/link-bank.lisp",
+   "56ea89cd042ae63f90c08de21f73e11c8c6b25a978bcbc4e7881bf7a17a7fe42"
   ]
  },
  "expected": {

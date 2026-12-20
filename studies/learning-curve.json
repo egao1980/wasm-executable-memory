@@ -195,8 +195,8 @@
    "d254b5ebede5bb83bcb17da4afbdc26491f8f23d2af16990506e3deb011c5e92"
   ],
   "ANALYZER.md": [
-   "fixtures/learning-curve/ANALYZER.in.md",
-   "25b31c73b177ca1c70b7b041930f59c881cc7504c47c82e9d91e1e665a96772d"
+   "drivers/learning-curve/ANALYZER.md",
+   "c359faf72ecd2f4c636ba978c58502f1e751df7b39ae453d8f44f88ac8820c3d"
   ],
   "README.md": [
    "fixtures/learning-curve/README.md",
@@ -561,6 +561,38 @@
   "01/masked.wasm": [
    "fixtures/learning-curve/01/masked.wasm",
    "62fad572722acda142939c625a774c31cd26761f3ff5ff7053bfb80e02cc617a"
+  ],
+  "pipeline.lisp": [
+   "@pipeline.lisp",
+   "cd52715d388f4ee690947a56bd35f19d7d7a82d01252a699221873e0595fd3c3"
+  ],
+  "api/curve.lisp": [
+   "@api/curve.lisp",
+   "37a6d77eb292860237c60cee63bf06767ce73d894e848ed3e0bc58b6620a3d02"
+  ],
+  "pipelines/resize/fields-of.lisp": [
+   "@pipelines/resize/fields-of.lisp",
+   "a9f3fdc649a98a354682c5b38fa2541b4afda3fa3e3db594f5a95a7f752bbda1"
+  ],
+  "pipelines/blind/emit-module.lisp": [
+   "@pipelines/blind/emit-module.lisp",
+   "8c3ef57b2f0f144bb48e06bce870b534c398a5028ec5a0261856d676cc9a5101"
+  ],
+  "pipelines/heldout/anon-scan.lisp": [
+   "@pipelines/heldout/anon-scan.lisp",
+   "b9d80868d53f6aaa3de908f2d578ed1cc44b25fb9ca41293db412ef32c30bf5a"
+  ],
+  "pipelines/heldout/mod-fields.lisp": [
+   "@pipelines/heldout/mod-fields.lisp",
+   "32e5d0aae2372981f12d278a7e0780bedf6ab3129142dce082a5b54207aec502"
+  ],
+  "pipelines/curve/occ.lisp": [
+   "@pipelines/curve/occ.lisp",
+   "b593431ecf739ee93106fd6ed45ae1c8de1fc151f161cf219049b2d38497294a"
+  ],
+  "pipelines/curve/link-bank.lisp": [
+   "@pipelines/curve/link-bank.lisp",
+   "4496f34633bac0168c78d4994467cb5031b7e9d0b7bf22189d271390d8d446f5"
   ]
  },
  "expected": {

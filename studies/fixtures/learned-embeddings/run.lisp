@@ -1,8 +1,11 @@
 (require :asdf)
 (asdf:load-asd (truename "wasm-retrieval-run.asd"))
 (asdf:load-system "wasm-retrieval-run")
-(dolist (file '("collect" "filter" "builds" "features" "abi" "client" "batches" "score" "controls" "summary" "runner"))
-  (load (format nil "~a.lisp" file)))
+(progn
+  (load "pipeline.lisp")
+  (load "api/embeddings.lisp"))
+
+(in-package #:wasm-analysis.embeddings)
 (cond ((member "rebuild" (uiop:command-line-arguments) :test #'equal) (we-rebuild))
       ((member "embed" (uiop:command-line-arguments) :test #'equal)
        (assert (not (directory "vectors/b*.sexp")) () "Move the saved vectors aside first.")

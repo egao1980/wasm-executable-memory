@@ -1,9 +1,11 @@
 (require :asdf)
 (asdf:load-asd (truename "wasm-retrieval-run.asd"))
 (asdf:load-system "wasm-retrieval-run")
-(dolist (file '("base" "meter" "observations" "collect" "induce" "emit"
-                "factor" "match" "search"))
- (load (format nil "~a.lisp" file)))
+(progn
+  (load "pipeline.lisp")
+  (load "api/meta.lisp"))
+
+(in-package #:wasm-analysis.meta)
 (ensure-directories-exist "adapters/out")
 (m-load-assets)
 (format t "~&Observations ~s~%" (x-collect))

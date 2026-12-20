@@ -31,11 +31,11 @@
  "files": {
   "README.md": [
    "fixtures/wasm-interface-discovery/README.md",
-   "c860a39394fc88deacfe8733e05bd7fe76bdaa31a937084f0481b6e39949079a"
+   "466a13c840ca7564aaa1227c2a3a87d340ad17e7a483a49f0f805679c54eb51b"
   ],
   "README.ru.md": [
    "fixtures/wasm-interface-discovery/README.ru.md",
-   "435e012c8100560c3654af36dc0b5e6e554816658741e79f75115fa6e9fddd90"
+   "97f5ced9dbb0b0e3df8e12ee2d1842fa58993ace91ca60a8c2b8342657c5f8a9"
   ],
   "SHA256SUMS": [
    "fixtures/wasm-interface-discovery/SHA256SUMS",
@@ -2061,10 +2061,6 @@
    "fixtures/wasm-recursive-abi/bank/zigsmall-z083.wasm",
    "9d6614084230b1e39ce2d6a82f36e6e99d21982639a9ad26a4368e165828a50d"
   ],
-  "base.lisp": [
-   "@pipelines/abi/base.lisp",
-   "e34927ffab1fa25744a6254b64e8f89e8bba07b04d8c9b4cae11efdd1ef9359a"
-  ],
   "build/apple0.wasm": [
    "fixtures/wasm-loop-reuse/build/apple0.wasm",
    "521734caaee65b65c912149852cee3a91ceeeea83007b8aefab226b73cbbd688"
@@ -2105,14 +2101,6 @@
    "fixtures/wasm-interface-discovery/demo.html",
    "853e2521757b327fe1f0c23cebe4d01a39a76e35d80f1745d47ec48d786231f9"
   ],
-  "induce.lisp": [
-   "@pipelines/contracts-abi/induce.lisp",
-   "30f5c2f62fb6c7ae83305208f414df2067f9daa4fe52ef6736171a706db313a8"
-  ],
-  "interface.lisp": [
-   "@pipelines/interfaces/interface.lisp",
-   "73c70bdf1010a262d74379920bc33d0dad83efdf1fbcbe6bf2b98abf52bc0f2b"
-  ],
   "lift.mjs": [
    "@pipelines/interfaces/lift.mjs",
    "3b18339a3f7fc0bf8b3f8ea94ac284df01f8fbc34493e1832eb6839a39dcb609"
@@ -2124,10 +2112,6 @@
   "match.mjs": [
    "@pipelines/interfaces/match.mjs",
    "a80fbd7bf7f79a4f813c23883484a2beace049d5cc4adc1216d5e23d16efdc84"
-  ],
-  "meter.lisp": [
-   "@pipelines/contracts-abi/meter.lisp",
-   "41715ceb2094cf884c4dd1d52fbcf36677ecc4842085f3f668d8b6c9d3f78ee1"
   ],
   "notices/FFmpeg-LGPL-2.1": [
    "fixtures/wasm-loop-reuse/notices/FFmpeg-LGPL-2.1",
@@ -2175,7 +2159,7 @@
   ],
   "run.lisp": [
    "fixtures/wasm-interface-discovery/run.lisp",
-   "9e271360666b2daea4edcfc411b78cbc8a0701ed1240d54c245df4e0daf54beb"
+   "63c36a6f5dd1eec5926cdb6a058556832e1529be9453292e3ea982d4c0a7d5f6"
   ],
   "scoring/extra-controls/s000.wasm": [
    "fixtures/wasm-recursive-abi/extra-controls/s000.wasm",
@@ -6408,6 +6392,30 @@
   "interfaces.mjs": [
    "@interfaces.mjs",
    "330c46e8badc8e06335d410a6de451b323fc607fdff4194624232b5ce140570d"
+  ],
+  "pipeline.lisp": [
+   "@pipeline.lisp",
+   "cd52715d388f4ee690947a56bd35f19d7d7a82d01252a699221873e0595fd3c3"
+  ],
+  "api/interfaces.lisp": [
+   "@api/interfaces.lisp",
+   "55d3934d44e6b67ecc287cb2341b82c6b657952c7ffdeb3840c384ba04f0fd7a"
+  ],
+  "pipelines/abi/base.lisp": [
+   "@pipelines/abi/base.lisp",
+   "bb9eb0f22c23be534bd52528fa663d44165bc330898040acc4bde49769134446"
+  ],
+  "pipelines/contracts-abi/meter.lisp": [
+   "@pipelines/contracts-abi/meter.lisp",
+   "1cb6c62f9ee45b97145e6797c11e3876129a42dd7d09470d1b89ec812421f66b"
+  ],
+  "pipelines/contracts-abi/induce.lisp": [
+   "@pipelines/contracts-abi/induce.lisp",
+   "46d04184dc10171f2ad50789f5b236f207214b9b66ac23d2ed76ac629659de13"
+  ],
+  "pipelines/interfaces/interface.lisp": [
+   "@pipelines/interfaces/interface.lisp",
+   "51d115f55f3a2e88ecf006920a210ee28d5a798522b186c3ca11dee8f8f02c38"
   ]
  },
  "expected": {

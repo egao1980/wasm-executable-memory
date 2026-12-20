@@ -35,14 +35,6 @@
    "fixtures/learned-embeddings/SHA256SUMS",
    "0d09953f06c6f2a881e1c76536aa75bcaf1f27538a18d94b259bd38586cb4057"
   ],
-  "abi.lisp": [
-   "@pipelines/embeddings/abi.lisp",
-   "4201ea2f62bc21e1c6902b523fc4182c89332ccdfffce1f43df123fdcca01d6f"
-  ],
-  "batches.lisp": [
-   "@pipelines/embeddings/batches.lisp",
-   "2ab1b48ca36c859ccb433d90051841213820ba6960231b65448be6a562f13c7a"
-  ],
   "build/apple0.wasm": [
    "fixtures/learned-embeddings/build/apple0.wasm",
    "379fc7c844e7b4e00335270f2f606a42c553cafb20e1ed935b1849face98bdb2"
@@ -83,57 +75,21 @@
    "fixtures/learned-embeddings/build/zigsmall.wasm",
    "f72e11fed5a57dee740905d8cac9430d177e1dc6da77d0e94190ef44ae765e61"
   ],
-  "builds.lisp": [
-   "@pipelines/embeddings/builds.lisp",
-   "f33c1a70e22b9d051c3ad78d92f9809952258bd0578ee46c17ce37f652beab3a"
-  ],
   "cl-repo.lock": [
    "fixtures/learned-embeddings/cl-repo.lock",
    "cfd48d4ca08e1ab0b6a96eb0a62d54d2220daad3007436c0ca346ab7f3488344"
-  ],
-  "client.lisp": [
-   "@pipelines/embeddings/client.lisp",
-   "a2e08b9e7174ae5f6883dd2899f1ab680c0ca878640b65309194f4894be7a060"
-  ],
-  "collect.lisp": [
-   "@pipelines/embeddings/collect.lisp",
-   "dc3143aa081ea78b4e287a715c98f2b92b4dc7e00bc036f300349760b12c424e"
-  ],
-  "controls.lisp": [
-   "@pipelines/embeddings/controls.lisp",
-   "12d262d8abef3f6d84b44c05f60547351f65c767263c6fdec73cc2c5edc3cfb5"
   ],
   "crosscheck.mjs": [
    "fixtures/learned-embeddings/crosscheck.mjs",
    "7b81155886e7bf25beb0115fefa3d7c6a8c09a24b108e4b1c9f066e6078860c5"
   ],
-  "features.lisp": [
-   "@pipelines/embeddings/features.lisp",
-   "0bfc1ecd26c2ec53da7286e0bee7db053f1dce477bbf99b9e996cc2d487afc7f"
-  ],
-  "filter.lisp": [
-   "@pipelines/embeddings/filter.lisp",
-   "484acf38c06e6ff0d7b67a108bffffb9423c6271994a157a2b1f7100fd339484"
-  ],
   "run.lisp": [
    "fixtures/learned-embeddings/run.lisp",
-   "243d7936afbe78c8dd2a5441b093169260c5be5954bdd518652bfd070ee69b05"
-  ],
-  "runner.lisp": [
-   "@pipelines/embeddings/runner.lisp",
-   "f05cc2506a83a285ac4db7d3871f6ad52fe6ade0fcf27d63e7b1d0216c911437"
-  ],
-  "score.lisp": [
-   "@pipelines/embeddings/score.lisp",
-   "a98b9d92b7ee04e503d009a256bc9d7e69b4239a443f00259917e9d440341df5"
+   "41e3794b054c5e70d30b8eed0daddf1ca7ca8095707dc133d46fc44ddbe929e6"
   ],
   "sources.txt": [
    "fixtures/learned-embeddings/sources.txt",
    "3a894cf1a2f43a494948272c2f4e8f02b7d97cfebe14a2ccddbfce4a1361bd9b"
-  ],
-  "summary.lisp": [
-   "@pipelines/embeddings/summary.lisp",
-   "afae39f82d302c91b1a14807773588717c76393e4fc35260ff6e1b000ee2e0da"
   ],
   "vectors/b0000.sexp": [
    "fixtures/learned-embeddings/vectors/b0000.sexp",
@@ -402,6 +358,58 @@
   "wasm-retrieval-run.asd": [
    "fixtures/learned-embeddings/wasm-retrieval-run.asd",
    "76b195c1bc5d89fd0ece53d14e5d36b26ade17f2aeaf425803e2154f0cd03763"
+  ],
+  "pipeline.lisp": [
+   "@pipeline.lisp",
+   "cd52715d388f4ee690947a56bd35f19d7d7a82d01252a699221873e0595fd3c3"
+  ],
+  "api/embeddings.lisp": [
+   "@api/embeddings.lisp",
+   "10710e004f9b11368af27ad0fcd3cdca9b53c146d68f7eee2cdd791520643a06"
+  ],
+  "pipelines/embeddings/collect.lisp": [
+   "@pipelines/embeddings/collect.lisp",
+   "08fc3da8e562be8b11fb8c29948455493d6abff509d6d4c7fbe884d5d477bff7"
+  ],
+  "pipelines/embeddings/filter.lisp": [
+   "@pipelines/embeddings/filter.lisp",
+   "9dcc0fe1fbdee9b8fd4623e84efdec097f5d40493756eccbb57bf7a35a80905f"
+  ],
+  "pipelines/embeddings/builds.lisp": [
+   "@pipelines/embeddings/builds.lisp",
+   "8535644e5182f7293f1f5f63613094aec7b3408688151b38fd28052505307f6a"
+  ],
+  "pipelines/embeddings/features.lisp": [
+   "@pipelines/embeddings/features.lisp",
+   "6f2968f08843d1f34c8ed58f1f8fbc2cfd0c6e6571dab6d0c6aa4a170713259c"
+  ],
+  "pipelines/embeddings/abi.lisp": [
+   "@pipelines/embeddings/abi.lisp",
+   "ef3958ca19c0fe1a959c39f530a28d2a030be4dd54c8ebe4be311572e4479780"
+  ],
+  "pipelines/embeddings/client.lisp": [
+   "@pipelines/embeddings/client.lisp",
+   "97edd6c8b045a37912c29d08e18b8657aa87f624a614add10fb695f2a3f91c0e"
+  ],
+  "pipelines/embeddings/batches.lisp": [
+   "@pipelines/embeddings/batches.lisp",
+   "d261342d81390d818e4f7d9793ae70cb15a275113ea12289ff78cb8ca9df2791"
+  ],
+  "pipelines/embeddings/score.lisp": [
+   "@pipelines/embeddings/score.lisp",
+   "7fdacbeaecbce0046d837c4b7ffb921ff3f604f2895be84d5cfcf7524835619d"
+  ],
+  "pipelines/embeddings/controls.lisp": [
+   "@pipelines/embeddings/controls.lisp",
+   "81e474a37c43a455f978e57a83d25bd315fcb2fcfc103c82e08b7b23d6a75767"
+  ],
+  "pipelines/embeddings/summary.lisp": [
+   "@pipelines/embeddings/summary.lisp",
+   "f3003e9965ee12a2573e20fb26d38327126fa7443fd002c6baf8fab6d3a9c6e7"
+  ],
+  "pipelines/embeddings/runner.lisp": [
+   "@pipelines/embeddings/runner.lisp",
+   "b69a2fed29832839814a006924a79506d55006f04c3db35ce0939436cb3010d2"
   ]
  },
  "expected": {

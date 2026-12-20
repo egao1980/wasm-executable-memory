@@ -29,8 +29,8 @@
    "5d710b55b0494d2bd091f1d1bdc229dfc7382ca17116f8c80a4f50bdb534bb2d"
   ],
   "RECURSION.md": [
-   "fixtures/recursive/RECURSION.in.md",
-   "54b9a1d652a83fbbc0b6823d949380416a82276c2e158ff9ac170b1f9abf0230"
+   "drivers/recursive/RECURSION.md",
+   "8fc0e82c06189ed569685cb0013eebed5eb532e0c8a1760fdb5ea531d5df9ba0"
   ],
   "SHA256SUMS": [
    "fixtures/recursive/SHA256SUMS",
@@ -65,8 +65,8 @@
    "a3884f8aef7d6f9c34b7107b0580e6181931244401696f4278b0e95ff569d5e4"
   ],
   "engine/BUILD.md": [
-   "fixtures/discovery/BUILD.in.md",
-   "361752f0bdf8e9f1486a763fd75f336304e54bff2d698510d229db4265304b68"
+   "drivers/recursive/engine/BUILD.md",
+   "8f1e606b55e5522a8cda9ae5d83f40c770200cc0bce72b752662d24fe887a27b"
   ],
   "engine/build.sh": [
    "fixtures/discovery/build.sh",
@@ -419,6 +419,86 @@
   "verify.mjs": [
    "fixtures/recursive/verify.mjs",
    "acb2f9833dba55de0b143e78e4181135421cf411c2d78a3b520e55da14e65f87"
+  ],
+  "pipeline.lisp": [
+   "@pipeline.lisp",
+   "cd52715d388f4ee690947a56bd35f19d7d7a82d01252a699221873e0595fd3c3"
+  ],
+  "api/recursive.lisp": [
+   "@api/recursive.lisp",
+   "07e09089e1a8b3dc2e3e5d7f0688c2267777ebfac83c418333c113034bcd55ec"
+  ],
+  "pipelines/discovery/map-path.lisp": [
+   "@pipelines/discovery/map-path.lisp",
+   "ab2e0b92e7074e550f57e06dda1b6e2835f38dc5d4ec04b4520228af22304bfa"
+  ],
+  "pipelines/discovery/disc-transfer.lisp": [
+   "@pipelines/discovery/disc-transfer.lisp",
+   "c1d13a1fb614b741aa656fec7c77f1b90a0e2e5f5978753387f0ee379f9b436f"
+  ],
+  "pipelines/discovery/disc-tail.lisp": [
+   "@pipelines/discovery/disc-tail.lisp",
+   "b3d17cb3797614937ef88267592a808ad0b252bda3735889a5e60e4500889909"
+  ],
+  "pipelines/discovery/dv.lisp": [
+   "@pipelines/discovery/dv.lisp",
+   "341d2c6c5e9ef1defc29580fff7247357878d8189da3a5a130e2a3812877fcab"
+  ],
+  "pipelines/discovery/disc-sample.lisp": [
+   "@pipelines/discovery/disc-sample.lisp",
+   "245d627042fed48e5dacc77866fee9916dd82edad124dac907b9ca54695db233"
+  ],
+  "pipelines/discovery/disc-leaves.lisp": [
+   "@pipelines/discovery/disc-leaves.lisp",
+   "8fafd6952d9cd0cdfb26bd9c0186739c4813ca670a1a445a3b3e7e7a74eaa543"
+  ],
+  "pipelines/discovery/disc-uses.lisp": [
+   "@pipelines/discovery/disc-uses.lisp",
+   "c3484df6d07ba34862a726bd2f1f681439a9a66016ec038988ee5f765527d62b"
+  ],
+  "pipelines/discovery/disc-move.lisp": [
+   "@pipelines/discovery/disc-move.lisp",
+   "83c3e4158145fe70259f9071ba9536930647825a6b2fe73e700087254ff4313f"
+  ],
+  "pipelines/discovery/disc-guard.lisp": [
+   "@pipelines/discovery/disc-guard.lisp",
+   "651bdb156004bef0a4fb6887ffae469599c924959bb56382e0e0a9d3a82d102d"
+  ],
+  "pipelines/discovery/disc-make.lisp": [
+   "@pipelines/discovery/disc-make.lisp",
+   "2fa63d145207df845ac7eff8d0b18bf10556c0f66e716bd6752b60491377ca75"
+  ],
+  "pipelines/discovery/disc-trace.lisp": [
+   "@pipelines/discovery/disc-trace.lisp",
+   "b17cc225e0006bf31c76ab6c4ca396b8284b4f5b8f6ad90c6f824c0438c401cd"
+  ],
+  "pipelines/recursive/rr-name.lisp": [
+   "@pipelines/recursive/rr-name.lisp",
+   "cee7ac0be53648e591293d6736830d50a649a961c9c7b412c144e5c66d0a5f1e"
+  ],
+  "pipelines/recursive/rr-path.lisp": [
+   "@pipelines/recursive/rr-path.lisp",
+   "5f426ac8134d67ff3802dc190bc36417fbe666b643fef96dddf523f54d56aa46"
+  ],
+  "pipelines/recursive/rr-deep-index.lisp": [
+   "@pipelines/recursive/rr-deep-index.lisp",
+   "9691e46e3ba6c547f5ec8f0e47689c91a56a076c31cef09e1f1b35762c29295a"
+  ],
+  "pipelines/recursive/rr-curve.lisp": [
+   "@pipelines/recursive/rr-curve.lisp",
+   "177481addfc3cc72a1269a748ad1a8ffa1c42f2875ffc609d8211cd8c91836d2"
+  ],
+  "pipelines/recursive/rr-expression.lisp": [
+   "@pipelines/recursive/rr-expression.lisp",
+   "4cd0f8603213cfc66edd68e2b6211e5e8b6efdde809c60afa99f3a89daa05591"
+  ],
+  "pipelines/recursive/rr-relocate.lisp": [
+   "@pipelines/recursive/rr-relocate.lisp",
+   "e0bed4e68b79fb616da49135f65fb65447fbd5cd28268ca4744d3958f79dc746"
+  ],
+  "pipelines/recursive/rr-count-paths.lisp": [
+   "@pipelines/recursive/rr-count-paths.lisp",
+   "779d032557fd14ea5217c3bd02859e6377dcce5d4ac2fe3d91015391211ef4df"
   ]
  },
  "expected": {

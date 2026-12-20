@@ -36,8 +36,8 @@
    "c98a379da0ce9940943a27a22be2dc34843809f6de34b91c019e1cdf4996f6d3"
   ],
   "README.md": [
-   "fixtures/incremental/README.in.md",
-   "079e653dcf55f2ef039a6c2854198af0907186b2eaaf3db713a1cb0815b60411"
+   "drivers/incremental/README.md",
+   "b65b0acf189b142ce6b6a98b21486b07d6426171f0f1090b8523b0b29ca43a61"
   ],
   "after.sha256": [
    "fixtures/incremental/after.sha256",
@@ -206,6 +206,54 @@
   "verify.mjs": [
    "fixtures/incremental/verify.mjs",
    "c8c139219f585b00ab10613aebc2a28715d13a86fc643ed44cc7a4a18e458d05"
+  ],
+  "pipeline.lisp": [
+   "@pipeline.lisp",
+   "cd52715d388f4ee690947a56bd35f19d7d7a82d01252a699221873e0595fd3c3"
+  ],
+  "api/incremental.lisp": [
+   "@api/incremental.lisp",
+   "0280b80b6873b2ea042bd5487b1a5a85683b235ec41c4855f2c861f89afdcc67"
+  ],
+  "pipelines/resize/fields-of.lisp": [
+   "@pipelines/resize/fields-of.lisp",
+   "a9f3fdc649a98a354682c5b38fa2541b4afda3fa3e3db594f5a95a7f752bbda1"
+  ],
+  "pipelines/blind/emit-module.lisp": [
+   "@pipelines/blind/emit-module.lisp",
+   "8c3ef57b2f0f144bb48e06bce870b534c398a5028ec5a0261856d676cc9a5101"
+  ],
+  "pipelines/heldout/anon-scan.lisp": [
+   "@pipelines/heldout/anon-scan.lisp",
+   "b9d80868d53f6aaa3de908f2d578ed1cc44b25fb9ca41293db412ef32c30bf5a"
+  ],
+  "pipelines/heldout/mod-fields.lisp": [
+   "@pipelines/heldout/mod-fields.lisp",
+   "32e5d0aae2372981f12d278a7e0780bedf6ab3129142dce082a5b54207aec502"
+  ],
+  "pipelines/incremental/curated.lisp": [
+   "@pipelines/incremental/curated.lisp",
+   "988d72d1c34c5ea0c38fe3fa00814b6c33ec40b98ddfabe7ac61a146eb282399"
+  ],
+  "pipelines/incremental/key-selection.lisp": [
+   "@pipelines/incremental/key-selection.lisp",
+   "e65e3bc8d2b139c7f6c4e6efc4ed35b64c08654cfa84af0432a1cb363d1a33b4"
+  ],
+  "pipelines/incremental/write-d.lisp": [
+   "@pipelines/incremental/write-d.lisp",
+   "b6147cf9a52d6cf2458d47873a6408b13e8a602e3857ce049fc1eb986ebfa367"
+  ],
+  "pipelines/incremental/e-plan.lisp": [
+   "@pipelines/incremental/e-plan.lisp",
+   "d29c0e470f37d045c3934b129a4c53e191199b43a54469ec953d5f1410117206"
+  ],
+  "pipelines/incremental/e-whole.lisp": [
+   "@pipelines/incremental/e-whole.lisp",
+   "6638628408f7a0c415bfaf6fd093d91931f1a846124d9421b32aae0975fceb52"
+  ],
+  "pipelines/incremental/link-bank.lisp": [
+   "@pipelines/incremental/link-bank.lisp",
+   "56ea89cd042ae63f90c08de21f73e11c8c6b25a978bcbc4e7881bf7a17a7fe42"
   ]
  },
  "expected": {

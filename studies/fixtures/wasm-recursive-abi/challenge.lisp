@@ -1,4 +1,4 @@
-(in-package :cl-user)
+(in-package #:wasm-analysis.recursive-abi)
 ;; Challenge side. Each decoder reads its fields from the wire, then advances
 ;; to the enclosed record. Guarded header lengths are part of this corpus.
 (defun r-foreign (layout id)
@@ -61,7 +61,6 @@
     (stack-wasm:validate-module app)
     (stack-wasm:write-wasm app :stream out :names nil :comments nil))))
 
-(defun r-tag (plan) (format nil "~{~(~a~)~^_~}" (loop for (op k) in plan collect (format nil "~a~d" op k))))
 (defun r-layout (path seed)
  (loop for op in path for i from 0
   for b = (ldb (byte 1 (+ 5 (* i 3))) seed)
@@ -94,3 +93,25 @@
            (r-emit plan "oracle" label)
            (format s "~a,~d,~a,~(~{~a~}~),~a~%" b j label path (r-tag plan))))))
   counter))
+
+(defun r-stress-generate ()
+ (with-open-file (s (mx "stress-key.csv") :direction :output :if-exists :supersede)
+  (write-line "bank,index,opaque,convention,layout" s)
+  (loop for b in *variants* for v from 0
+   for mod = (stack-wasm:read-wasm (asdf-wasm:module-bytes "loop-assets" b) :names nil :comments nil)
+   do
+    (dotimes (i 14)
+     (let* ((j (+ i (* v 14)))
+            (id (stack-wasm:idx-value (stack-wasm:export-index
+             (find (mf j) (stack-wasm:module-exports mod) :key #'stack-wasm:export-name :test #'equal)))))
+      (loop for group in '(repeat gap double) for k from 0
+        for label = (format nil "s~3,'0d" (mod (+ 17 (* 43 (+ j (* k 84)))) 252))
+        for path = (if (eq group 'repeat) '(v a m u v) '(v a m u))
+        for plan = (r-layout path (* 7919 (+ 61 j (* 279 k))))
+        do
+         (case group
+          (gap (setf (second (assoc 'a plan)) 20))
+          (double (setf (second (assoc 'v plan)) 20)))
+         (r-extract mod id (mx (format nil "stress/~a.wasm" label)) plan)
+         (r-emit plan "extra-controls" label)
+         (format s "~a,~d,~a,~(~a~),~a~%" b j label group (r-tag plan))))))))

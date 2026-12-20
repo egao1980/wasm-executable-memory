@@ -36,10 +36,6 @@
    "fixtures/wasm-loop-reuse/alternatives.txt",
    "8f92af4e778e91ae740841734fba1dd59f22100213d9a373909b13c809735278"
   ],
-  "base.lisp": [
-   "@pipelines/abi/base.lisp",
-   "e34927ffab1fa25744a6254b64e8f89e8bba07b04d8c9b4cae11efdd1ef9359a"
-  ],
   "build/apple0.wasm": [
    "fixtures/wasm-loop-reuse/build/apple0.wasm",
    "521734caaee65b65c912149852cee3a91ceeeea83007b8aefab226b73cbbd688"
@@ -70,7 +66,7 @@
   ],
   "challenge.lisp": [
    "fixtures/wasm-abi-discovery/challenge.lisp",
-   "e5d4ff4f9e1e56766e90f692a8fe3e06ffb23eb87eb318c4e3eb424991c2eebc"
+   "c77a1eccb42b0cd299ee8248e1022895fb29d5491203b01d2a95ac2f6c66219b"
   ],
   "cl-repo.lock": [
    "fixtures/wasm-abi-discovery/cl-repo.lock",
@@ -83,14 +79,6 @@
   "demo.html": [
    "fixtures/wasm-abi-discovery/demo.html",
    "6bd6fb50b672184177bf0c9b9d857c638ea30eb448cfc1ba8b60aa900227f8d8"
-  ],
-  "discovery.lisp": [
-   "@pipelines/abi/discovery.lisp",
-   "afddd4624e3cc866cf3c97c8143d66c7fd158df2a3a436a7b8d30cd11cf155c2"
-  ],
-  "evaluate.lisp": [
-   "@pipelines/abi/evaluate.lisp",
-   "c29b015478e4285dfca05b96ab54e91f8a776e835d52e139e2844f723d9bc2ce"
   ],
   "manifest.csv": [
    "fixtures/wasm-loop-reuse/manifest.csv",
@@ -136,17 +124,9 @@
    "fixtures/wasm-abi-discovery/previous.csv",
    "4d445715ca9183e60eabbb1449b45374137512cf01ea5e296f3cae337b58e27a"
   ],
-  "profiles.lisp": [
-   "@pipelines/abi/profiles.lisp",
-   "c5b8aa101d2d65db4f78ea78604ea8352ffecc7748b28252ec0ad3b0aefaa20f"
-  ],
   "run.lisp": [
    "fixtures/wasm-abi-discovery/run.lisp",
-   "0f4d25c4cdf1d26d4f3c6718636b65548fd56e94c44b9de83f98b1a720b1946f"
-  ],
-  "solve.lisp": [
-   "@pipelines/abi/solve.lisp",
-   "ba68c1f29244e8e656a477f2e7c33022e05762c37775b6f98fa4c3661ffe22f0"
+   "6cc6ae125e8ff14854a6b690a2523904ca12f8b6466c3c9c38a741e4d275ac17"
   ],
   "sources.txt": [
    "fixtures/wasm-loop-reuse/sources.txt",
@@ -159,6 +139,34 @@
   "wasm-retrieval-run.asd": [
    "fixtures/wasm-abi-discovery/wasm-retrieval-run.asd",
    "76b195c1bc5d89fd0ece53d14e5d36b26ade17f2aeaf425803e2154f0cd03763"
+  ],
+  "pipeline.lisp": [
+   "@pipeline.lisp",
+   "cd52715d388f4ee690947a56bd35f19d7d7a82d01252a699221873e0595fd3c3"
+  ],
+  "api/abi.lisp": [
+   "@api/abi.lisp",
+   "8e83d1a4d9f6cc43202812c5a43a77e257271188589482de04837743e6ffc66d"
+  ],
+  "pipelines/abi/base.lisp": [
+   "@pipelines/abi/base.lisp",
+   "bb9eb0f22c23be534bd52528fa663d44165bc330898040acc4bde49769134446"
+  ],
+  "pipelines/abi/discovery.lisp": [
+   "@pipelines/abi/discovery.lisp",
+   "61e5589686b66c4e9e98bbd192ca38d5ad622d56c529a4ff6980eeb750cd637b"
+  ],
+  "pipelines/abi/profiles.lisp": [
+   "@pipelines/abi/profiles.lisp",
+   "25a894100ccea2d11cec14f7966670bd0ae66f986b482ceb27d92eed211645d3"
+  ],
+  "pipelines/abi/solve.lisp": [
+   "@pipelines/abi/solve.lisp",
+   "c7940de2531f76616043267402e2f7ebca7365cb4770736476e0a638447f7f74"
+  ],
+  "pipelines/abi/evaluate.lisp": [
+   "@pipelines/abi/evaluate.lisp",
+   "a30a1a29e833088ae0eee9e1e1fd0176037eab6fa456e2917fe0fb9b7e0265ef"
   ]
  },
  "expected": {
