@@ -1,0 +1,4 @@
+((:EQUIVALENT 756) (:DIFFERENT 70))
+756 certificates checked from disk
+{ replayed: 70, relocated: 70, distinctWords: 5, earlierProbeHits: 65 }
+{ equivalent: 756, different: 70, unknown: 0, incorrect: 0 }
