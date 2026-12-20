@@ -1,0 +1,19 @@
+Reference matches original outside the export section.
+221310 matching calls across 12295 cases per export. NaNs compared as NaNs.
+catmull_rom max absolute error 6.719492375850677e-7 weights at 0, 0.5, 1, 1.5, 2: [ 1, 0.5625, 0, -0.0625, 0 ]
+mitchell max absolute error 4.0186569124148197e-7 weights at 0, 0.5, 1, 1.5, 2: [
+  0.8888888955116272,
+  0.5347222685813904,
+  0.05555566027760506,
+  -0.03472216799855232,
+  0
+]
+triangle max absolute error 0 weights at 0, 0.5, 1, 1.5, 2: [ 1, 0.5, 0, 0, 0 ]
+lanczos3 max absolute error 1.2565564011524089e-7 weights at 0, 0.5, 1, 1.5, 2: [
+  1,
+  0.6079270839691162,
+  -2.301318602349056e-8,
+  -0.13509491086006165,
+  1.1506592123566861e-8
+]
+All 256 byte round trips passed. Four-tap interpolation: [ 0, 51, 127, 203, 255 ]

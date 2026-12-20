@@ -1,0 +1,19 @@
+{
+  "E": {
+    "package": "lz4-wasm",
+    "version": "0.9.2",
+    "url": "https://registry.npmjs.org/lz4-wasm/-/lz4-wasm-0.9.2.tgz",
+    "npmIntegrity": "sha512-8Y/OvG/nTQNWR242NhLmjI7VzLMRKFaxg/+Pxi/vkczgFdrS4qiJ8l6n30XyNJyc0TB5C66Ncdjq345Kx5XsvQ==",
+    "path": "package/lz4_wasm_bg.wasm",
+    "sha256": "c858f9884d964ec49294b0c09d3330d6b0a640da850dbeb5f9c491e1a3dd58cb",
+    "license": "MIT",
+    "revision": "08ab363930b22745fdbf3c015224a1710d2c4369",
+    "maskedSha256": "c98a379da0ce9940943a27a22be2dc34843809f6de34b91c019e1cdf4996f6d3",
+    "originalCodeUnchanged": true,
+    "codeSha256": "9aefe601443133b80c38a0d061cd63ac49fc51a4aa6cea01554cb4d2cde384f5",
+    "licenseFiles": [
+      "E-LICENSE_APACHE",
+      "E-LICENSE_MIT"
+    ]
+  }
+}

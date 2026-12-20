@@ -2,6 +2,16 @@
 
 A running program can keep what it learns. This experiment extracts functions from WebAssembly binaries, stores them with their contracts and specializes one frequently used routine without losing its original behavior.
 
+## Replay the research
+
+The [study catalog](studies/README.md) covers 27 experiments from extracting a function to discovering an opaque interface. [По-русски](studies/README.ru.md). The shared [toolkit](https://github.com/egao1980/wasm-analysis-tools) is pinned once under verification/tools. Initialize it before running any builds.
+
+```sh
+git submodule update --init --recursive
+node studies/replay.mjs list
+node studies/replay.mjs wasm-reuse /tmp/wasm-first-run
+```
+
 ## Try it
 
 Run `git submodule update --init verification/tools` and then `node verification/replay.mjs --saved` to reproduce 70 incorrect Wasm substitutions that survived ordinary tests. The [experiment](verification/README.md) uses a pinned revision of the [public Wasm analysis tools](https://github.com/egao1980/wasm-analysis-tools) to check 756 equivalent pairs under an explicit memory contract.

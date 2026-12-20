@@ -1,0 +1,2 @@
+Exact shape locations 1564 calls 6406144
+Cross-shape pairs 638 survived 81 unique additional shapes 59

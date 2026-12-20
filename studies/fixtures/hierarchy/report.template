@@ -1,0 +1,77 @@
+<style>
+h1{max-width:22ch}.flow{align-items:flex-start}.flow span{padding-top:.8rem}.flow div{min-width:130px}.flow b{font-size:1.05rem}
+.bigdata{display:flex;gap:18px;flex-wrap:wrap;margin:24px 0}.bigdata div{flex:1;min-width:135px}.bigdata strong{display:block;font:2rem Georgia,serif}
+.words{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px;margin:14px 0}.word{text-align:center;background:var(--soft);padding:.6em 0;border-radius:5px}.word.active{background:var(--accent);color:var(--paper)}.word b{display:block;font:1.2rem monospace}.word small{font-size:.74rem}
+.bars{display:grid;grid-template-columns:minmax(130px,1fr) 1.5fr 54px;align-items:center;gap:10px;padding:7px 0}.bars .track{margin:0;height:14px}.bars b{text-align:right}.bars span{overflow-wrap:anywhere}
+@media(max-width:540px){.bars{font-size:.82rem;grid-template-columns:108px 1fr 48px;gap:5px}.flow div{min-width:0;overflow-wrap:anywhere}.word small{font-size:.65rem}.word b{font-size:.88rem}}
+</style>
+<header><span class="label">WASM / 10 · <span id="title"></span></span><div><button id="en">EN</button> <button id="ru">RU</button></div></header>
+<main id="main"></main>
+<script>
+const data=__DATA__,$=id=>document.getElementById(id)
+let ru=location.hash==='#ru'||(!location.hash&&__RU__),other=false,compact=false,edge=false,arm='online'
+const t=(en,rus)=>ru?rus:en,fmt=n=>n.toLocaleString(t('en-US','ru-RU')),on=(k,b)=>$(k).setAttribute('aria-pressed',String(b))
+const modules=Object.fromEntries(Object.entries(data.binary).map(([name,str])=>[name,new WebAssembly.Module(Uint8Array.from(atob(str),c=>c.charCodeAt(0)))]))
+const instance=(name,host={})=>new WebAssembly.Instance(modules[name],host).exports
+const sourceNames=()=>({online:t('Earlier kernels','Предыдущие ядра'),two:t('Two supporting libraries','Два источника'),warm:t('All 497 available','Все 497 доступны')})
+function draw(){
+document.documentElement.lang=t('en','ru')
+on('en',!ru);on('ru',ru)
+$('title').textContent=t('Executable memory','Исполняемая память')
+$('main').innerHTML=`
+<section><h1>${t('Can an agent build with Wasm alone?','Может ли агент собирать приложения из Wasm?')}</h1>
+<p class="lead">${t('A request can itself be executable. This prototype reads a small Wasm contract, finds an implementation by its memory effects, links it, and checks a smaller version.','Запрос сам может быть исполняемым. Прототип читает контракт Wasm, находит реализацию по её действиям с памятью, компонует модуль и проверяет уменьшенную версию.')}</p>
+<div class="flow">${[t('Request','Запрос'),t('Match','Поиск'),t('Build','Сборка'),t('Verify','Проверка')].map((s,i)=>'<div><b>'+s+'</b><small>'+['record_v1','497 → 42','278 B → 143 B','check() → 1'][i]+'</small></div>').join('<span>→</span>')}</div>
+</section>
+<section><span class="label">01 / ${t('Runnable example','Живой пример')}</span>
+<h2>${t('Two requests, one underlying procedure','Два запроса, одна общая процедура')}</h2>
+<p>${t('Both contracts specify six 32-bit writes in a 40-byte record. Four words come from the caller. Two are contract constants. The selected adapter calls a parent which calls kernel 415 twice.','Оба контракта задают шесть 32-битных записей в структуру размером 40 байтов. Четыре слова передаёт вызывающий код, ещё два задаёт контракт. Выбранный адаптер вызывает процедуру, которая дважды обращается к ядру 415.')}</p>
+<div class="panel">
+<div class="tabs"><button id="r1">${t('Request A','Запрос A')}</button><button id="r2">${t('Request B','Запрос B')}</button></div>
+<div class="tabs"><button id="linked">${t('Linked','С вызовами')} · 278 B</button><button id="compact">${t('Specialized','Компактный')} · 143 B</button></div>
+<div class="tabs"><button id="fits">${t('40 bytes available','Доступно 40 байт')}</button><button id="short">${t('39 bytes available','Доступно 39 байт')}</button></div>
+<label>${t('First payload word','Первое слово данных')} <b id="amount"></b><input id="payload" type="range" value="77" min="1" max="255"></label>
+<div id="live" aria-live="polite"></div></div>
+<p class="note">${t('The browser executes the actual compiled modules. The builder ran offline. The contract specifies effects and the compiler adds the bounds check. Each build reproduced the same bytes twice. The small version saves 135 bytes. No speed claim follows.','В браузере исполняются готовые модули. Сборка выполнена заранее. Контракт задаёт эффекты, компилятор добавляет проверку границ. Повторные сборки дали одинаковые байты. Компактная версия экономит 135 байт. Скорость не измерялась.')}</p>
+<details><summary>${t('What was checked?','Что проверялось?')}</summary><p>${t('For this narrow instruction subset, a symbolic checker expands direct calls, substitutes inputs, and compares the ordered writes with the contract. On the admitted range no address addition wraps. The checked wrapper rejects short buffers before it writes. This argument assumes private linear memory and excludes concurrent interference.','Для ограниченного подмножества инструкций анализатор раскрывает прямые вызовы, подставляет входы и сверяет порядок записей с контрактом. На разрешённом диапазоне нет переполнения адреса. Если места не хватает, проверенная обёртка возвращает отказ до записи. Предполагается изолированная память без конкурентного доступа.')}</p><p>${t('All 1,024 host comparisons agreed. Generated Wasm tests accepted all four matching builds and rejected all four mismatches. This is a restricted translation check. Larger loops and imported effects require additional reasoning.','Все 1 024 сравнения прошли. Сгенерированные тесты Wasm приняли все четыре подходящие сборки и отклонили четыре несовпадения. Такая проверка применима к ограниченному классу преобразований. Для циклов и внешних эффектов нужны дополнительные методы.')}</p></details>
+</section>
+<section><span class="label">02 / ${t('Proposed architecture','Проект системы')}</span>
+<h2>${t('An agent proposes. A small runtime decides.','Агент предлагает, среда проверяет')}</h2>
+<p>${t('The design below extends the demonstration. Today Lisp performs analysis and linking, and Node runs the experiments. Wasm is already the format of the requests, implementations and generated tests.','Ниже показано возможное развитие прототипа. Сейчас анализ и компоновка выполняются на Lisp, эксперименты запускает Node. Запросы, реализации и сгенерированные тесты уже представлены в Wasm.')}</p>
+${[
+[t('1. Describe the goal','1. Описать цель'),t('Encode inputs, outputs, permitted effects, resource limits and examples in a versioned Wasm contract. When requirements are incomplete, return unresolved choices explicitly.','Задать входы, выходы, допустимые эффекты, лимиты и примеры в версионируемом контракте Wasm. Неопределённые решения возвращать явно.')],
+[t('2. Index executable knowledge','2. Создать исполняемую память'),t('Store a content-addressed module, typed interface, effects, assumptions, tests, counterexamples, provenance and proof scope for every implementation. Keep multiple implementations per contract.','Хранить для каждой реализации модуль с адресацией по содержимому, типы, эффекты, допущения, тесты, контрпримеры, происхождение и область доказательства. Один контракт может иметь несколько реализаций.')],
+[t('3. Analyze an unfamiliar module','3. Изучить неизвестный модуль'),t('Use purpose and ABI notes to propose hypotheses. Inspect imports, call graph, memory reads and writes. Test hypotheses on isolated instances. Record what remains unknown.','Использовать описание назначения и ABI как гипотезы. Изучить импорты, граф вызовов, чтения и записи. Проверять гипотезы в изолированных экземплярах. Фиксировать неизвестное.')],
+[t('4. Compose or replace','4. Собрать или заменить'),t('Search by contracts and effects, link adapters, and specialize constants. For an existing application retain the original as an oracle and use a fallback when a guard fails.','Искать по контрактам и эффектам, связывать адаптеры и подставлять константы. Для существующего приложения сохранить оригинал как эталон и путь возврата при нарушении условий.')],
+[t('5. Verify and replay','5. Проверить и воспроизвести'),t('Independently check types, effects, differential tests and proof obligations. Pin the memory snapshot, tools, host imports and budgets. Sort candidates and break ties by digest. Store the accepted plan and replay it without asking a model to regenerate it.','Независимо проверять типы, эффекты, сравнительные тесты и доказательства. Фиксировать снимок памяти, инструменты, импорты и лимиты. При равенстве выбирать по хешу. Сохранять принятый план и воспроизводить его без повторной генерации моделью.')]
+].map(([h,p])=>'<details><summary>'+h+'</summary><p>'+p+'</p></details>').join('')}
+</section>
+<section><span class="label">03 / ${t('12-library experiment','Эксперимент на 12 библиотеках')}</span>
+<h2>${t('What did hierarchy add?','Что дала иерархия?')}</h2>
+<div class="bigdata"><div><strong>497 → 42</strong>${t('kernels → pair templates','ядра → шаблоны пар')}</div><div><strong>+187</strong>${t('recognized positions','распознанных позиций')}</div><div><strong>+36</strong>${t('reached positions','выполненных позиций')}</div></div>
+<p>${t('At each step, search earlier binaries for the same two kernel calls, operand wiring and intervening operations. Require a previous example. Replay checks the exact order of child calls and compares outputs and final memory to the original.','На каждом шаге ищем в предыдущих модулях те же два вызова, связи операндов и операции между ними. Требуется предыдущий пример. При повторном запуске сверяются порядок вызовов, результаты и итоговая память.')}</p>
+<div class="tabs">${Object.entries(sourceNames()).map(([k,v])=>'<button id="'+k+'">'+v+'</button>').join('')}</div><div id="chart" class="panel" aria-live="polite"></div>
+<p>${t('With chronological admission, 24 of 78 sites ran. Of 1,041 parent calls, 109 were at sites adding coverage. The remaining calls regrouped existing matches. All 36 new positions were inside child regions. The code between them was already covered.','В хронологическом запуске сработали 24 из 78 участков. Из 1 041 вызова родительских процедур 109 пришлись на участки с новым охватом. В остальных случаях группировались уже известные совпадения. Все 36 новых позиций относятся к дочерним участкам. Код между ними уже был охвачен.')}</p>
+<p class="warn">${t('The full archive includes knowledge from the evaluation targets. Its fair comparison is 8,718 → 8,769. The chronological comparison is 8,618 → 8,654. The linked binaries grew by 5,448 bytes. Results depend on this corpus and workload.','Полный архив включает знания из самих проверяемых модулей. Сопоставимые значения для него — 8 718 → 8 769. Хронологический результат — 8 618 → 8 654. Суммарный размер модулей вырос на 5 448 байт. Выводы зависят от набора модулей и тестов.')}</p>
+</section>`
+for(const k of ['r1','r2','linked','compact','fits','short'])$(k).onclick=()=>{if(k.startsWith('r'))other=k==='r2';else if(k==='linked'||k==='compact')compact=k==='compact';else edge=k==='short';demo()}
+for(const k of Object.keys(sourceNames()))$(k).onclick=()=>{arm=k;chart()}
+$('payload').oninput=demo;demo();chart()
+}
+function demo(){
+for(const [k,v] of Object.entries({r1:!other,r2:other,linked:!compact,compact,fits:!edge,short:edge}))on(k,v)
+const p=other?'other-':'',target=p+(compact?'compact':'linked'),spec=instance(p+'request').record_v1()
+const memory=new WebAssembly.Memory({initial:1}),env={memory},app=instance(target,{env}),bytes=new Uint8Array(memory.buffer),v=new DataView(memory.buffer)
+const positive=instance(p+'tests',{env,app}).check(),negative=instance((other?'':'other-')+'tests',{env,app}).check()
+bytes.fill(0);const ptr=65536-40+Number(edge),val=+$('payload').value,ok=app.run(ptr,val,42,17,9)
+$('amount').textContent=val
+$('live').innerHTML='<output>'+target+'.wasm · run() → '+ok+'</output><div class="words">'+Array.from({length:10},(_,i)=>{const inside=ptr+4*i+4<=65536;return '<div class="word '+(ok&&[0,4,8,12,16,36].includes(4*i)?'active':'')+'"><small>+'+4*i+'</small><b>'+(inside?v.getUint32(ptr+4*i,true):'—')+'</b></div>'}).join('')+'</div><p>'+(ok?t('Six words written','Записано шесть слов'):t('Rejected before the first write','Отказ до первой записи'))+'</p><output>'+t('Matching test','Свой тест')+' → '+positive+' · '+t('Other test','Чужой тест')+' → '+negative+'</output>'
+}
+function chart(){
+for(const k of Object.keys(sourceNames()))on(k,arm===k)
+const warm=arm==='warm',base=warm?'warmFlat':'rescan',m=data.main
+$('chart').innerHTML='<div class="row"><strong>'+fmt(m.totals[base].workIns)+' → '+fmt(m.totals[arm].workIns)+'</strong><small>'+t('Extra positions reached','Прирост выполнения')+'</small></div>'+m.rows.map(r=>{let n=r[arm]-r[base];return '<div class="bars"><span>'+r.id+' '+r.name.replace('-wasm','')+'</span><div class="track"><i style="width:'+n/37*100+'%"></i></div><b>'+(n?'+':'')+n+'</b></div>'}).join('')
+}
+for(const k of ['en','ru'])$(k).onclick=()=>{ru=k==='ru';location.hash=k;draw()}
+window.onhashchange=()=>{ru=location.hash==='#ru';draw()};draw()
+</script></html>

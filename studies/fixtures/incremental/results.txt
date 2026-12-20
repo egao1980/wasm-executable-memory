@@ -1,0 +1,16 @@
+original 120 encodes and 240 decodes passed
+base 120 encodes and 240 decodes passed
+base-hits 120 encodes and 240 decodes passed
+{"sites":82,"helpers":48,"parents":25,"instructions":472,"reached":15,"active":13,"activeParents":11,"activeIns":75,"host":1364,"compress":2547,"decompress":1520} {"sites":0,"helpers":0,"parents":0,"instructions":0,"reached":0,"active":0,"activeParents":0,"activeIns":0,"host":0,"compress":0,"decompress":0}
+plus 120 encodes and 240 decodes passed
+plus-hits 120 encodes and 240 decodes passed
+{"sites":92,"helpers":53,"parents":27,"instructions":543,"reached":19,"active":15,"activeParents":12,"activeIns":103,"host":1364,"compress":24858,"decompress":1520} {"sites":12,"helpers":7,"parents":10,"instructions":81,"reached":5,"active":3,"activeParents":5,"activeIns":33,"host":1168,"compress":24238,"decompress":848}
+base3 120 encodes and 240 decodes passed
+base3-hits 120 encodes and 240 decodes passed
+{"sites":18,"helpers":11,"parents":10,"instructions":151,"reached":0,"active":0,"activeParents":0,"activeIns":0,"host":0,"compress":0,"decompress":0} {"sites":0,"helpers":0,"parents":0,"instructions":0,"reached":0,"active":0,"activeParents":0,"activeIns":0,"host":0,"compress":0,"decompress":0}
+plus3 120 encodes and 240 decodes passed
+plus3-hits 120 encodes and 240 decodes passed
+{"sites":25,"helpers":15,"parents":14,"instructions":207,"reached":3,"active":2,"activeParents":3,"activeIns":23,"host":1168,"compress":1932,"decompress":848} {"sites":7,"helpers":4,"parents":6,"instructions":56,"reached":3,"active":2,"activeParents":3,"activeIns":23,"host":1168,"compress":1932,"decompress":848}
+Native liblz4 version 11101
+Native reference blocks validated 120
+Native decoding of Wasm outputs passed 120

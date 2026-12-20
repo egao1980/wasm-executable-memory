@@ -1,0 +1,9 @@
+build	parent	shape	source	name	ops	instructions
+fixed	2	11	expressions	f2	2	5
+fixed	2	14	expressions	f2877	2	5
+fixed	2	12	expressions	f2883	2	5
+fixed	2	13	expressions	f1795	2	5
+growing	2	11	expressions	f2	2	5
+growing	2	14	expressions	f2877	2	5
+growing	2	12	expressions	f2883	2	5
+growing	2	13	expressions	f1795	2	5

@@ -1,0 +1,2 @@
+id	params	result	ops	sites	source	wat
+0	i32,i32,i32	i32	4	1		(select (i32.gt_s (local.get 0) (local.get 1)) (i32.lt_s (local.get 0) (local.get 1)) (i32.eq (local.get 2) (i32.const 1)))

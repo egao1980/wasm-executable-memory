@@ -1,0 +1,4 @@
+06 qoi-wasm 3 static 20 46 reached 20 46 procedures 4 loops 0 writes 2 calls 8
+08 wasm-diff 3 static 1387 5472 reached 495 2478 procedures 237 loops 3 writes 152 calls 7581947
+09 mandelbrot-wasm 3 static 638 2016 reached 83 307 procedures 26 loops 1 writes 19 calls 1386445
+12 h3-wasm 16 static 2022 3358 reached 19 35 procedures 2 loops 0 writes 1 calls 128

@@ -1,0 +1,44 @@
+{
+  "same-paired": {
+    "trials": 840,
+    "correct": 840,
+    "passed": 840,
+    "wrong": 0,
+    "declined": 0
+  },
+  "same-absent": {
+    "trials": 840,
+    "correct": 840,
+    "passed": 840,
+    "wrong": 0,
+    "declined": 840
+  },
+  "same-rewrite": {
+    "trials": 336,
+    "correct": 336,
+    "passed": 336,
+    "wrong": 0,
+    "declined": 0
+  },
+  "cross-paired": {
+    "trials": 960,
+    "correct": 960,
+    "passed": 960,
+    "wrong": 0,
+    "declined": 0
+  },
+  "cross-absent": {
+    "trials": 960,
+    "correct": 960,
+    "passed": 960,
+    "wrong": 0,
+    "declined": 960
+  },
+  "cross-rewrite": {
+    "trials": 384,
+    "correct": 384,
+    "passed": 384,
+    "wrong": 0,
+    "declined": 0
+  }
+}

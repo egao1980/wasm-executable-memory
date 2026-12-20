@@ -1,0 +1,77 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Wasm · Semantic retrieval / Семантический поиск</title>
+<style>
+:root{color-scheme:light dark;--ink:light-dark(#172d33,#d9edf1);--accent:light-dark(#036b73,#54dace);--rule:color-mix(in srgb,currentColor 20%,transparent);--shade:color-mix(in srgb,var(--accent) 8%,transparent)}
+body{color:var(--ink);font:16px/1.52 system-ui;margin:3em auto;padding:0 5%;max-width:950px}button,select,input{font:inherit;color:inherit;padding:.39em .55em;border:1px solid var(--rule);border-radius:7px;max-width:100%;box-sizing:border-box}button,select{cursor:pointer}h1{line-height:1.1;font-size:clamp(28px,5vw,48px);letter-spacing:-.035em}h2{margin:1.4em 0 .4em;font-size:1.25rem}header,section,nav{display:flex;gap:12px;flex-wrap:wrap;align-items:center}header{justify-content:space-between;letter-spacing:.05em;color:var(--accent)}nav{font-size:.92em}nav span{padding:.4em .6em;background:var(--shade);border-radius:5px}table{width:100%;font-size:.94em;border-collapse:collapse;font-variant-numeric:tabular-nums}th,td{border-bottom:1px solid var(--rule);padding:.55em .22em;text-align:right}th:first-child,td:first-child{text-align:left}tr:last-child{color:var(--accent);font-weight:600}small{display:block;margin:.5em 0}article{background:var(--shade);border-radius:10px;padding:1.2em;margin-top:1em}pre{white-space:pre-wrap;overflow-wrap:anywhere}input{width:5em}output{font:600 1.2em monospace;color:var(--accent)}summary{cursor:pointer}details{margin:1.4em auto}label{max-width:100%}strong{color:var(--accent)}@media(max-width:580px){table{font-size:.78em}body{margin:1em auto}section{gap:7px}}
+</style>
+<header><b>WASM / 05 × 05</b><button id="lang">Русский</button></header>
+<h1 id="heading"></h1><p id="intro"></p><nav id="flow"></nav>
+<h2 id="h1"></h2><section><select id="mode" aria-label="Observations"></select><label><span id="cap"></span> <input type="number" min="1" max="32" value="18" id="budget"></label></section>
+<table id="results" aria-live="polite"></table>
+<small id="note"></small>
+<h2 id="h2"></h2><section><select id="task" aria-label="Task"></select><select id="arm" aria-label="Memory"></select></section>
+<article><div id="status"></div><pre id="expr"></pre><section id="live"><label>x <input id="x" type="number" min="0" max="255" value="65"></label><label>y <input id="y" type="number" min="0" max="255" value="97"></label><output id="out"></output></section></article>
+<p id="feedback"></p>
+<details open><summary id="h3"></summary><p id="why"></p><table id="probes"></table></details>
+<p id="limits"></p>
+<script>
+const D=DATA_HERE
+const el=id=>document.getElementById(id),set=(id,v)=>el(id).textContent=v
+let ru=false,app
+const l=(en,r)=>ru?r:en
+const ids=['t04','t05','t09','t10','t14','t15','t19','t20','t24','t25']
+const names=['Линейный свет','Наложение с округлением','Полные комплекты','Отгрузка с резервом','Первый перевод строки','Сравнение без учёта регистра','Шаги до зоны цели','Адрес ячейки карты','Бонус за минимальный проигрыш','Очки до победы']
+const arms=['plain','syntax','base','same','other','all']
+function options(id,keys,labels,initial){
+ const old=el(id).value
+ el(id).innerHTML=keys.map((k,i)=>'<option value="'+k+'">'+labels[i]+'</option>').join('')
+ el(id).value=keys.includes(old)?old:initial
+}
+function table(id,rows){el(id).innerHTML=rows.map((r,i)=>'<tr>'+r.map(v=>i?'<td>'+v+'</td>':'<th>'+v+'</th>').join('')+'</tr>').join('')}
+const labels=()=>l(['Primitives','Structural','Base','Base + own','Base + others','All semantic'],['Примитивы','Структура','База','База и своя','База и другие','Вся память'])
+function render(){
+ document.documentElement.lang=ru?'ru':'en'
+ set('lang',l('Русский','English'))
+ set('heading',l('What can behavior recover?','Что можно узнать по поведению?'))
+ set('intro',l('On ten held-out tasks the old search solved two. Fitting simpler relations raised that to eight. Memory shortened the plans for six of them.','Прежний поиск решил две из десяти контрольных задач. Разложение поведения на простые зависимости позволило решить восемь. Память сократила планы для шести из них.'))
+ el('flow').innerHTML=l(['Byte pairs','Behavioral properties','Wasm fragments','65,536 checks'],['Пары байтов','Свойства функции','Фрагменты Wasm','65 536 проверок']).map(s=>'<span>'+s+'</span>').join(' → ')
+ set('h1',l('01   Verified programs within a plan budget','01   Проверенные программы в пределах бюджета'))
+ options('mode',['sample','updated','full'],l(['7,151 examples','After feedback','Complete table'],['7 151 пример','После уточнения','Полная таблица']),'full')
+ set('cap',l('Max operations','Лимит операций'))
+ set('note',l('Each operator or call costs one. Totals count verified tasks within the limit. Try a limit of 7. A shorter plan can produce a larger binary.','Операция и вызов стоят по единице. Учтены только проверенные решения в пределах лимита. Попробуйте лимит 7. Более короткий план может дать больший файл.'))
+ set('h2',l('02   Run a verified Wasm function','02   Запуск проверенной функции Wasm'))
+ options('arm',arms,labels(),'all')
+ options('task',ids,ids.map((id,i)=>id+' · '+l(D.entries.find(r=>r.id===id).title,names[i])),'t15')
+ set('feedback',l('The first ASCII comparison missed 48 pairs. The first error, A and a, suggested testing pairs 32 apart. Another 209 labels fixed every error.','При первом сравнении ASCII было 48 ошибок. Первая пара A и a подсказала проверить разность 32. Ещё 209 наблюдений устранили все ошибки.'))
+ set('h3',l('03   Same search, 72 probes per target','03   Один поиск, 72 пробы на задачу'))
+ set('why',l('All methods found the same two programs. Rare values and local transitions helped select probes from 7,151 known labels. Counts include all candidates passing the filter before cost pruning. Ranks show the first correct solution.','Все варианты нашли одни и те же две программы. Редкие значения и локальные изменения помогли выбрать пробы из 7 151 наблюдения. Указаны все кандидаты до отсечения по стоимости и позиция первого верного решения.'))
+ const control=D.probes.filter(r=>r.name.startsWith('pool')).sort((a,b)=>a.passed-b.passed)[2]
+ table('probes',[[l('Selection','Выбор'),l('Candidates','Кандидаты'),'t09','t24'],...[D.probes[0],D.probes[6],control,D.probes[7]].map((p,i)=>[l(['Original','Spread','Random pool¹','Behavior'],['Исходный','Разброс','Случайный¹','Поведение'])[i],p.passed,1,p.rank.split('=').pop()])])
+ set('limits',l('¹ Median run by candidate count among five pool seeds. One random seed passed fewer candidates. These are retrospective, finite byte functions. The batch loop and memory rules were supplied.','¹ Медианный запуск по числу кандидатов среди пяти случайных выборок. Одна выборка дала меньше кандидатов. Это повторный опыт с конечными функциями двух байтов. Цикл и правила доступа к памяти заданы заранее.'))
+ update()
+}
+const clamp=(id,max)=>Math.max(0,Math.min(max,Math.trunc(+el(id).value||0)))
+function run(){set('out',app?'→ '+app.apply(clamp('x',255),clamp('y',255)):'')}
+function update(){
+ const all=D.entries.filter(r=>r.mode===el('mode').value),cap=clamp('budget',32)
+ table('results',[[l('Memory','Память'),l('Pass','Готово'),l('Reuse','С памятью'),l('Ops','Опер.'),l('Bytes','Байт')],...arms.map((arm,i)=>{
+   const a=all.filter(r=>r.arm===arm&&r.pass&&r.cost<=cap)
+   return [labels()[i],a.length+'/10',a.filter(r=>r.calls).length,a.reduce((s,r)=>s+r.cost,0),a.reduce((s,r)=>s+r.bytes,0)]
+ })])
+ const r=all.find(r=>r.id===el('task').value&&r.arm===el('arm').value)
+ app=null
+ if(r.pass){
+   const b=Uint8Array.from(atob(D.modules[r.k+'-'+r.id]),c=>c.charCodeAt(0))
+   app=new WebAssembly.Instance(new WebAssembly.Module(b),{env:{memory:new WebAssembly.Memory({initial:1})}}).exports
+ }
+ set('status',r.pass?l('Verified','Проверено')+' · '+r.cost+l(' ops',' опер.')+' · '+r.bytes+l(' bytes',' байт')+(r.cost>cap?l(' · over budget',' · выше лимита'):''):r.errors?r.errors+l(' errors · rejected',' ошибок · отклонено'):l('No candidate','Нет кандидата'))
+ set('expr',(r.expr||'')+(r.calls?'\n\n'+l('Trace','Трассировка')+'  '+r.trace:''))
+ el('live').hidden=!app
+ el('live').style.display=app?'flex':'none'
+ run()
+}
+el('lang').onclick=()=>{ru=!ru;render()}
+for(const id of ['mode','arm','task','budget'])el(id).oninput=update
+for(const id of ['x','y'])el(id).oninput=run
+render()
+</script></html>

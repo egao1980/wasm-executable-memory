@@ -1,0 +1,5 @@
+id,name,ins,tests,baseline,family,netIns,before,strict,after,netWork,loopsBefore,loopsAfter,sites,used,calls,miss,bytes
+06,qoi-wasm,262,3,46,46,0,46,46,46,0,0,0,0,0,0,0,0
+08,wasm-diff,26081,3,5660,5743,83,2590,2615,2615,25,8,11,4,3,2915,0,532
+09,mandelbrot-wasm,7605,3,2022,2022,0,312,312,312,0,1,1,0,0,0,0,0
+12,h3-wasm,26296,16,3358,3411,53,35,35,35,0,0,0,3,0,0,0,640

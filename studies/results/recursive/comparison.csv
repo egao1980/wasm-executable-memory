@@ -1,0 +1,6 @@
+arm,batch1,batch2,batch3,holdout,total
+cold,3,0,0,0,3
+seeded,7,0,0,0,7
+bootstrap,3,1,0,2,6
+recursive,7,7,5,7,26
+deep,8,4,0,3,15

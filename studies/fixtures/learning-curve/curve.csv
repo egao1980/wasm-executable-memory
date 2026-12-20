@@ -1,0 +1,13 @@
+id,library,version,domain,starting_bank,eligible_forms,fixed_forms,growing_forms,added_to_bank,ending_bank,instructions,eligible_instructions,fixed_matched,growing_matched,fixed_sites,growing_sites,fixed_work_sites,growing_work_sites,fixed_work_instructions,growing_work_instructions,learned_work_calls,learned_setup_calls,primary_cases
+01,levenshtein-wasm,1.2.0,string-similarity,7222,61,10,10,51,7273,3328,526,151,151,31,31,25,25,122,122,0,0,8
+02,base64-wasm,0.2.1,binary-to-text,7273,28,15,15,13,7286,1676,190,112,112,23,23,20,20,97,97,0,0,11
+03,kissfft-wasm,2.0.1,digital-signal-processing,7286,168,121,121,47,7333,11205,1657,1295,1295,218,218,44,44,262,262,0,0,10
+04,qrcode-wasm,1.2.0,barcode-generation,7333,131,28,52,79,7412,12143,855,326,481,64,86,43,61,218,335,1079299,71408,8
+05,markdown-wasm,1.2.0,markup-rendering,7412,293,125,125,168,7580,25903,2631,1576,1576,270,270,62,62,325,325,0,0,8
+06,qoi-wasm,2.0.0,image-decoding,7580,19,4,4,15,7595,262,75,20,20,4,4,0,0,0,0,0,0,8
+07,snappy-wasm,0.3.0,data-compression,7595,152,103,103,49,7644,12949,965,761,761,131,131,23,23,122,122,0,0,8
+08,wasm-diff,1.1.1,text-comparison,7644,198,101,102,96,7740,26081,2161,1377,1387,240,242,91,91,540,540,0,0,8
+09,mandelbrot-wasm,0.1.2,fractal-rendering,7740,100,53,63,37,7777,7605,863,532,638,93,106,8,8,53,53,0,0,8
+10,wasm-sort,0.0.5,array-sorting,7777,1,0,0,1,7778,165,10,0,0,0,0,0,0,0,0,0,0,8
+11,wasm-math,0.1.0,integer-mathematics,7778,100,63,63,37,7815,6459,687,463,463,78,78,1,1,5,5,0,0,13
+12,h3-wasm,4.5.0,geospatial-indexing,7815,378,100,101,277,8092,26296,3906,2017,2022,382,383,55,55,289,289,0,0,24

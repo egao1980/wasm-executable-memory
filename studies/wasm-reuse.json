@@ -1,0 +1,54 @@
+{
+ "version": 1,
+ "id": "wasm-reuse",
+ "steps": [
+  {
+   "transcripts": [
+    {
+     "lisp": "README.md"
+    }
+   ]
+  },
+  [
+   "node",
+   "verify.mjs"
+  ]
+ ],
+ "directories": [],
+ "files": {
+  "README.md": [
+   "fixtures/wasm-reuse/README.in.md",
+   "db23d891006c62dbe94bf4a88f193eecd8b7fe274977fe4778c2a2c30568ae3c"
+  ],
+  "inline.c": [
+   "fixtures/wasm-reuse/inline.c",
+   "8b2aeb8a68e19bdc954f620a5ec540725c9bf5e9fa07abaa4ec98a4589dd17d6"
+  ],
+  "inline.wasm": [
+   "fixtures/wasm-reuse/inline.wasm",
+   "144ea34a3ed9c0c1aa0f0c1baf84fdd9959fd19db17f69397767c262ba99cf80"
+  ],
+  "pixels.c": [
+   "fixtures/wasm-reuse/pixels.c",
+   "5bf267ebc1ddd313d31799958ff0865261cd625a824d44feb38212295870e1cd"
+  ],
+  "pixels.wasm": [
+   "fixtures/wasm-reuse/pixels.wasm",
+   "abd0a1fe1747557ee0bbf7c1507946701bbffc9117eaaecfdb26bfd62eb7ac68"
+  ],
+  "verify.mjs": [
+   "fixtures/wasm-reuse/verify.mjs",
+   "0d8ad19c2522a4090a13234bf772c2fa9a7857af5b46f7e03d15c49bdbe4142d"
+  ]
+ },
+ "expected": {
+  "clamp8.wasm": "2e9b71ecbd4505847684a0955244ca331a59d6cb18690354e762f0fbe721486a",
+  "consumer.wasm": "6135568b6af8978587928470440f7e7cbb1a7d63eb5049e9641c67843d2908c6",
+  "linked.wasm": "e5c605feefc05ffdbf8ca70291aed7a2ea1dbf80001788c1f40964a22b6300ed",
+  "clamp8.wat": "5821432683ba1cd42ffecc7ab0a6f2cdb4a2cab09c11bd1c0e6400b7baa8a371",
+  "consumer.wat": "4f5744c52f47db8d97200eea7d9bf29efc91886bc4398a017bfe891754e706fe",
+  "inline.wat": "af2aa3d4d1fdfb743cc461548093bab8021a84c847851c53c3288f3e39155156",
+  "linked.wat": "4e76daefc6d97dcfd73e70a8e02a65cd0ae91218f2ba5f926bc14f7b7d2dcd73",
+  "pixels.wat": "e0e9876be21b529ce223e15fc73e7df7f50e026b1dab48eac9db5b36ec238ab9"
+ }
+}

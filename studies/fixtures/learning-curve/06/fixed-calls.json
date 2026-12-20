@@ -1,0 +1,46 @@
+[
+ {
+  "site": 1,
+  "parent": 2,
+  "k": 13,
+  "provider": "expressions",
+  "helper": "expressions.f1795",
+  "ops": 2,
+  "instructions": 5,
+  "work": 0,
+  "setup": 0
+ },
+ {
+  "site": 2,
+  "parent": 2,
+  "k": 12,
+  "provider": "expressions",
+  "helper": "expressions.f2883",
+  "ops": 2,
+  "instructions": 5,
+  "work": 0,
+  "setup": 0
+ },
+ {
+  "site": 3,
+  "parent": 2,
+  "k": 14,
+  "provider": "expressions",
+  "helper": "expressions.f2877",
+  "ops": 2,
+  "instructions": 5,
+  "work": 0,
+  "setup": 0
+ },
+ {
+  "site": 4,
+  "parent": 2,
+  "k": 11,
+  "provider": "expressions",
+  "helper": "expressions.f2",
+  "ops": 2,
+  "instructions": 5,
+  "work": 0,
+  "setup": 0
+ }
+]

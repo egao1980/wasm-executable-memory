@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Wasm · Recursive synthesis</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f2f5f3;color:#183238;font:16px/1.52 system-ui,sans-serif}main{max-width:980px;margin:auto;padding:28px 4% 48px}header,.row{display:flex;flex-wrap:wrap;gap:15px;justify-content:space-between;align-items:center}header{font:600 13px ui-monospace,monospace;letter-spacing:.07em;padding-bottom:14px;border-bottom:1px solid #bccecb}h1{font-size:clamp(30px,4.6vw,50px);letter-spacing:-.04em;line-height:1.1;margin:28px 0 12px}p{max-width:76ch;margin:12px 0}h2{font-size:20px;margin:0}section{background:white;border:1px solid #cedcd8;border-radius:14px;margin-top:22px;padding:clamp(14px,3vw,26px)}button,select{background:#f6f9f8;color:inherit;border:1px solid #adbfbb;border-radius:8px;padding:10px;font:inherit;max-width:100%}button{cursor:pointer}b,output{font-variant-numeric:tabular-nums}#score{font:600 30px system-ui;color:#04634f}#tiles{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:5px;margin:20px 0}.tile{background:#ebefee;border-radius:6px;text-align:center;font:600 17px ui-monospace,monospace;padding:10px 0}.yes{background:#166552;color:white}.tile small{display:block;font:12px ui-monospace,monospace;margin-bottom:8px}.note{font-size:14px;color:#445a60}#rgb{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:16px 0}input{accent-color:#166552;width:100%;margin:10px 0}label{min-width:0}#swatch{height:32px;border-radius:5px;box-shadow:inset 0 0 0 1px #0002}#flow{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:20px 0}.piece{background:#eef3f5;padding:10px;border-radius:7px;flex:1;min-width:130px;text-align:center}.piece b{display:block;font:600 16px ui-monospace,monospace}.piece:last-child{background:#d5eee2}#result{font-size:19px;font-weight:600;color:#116048}.foot{margin:20px 0} @media(max-width:660px){#tiles{grid-template-columns:repeat(6,1fr)}#rgb{gap:12px}select{width:100%}}
+</style>
+<main>
+<header>WASM / RECURSIVE SYNTHESIS<button id="lang">Русский</button></header>
+<h1 data-k="title"></h1><p data-k="intro"></p>
+<section>
+<div class="row"><h2 data-k="held"></h2><span id="score"></span></div>
+<div class="row"><label for="mode" data-k="snapshot"></label>
+<select id="mode">
+<option value="cold" data-k="cold"></option><option value="at1" data-k="at1"></option><option value="at2" data-k="at2"></option><option value="at3" data-k="at3"></option><option value="at4" selected data-k="at4"></option><option value="deep" data-k="deep"></option><option value="extra" data-k="extra"></option>
+</select></div>
+<div id="tiles"></div><p id="summary" role="status"></p><p class="note" data-k="legend"></p>
+</section>
+<section>
+<div class="row"><h2 data-k="program"></h2><select id="job" aria-label="Pipeline"><option value="1">Job 1</option><option value="2">Job 2</option><option value="3" selected>Job 3</option></select></div>
+<p data-k="move"></p>
+<div id="rgb">
+<label>R · <output id="rv"></output><input type="range" min="0" max="255" value="205" id="r"></label>
+<label>G · <output id="gv"></output><input type="range" min="0" max="255" value="120" id="g"></label>
+<label>B · <output id="bv"></output><input type="range" min="0" max="255" value="45" id="b"></label>
+</div>
+<div id="swatch"></div><div id="flow"></div>
+<p id="result" aria-live="polite"></p><p class="note" id="paths"></p>
+</section><p class="note foot" data-k="limits"></p>
+</main>
+<script>
+const data=__DATA__
+const ui={en:{
+title:'Can an application become a building block?',intro:'Eight verified Wasm programs yielded two new arithmetic functions. Each round added only code from applications that passed their contracts. The twelve evaluation tasks stayed out of memory.',held:'Same twelve unseen tasks',snapshot:'Search mode',cold:'Original 27 functions',at1:'Seeded · 29 functions',at2:'After batch 1 · 36 functions',at3:'After batch 2 · 43 functions',at4:'After batch 3 · 48 functions',deep:'Deeper search alone',extra:'Deeper search with learned functions',legend:'✓ An application passed every RGB triple. – No plan found. Tasks 01–08 use the training family. Tasks 09–12 are separate controls.',program:'Run a nested application',move:'Change a pixel. Each stage shows bytes returned by the actual Wasm program. The final score is checked against both the linked binary and an independent executable request.',score:'Score',ok:'Agreement',choices:'Candidate chains from scratch',with:'compatible pairs with feedback',limits:'These are guided experiments on fixed-point image transforms. The first panel uses recorded builds. The second executes precompiled modules locally. Candidate counts describe this search grammar, not elapsed time.',main:'Each output can combine up to two available functions.',wide:'The deeper search can combine up to four functions. The combined run is a follow-up test.'},
+ru:{title:'Может ли приложение стать частью следующего?',intro:'Из восьми проверенных программ Wasm удалось получить две новые вычислительные функции. В память каждого раунда добавлялся только проверенный код. Двенадцать контрольных заданий не участвовали в обучении.',held:'Те же двенадцать новых задач',snapshot:'Режим поиска',cold:'Исходные 27 функций',at1:'После загрузки · 29 функций',at2:'После раунда 1 · 36 функций',at3:'После раунда 2 · 43 функции',at4:'После раунда 3 · 48 функций',deep:'Глубокий поиск без обучения',extra:'Глубокий поиск с обучением',legend:'✓ Проверены все цвета RGB. – План не найден. Задачи 01–08 относятся к изученному семейству. Задачи 09–12 проверяют перенос за его пределы.',program:'Запуск составной программы',move:'Измените цвет пикселя. Каждый этап показывает байты, полученные при выполнении Wasm. Итог сверяется со связанным модулем и отдельным исполняемым контрактом.',score:'Результат',ok:'Совпадение',choices:'Вариантов цепочки с нуля',with:'совместимых пар с учётом памяти',limits:'В эксперименте использовались специально подобранные преобразования изображений с фиксированной точкой. Первая панель показывает результаты сборок, вторая запускает готовые модули локально. Число вариантов относится к заданной модели поиска и не измеряет скорость.',main:'Для каждого выхода разрешено сочетание двух доступных функций.',wide:'Глубокий поиск допускает до четырёх функций. Комбинированный режим проверялся дополнительно.'}}
+const el=id=>document.getElementById(id)
+let language='en'
+const modules=new Map()
+function instantiate(name,memory,links={}){
+ if(!modules.has(name))modules.set(name,new WebAssembly.Module(Uint8Array.from(atob(data.bins[name]),c=>c.charCodeAt(0))))
+ return new WebAssembly.Instance(modules.get(name),{env:{memory},...links}).exports
+}
+function display(){
+ const lang=ui[language],mode=el('mode').value,bits=data.hits[mode]
+ el('score').textContent=bits.reduce((a,b)=>a+b,0)+' / 12'
+ el('tiles').innerHTML=bits.map((v,i)=>'<div class="tile '+(v?'yes':'')+'"><small>'+String(i+1).padStart(2,'0')+'</small>'+(v?'✓':'–')+'</div>').join('')
+ el('summary').textContent=['deep','extra'].includes(mode)?lang.wide:lang.main
+ const rgb=['r','g','b'].map(k=>Number(el(k+'v').value=el(k).value))
+ el('swatch').style.backgroundColor='rgb('+rgb.join(',')+')'
+ const n=+el('job').value, path='apps/job'+n,frames=[],mem=new WebAssembly.Memory({initial:1}),a=new Uint8Array(mem.buffer)
+ function prepare(id){
+  if(data.links[id]){
+   const [l,r]=data.links[id]
+   return instantiate(id+'-calls',mem,{left:prepare(l),right:prepare(r)})
+  }
+  const app=instantiate(id,mem),last=id.includes('recursive-')
+  return {run(s,d,k){const result=app.run(s,d,k);frames.push([last?lang.score:id.split('/')[1],[...a.slice(d,d+(last?1:3))]]);return result}}
+ }
+ a.set(rgb)
+ if(prepare(path).run(0,16,1)!==1)throw Error('Rejected')
+ const answer=a[16],goal=instantiate('requests/job'+n,mem).pixel(...rgb)
+ a.fill(0);a.set(rgb)
+ if(instantiate(path,mem).run(0,16,1)!==1||answer!==goal||a[16]!==goal)throw Error('Mismatch')
+ el('flow').innerHTML=frames.map(([label,values],i)=>'<div class="piece">'+(i+1)+' · '+label+'<b>'+values.join(' · ')+'</b></div>').join('')
+ el('result').textContent=lang.ok+' · '+answer+' = '+a[16]+' = '+goal
+ const stats=data.paths[n-1]
+ el('paths').textContent=lang.choices+' · '+stats.flat_routes+' / '+lang.with+' · '+stats.recursive_routes
+}
+function translate(){
+ document.documentElement.lang=language
+ el('lang').textContent=language==='en'?'Русский':'English'
+ document.querySelectorAll('[data-k]').forEach(x=>x.textContent=ui[language][x.dataset.k])
+ display()
+}
+for(const id of ['r','g','b','mode','job'])el(id).oninput=display
+el('lang').onclick=()=>{language=language==='en'?'ru':'en';translate()}
+translate()
+</script></html>

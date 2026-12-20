@@ -1,0 +1,190 @@
+{
+ "version": 1,
+ "id": "contracts",
+ "steps": [
+  [
+   "bash",
+   "build.sh"
+  ],
+  [
+   "node",
+   "verify.mjs"
+  ],
+  [
+   "node",
+   "demo.mjs"
+  ]
+ ],
+ "directories": [
+  "bank",
+  "notices"
+ ],
+ "files": {
+  "BUILD.md": [
+   "fixtures/contracts/BUILD.in.md",
+   "d334c9331fb02548b25626800bc6c433034f56c0910934e2195d5cccdfecbd2c"
+  ],
+  "CONTRACT.md": [
+   "fixtures/contracts/CONTRACT.md",
+   "8e71d6df8b8dcf668212293ef495cf618b879fce009a50f8bce619a7640ebb2b"
+  ],
+  "README.md": [
+   "fixtures/contracts/README.md",
+   "97dbb61f24aa8c91b6ef5d151562327ed65511aaea39e22f5790bfecef719347"
+  ],
+  "SHA256SUMS": [
+   "fixtures/contracts/SHA256SUMS",
+   "26758baabc0b91425eba5c7de9a91c3e3e7cbb6acac51e2e099a607558b74685"
+  ],
+  "bank/catalog.tsv": [
+   "fixtures/heldout/bank/catalog.tsv",
+   "a7f29d74521f4c95f63c89a6a864c388acb81b94fd427b8c184b3734a5117d0a"
+  ],
+  "bank/catalog.wasm": [
+   "fixtures/heldout/bank/catalog.wasm",
+   "5df24b55159de6d11bf209ac9c9b4351cf7215048e758ab78959f77b391ca945"
+  ],
+  "bars.rgb": [
+   "fixtures/contracts/bars.rgb",
+   "bd19eb6089b11aecf35b6f1cdaab3aff0e806a6ca1fdd597f5947127af8f17ca"
+  ],
+  "bars.y4m": [
+   "fixtures/contracts/bars.y4m",
+   "51c639f7fb727915cbc03ce5aa99da914c959d1aa439518f5b942ec0ef427b98"
+  ],
+  "build.sh": [
+   "fixtures/contracts/build.sh",
+   "e9593db5a3f5ec165d12de69fc197fce00d1de2bc9eca3f791b11553e4ecaa02"
+  ],
+  "check.mjs": [
+   "fixtures/contracts/check.mjs",
+   "f74466bd0ffa74a0af64be98680535cb1c1dfcff934948637f2c215a8a210c46"
+  ],
+  "convert.mjs": [
+   "@pipelines/contracts/convert.mjs",
+   "b069c60176deee62bfe7dccc451e4a712017abda713ac434fabc8304aa2373e5"
+  ],
+  "demo.mjs": [
+   "fixtures/contracts/demo.mjs",
+   "0d05a64d4667abea48d96c754af7a03adb91bf7b9cd9723ca34a0d90b6ffec66"
+  ],
+  "demo.template": [
+   "fixtures/contracts/demo.template",
+   "1a7a03fb036b9ecf92965021e444079456322a3ab67eff829875b99d73b0df45"
+  ],
+  "notices/A-LICENSE": [
+   "fixtures/resize-discovery/LICENSE",
+   "8c3690b09c168f196446cf5904332023bbc15eb92b6a7cee470ac829e6a65d20"
+  ],
+  "notices/A-LICENSE.codec.md": [
+   "fixtures/blind-study/A-LICENSE.codec.md",
+   "8213556ea36ce3a0f2883db06238463e2452fdad68e3d2e2e4ace2189477a37e"
+  ],
+  "notices/B-LICENSE.codec": [
+   "fixtures/blind-study/B-LICENSE.codec",
+   "7055266497633c9025b777c78eb7235af13922117480ed5c674677adc381c9d8"
+  ],
+  "notices/C-LICENSE.codec": [
+   "fixtures/blind-study/C-LICENSE.codec",
+   "5aec868f669e384a22372a4e8a1a6cd7d44c64cd451f960ca69cc170d1e13acf"
+  ],
+  "notices/C-LICENSE.md": [
+   "fixtures/blind-study/C-LICENSE.md",
+   "420bacb5e7bd5faa10010d7d3d0bace85f6ac3b3efd3aa6a806453c480638628"
+  ],
+  "notices/previous-inputs.json": [
+   "fixtures/blind-study/mapping.json",
+   "c90f01781145feb89cdf92e86dd7632de5df0533192afa37c2dbdc441eff024a"
+  ],
+  "rebuilt-gray.proof.sexp": [
+   "fixtures/contracts/gray.proof.sexp",
+   "9258d260a8e4b60e322f8ef442f2a86c2bc1b697876759abae0296dd7eebab73"
+  ],
+  "rebuilt-gray.wasm": [
+   "fixtures/contracts/gray-repeat.wasm",
+   "fa909a293a638900c8344d09cf8db4fae75722dbb2fabb246a5f831ea818f375"
+  ],
+  "rebuilt-gray.wat": [
+   "fixtures/contracts/gray-repeat.wat",
+   "96f6f99308d472dee08962ac4e8543a8110996935b4dd319fe9fcb7c0d62a8d9"
+  ],
+  "rebuilt.proof.sexp": [
+   "fixtures/contracts/convert.proof.sexp",
+   "6637d7de5437dc93678a60046e11f1034943d76db99e15c6931c34c37c286d56"
+  ],
+  "rebuilt.wasm": [
+   "fixtures/contracts/convert-repeat.wasm",
+   "6fcfc2b61018580061cf5784473efcfffbff2dc7b00f293e4024da91fc3d774b"
+  ],
+  "rebuilt.wat": [
+   "fixtures/contracts/convert-repeat.wat",
+   "b2046ac8609bdf711a6ec2afa640f28dfe7b42169615937422c9520160a65b26"
+  ],
+  "sample.mjs": [
+   "fixtures/contracts/sample.mjs",
+   "6926128daf3b3131b7371816a179525f54b8924ed51b0c5c6f012d62e53647ef"
+  ],
+  "test-rebuilt-gray.wasm": [
+   "fixtures/contracts/test-bgr-gray.wasm",
+   "85983719ba4edf7a395ff3f83e1e545614b6689c75c28af2f42502fb4cf1110f"
+  ],
+  "test-rebuilt-gray.wat": [
+   "fixtures/contracts/test-bgr-gray.wat",
+   "0a60ae5ae0b840d4176b45fc138036e59b5e65244b4294155cb8eea3b886d267"
+  ],
+  "test-rebuilt.wasm": [
+   "fixtures/contracts/test-rebuilt.wasm",
+   "8aa29e986112cc19cdf2fc088f61c818b7aec7ddebed98caaa89e908c81e9fa2"
+  ],
+  "test-rebuilt.wat": [
+   "fixtures/contracts/test-rebuilt.wat",
+   "5ac3e4a2e862e33cfd4826143a3399a438f38ca21ac609077e26b9260a189a9c"
+  ],
+  "twin.rgb": [
+   "fixtures/contracts/twin.rgb",
+   "5edccfa7c7575d1ae2dcc4ebfda72cfbd2bc61f5d52f567cf57e773673bbade2"
+  ],
+  "twin.y4m": [
+   "fixtures/contracts/twin.y4m",
+   "5a2933bed48fb8c846911395283d29ee88697ac01e569336e741e8a2b0fa0aaf"
+  ],
+  "verification.txt": [
+   "fixtures/contracts/verification.txt",
+   "6afce099211f7fd4000a4de5caf6fee7ed764786e613cba6844b90b29c5017ec"
+  ],
+  "verify.mjs": [
+   "fixtures/contracts/verify.mjs",
+   "655e8376a869418b14dcfcc7cbd1820f5f821db8d1cb346672fa734ca53099d1"
+  ]
+ },
+ "expected": {
+  "convert.wasm": "6fcfc2b61018580061cf5784473efcfffbff2dc7b00f293e4024da91fc3d774b",
+  "alternate.proof.sexp": "22cd12b6625a3e8db59cd1757e61f2cd882fdb812a6c1a04c76f8cf9b0ad2e74",
+  "alternate.wasm": "9de500f51270b716126cba341ad1dd8798e8a3637f608186e74a186fcc982222",
+  "alternate.wat": "96c37c3a7077435daafa8020e86a8dd179a52b93ba235b5828799db78f66ae3b",
+  "bgr-gray.wasm": "8861f80a9dc387b718ddbe084d57637c9348c32087c2fcbacbf5677be6c794d5",
+  "bgr-gray.wat": "00c32371d39a4a6eb82d4fe2284d81bfc74e090116ae47235fce7097dc4d0457",
+  "convert-repeat.wasm": "6fcfc2b61018580061cf5784473efcfffbff2dc7b00f293e4024da91fc3d774b",
+  "convert-repeat.wat": "b2046ac8609bdf711a6ec2afa640f28dfe7b42169615937422c9520160a65b26",
+  "convert.proof.sexp": "6637d7de5437dc93678a60046e11f1034943d76db99e15c6931c34c37c286d56",
+  "convert.wat": "b2046ac8609bdf711a6ec2afa640f28dfe7b42169615937422c9520160a65b26",
+  "demo.html": "a0b63571313661f8be161dd402a2aa75d3b9a3e244a14f0d7963291eb0361c03",
+  "gray-repeat.wasm": "fa909a293a638900c8344d09cf8db4fae75722dbb2fabb246a5f831ea818f375",
+  "gray-repeat.wat": "96f6f99308d472dee08962ac4e8543a8110996935b4dd319fe9fcb7c0d62a8d9",
+  "gray.proof.sexp": "9258d260a8e4b60e322f8ef442f2a86c2bc1b697876759abae0296dd7eebab73",
+  "gray.wasm": "fa909a293a638900c8344d09cf8db4fae75722dbb2fabb246a5f831ea818f375",
+  "gray.wat": "96f6f99308d472dee08962ac4e8543a8110996935b4dd319fe9fcb7c0d62a8d9",
+  "missing.wasm": "3a25bb1105d6098f8e52edddbd2f8c09aa743dd0e9e26ff50d3bf94e445d7330",
+  "missing.wat": "098de5518022bf6cf2f65c178c44e6dde8a803819b104e0d8d6932f5010e8e46",
+  "rgb.wasm": "c08e8e5af533430124b7a4e91d41728c9bf4d98cd85153afa03f8f47f946a8dc",
+  "rgb.wat": "16d8a797056d3f1529edb2b5ec783d6fd676f44f4b58058e76d45ab78f4df9f6",
+  "test-bgr-gray.wasm": "85983719ba4edf7a395ff3f83e1e545614b6689c75c28af2f42502fb4cf1110f",
+  "test-bgr-gray.wat": "0a60ae5ae0b840d4176b45fc138036e59b5e65244b4294155cb8eea3b886d267",
+  "test-rgb.wasm": "8aa29e986112cc19cdf2fc088f61c818b7aec7ddebed98caaa89e908c81e9fa2",
+  "test-rgb.wat": "5ac3e4a2e862e33cfd4826143a3399a438f38ca21ac609077e26b9260a189a9c",
+  "unsafe.wasm": "5aa0b48f726d6180f75b36725568be871b56bc30f8cfbdceeeec65933e7c4fe9",
+  "unsafe.wat": "4cc18f0ef2120ddc5c07550dca359082dbec0875937130c9ff4161308f0ea88b",
+  "wrong-order.wasm": "bb03c45bde8e65330cb0f3c429c398d531b56b9e3e789bade24ab54ac1d146b9",
+  "wrong-order.wat": "bb8b22d1ee945d3eefd766c26ecef35ed60cd43914c46f3579e061d7393f3d1f"
+ }
+}

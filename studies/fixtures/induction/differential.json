@@ -1,0 +1,7619 @@
+{
+  "totals": {
+    "success": 48423,
+    "traps": 14343,
+    "admit": 60320,
+    "normalAdmit": 48024,
+    "fallback": 2446
+  },
+  "records": [
+    {
+      "id": "s01.u0.0",
+      "success": 52,
+      "traps": 14,
+      "admit": 66,
+      "normalAdmit": 52,
+      "fallback": 0
+    },
+    {
+      "id": "s01.u1.2",
+      "success": 47,
+      "traps": 19,
+      "admit": 59,
+      "normalAdmit": 47,
+      "fallback": 7
+    },
+    {
+      "id": "s01.u1.4",
+      "success": 49,
+      "traps": 17,
+      "admit": 62,
+      "normalAdmit": 49,
+      "fallback": 4
+    },
+    {
+      "id": "s01.u2.5",
+      "success": 66,
+      "traps": 0,
+      "admit": 66,
+      "normalAdmit": 66,
+      "fallback": 0
+    },
+    {
+      "id": "s01.u3.7",
+      "success": 57,
+      "traps": 9,
+      "admit": 66,
+      "normalAdmit": 57,
+      "fallback": 0
+    },
+    {
+      "id": "s01.u5.9",
+      "success": 50,
+      "traps": 16,
+      "admit": 66,
+      "normalAdmit": 50,
+      "fallback": 0
+    },
+    {
+      "id": "s01.u6.11",
+      "success": 50,
+      "traps": 16,
+      "admit": 66,
+      "normalAdmit": 50,
+      "fallback": 0
+    },
+    {
+      "id": "s01.u7.12",
+      "success": 52,
+      "traps": 14,
+      "admit": 66,
+      "normalAdmit": 52,
+      "fallback": 0
+    },
+    {
+      "id": "s01.u7.13",
+      "success": 50,
+      "traps": 16,
+      "admit": 66,
+      "normalAdmit": 50,
+      "fallback": 0
+    },
+    {
+      "id": "s01.u7.14",
+      "success": 53,
+      "traps": 13,
+      "admit": 66,
+      "normalAdmit": 53,
+      "fallback": 0
+    },
+    {
+      "id": "s01.u7.15",
+      "success": 54,
+      "traps": 12,
+      "admit": 66,
+      "normalAdmit": 54,
+      "fallback": 0
+    },
+    {
+      "id": "s01.u7.16",
+      "success": 51,
+      "traps": 15,
+      "admit": 66,
+      "normalAdmit": 51,
+      "fallback": 0
+    },
+    {
+      "id": "s01.u7.17",
+      "success": 50,
+      "traps": 16,
+      "admit": 66,
+      "normalAdmit": 50,
+      "fallback": 0
+    },
+    {
+      "id": "s01.u7.18",
+      "success": 54,
+      "traps": 12,
+      "admit": 66,
+      "normalAdmit": 54,
+      "fallback": 0
+    },
+    {
+      "id": "s01.u7.19",
+      "success": 52,
+      "traps": 14,
+      "admit": 66,
+      "normalAdmit": 52,
+      "fallback": 0
+    },
+    {
+      "id": "s01.u7.20",
+      "success": 51,
+      "traps": 15,
+      "admit": 66,
+      "normalAdmit": 51,
+      "fallback": 0
+    },
+    {
+      "id": "s01.u7.21",
+      "success": 52,
+      "traps": 14,
+      "admit": 66,
+      "normalAdmit": 52,
+      "fallback": 0
+    },
+    {
+      "id": "s01.u7.22",
+      "success": 52,
+      "traps": 14,
+      "admit": 66,
+      "normalAdmit": 52,
+      "fallback": 0
+    },
+    {
+      "id": "s01.u7.23",
+      "success": 53,
+      "traps": 13,
+      "admit": 66,
+      "normalAdmit": 53,
+      "fallback": 0
+    },
+    {
+      "id": "s01.u12.29",
+      "success": 50,
+      "traps": 16,
+      "admit": 64,
+      "normalAdmit": 50,
+      "fallback": 2
+    },
+    {
+      "id": "s01.u13.30",
+      "success": 49,
+      "traps": 17,
+      "admit": 64,
+      "normalAdmit": 49,
+      "fallback": 2
+    },
+    {
+      "id": "s01.u14.31",
+      "success": 51,
+      "traps": 15,
+      "admit": 64,
+      "normalAdmit": 51,
+      "fallback": 2
+    },
+    {
+      "id": "s01.u15.33",
+      "success": 48,
+      "traps": 18,
+      "admit": 63,
+      "normalAdmit": 48,
+      "fallback": 3
+    },
+    {
+      "id": "s01.u15.34",
+      "success": 49,
+      "traps": 17,
+      "admit": 61,
+      "normalAdmit": 49,
+      "fallback": 5
+    },
+    {
+      "id": "s01.u16.35",
+      "success": 32,
+      "traps": 34,
+      "admit": 64,
+      "normalAdmit": 32,
+      "fallback": 2
+    },
+    {
+      "id": "s01.u17.37",
+      "success": 50,
+      "traps": 16,
+      "admit": 66,
+      "normalAdmit": 50,
+      "fallback": 0
+    },
+    {
+      "id": "s02.u0.1",
+      "success": 41,
+      "traps": 25,
+      "admit": 66,
+      "normalAdmit": 41,
+      "fallback": 0
+    },
+    {
+      "id": "s02.u1.2",
+      "success": 42,
+      "traps": 24,
+      "admit": 65,
+      "normalAdmit": 42,
+      "fallback": 1
+    },
+    {
+      "id": "s02.u2.3",
+      "success": 32,
+      "traps": 34,
+      "admit": 61,
+      "normalAdmit": 32,
+      "fallback": 5
+    },
+    {
+      "id": "s02.u3.5",
+      "success": 32,
+      "traps": 34,
+      "admit": 66,
+      "normalAdmit": 32,
+      "fallback": 0
+    },
+    {
+      "id": "s02.u6.8",
+      "success": 49,
+      "traps": 17,
+      "admit": 66,
+      "normalAdmit": 49,
+      "fallback": 0
+    },
+    {
+      "id": "s02.u7.12",
+      "success": 53,
+      "traps": 13,
+      "admit": 66,
+      "normalAdmit": 53,
+      "fallback": 0
+    },
+    {
+      "id": "s02.u7.13",
+      "success": 51,
+      "traps": 15,
+      "admit": 66,
+      "normalAdmit": 51,
+      "fallback": 0
+    },
+    {
+      "id": "s02.u7.14",
+      "success": 53,
+      "traps": 13,
+      "admit": 66,
+      "normalAdmit": 53,
+      "fallback": 0
+    },
+    {
+      "id": "s02.u7.15",
+      "success": 53,
+      "traps": 13,
+      "admit": 66,
+      "normalAdmit": 53,
+      "fallback": 0
+    },
+    {
+      "id": "s02.u7.16",
+      "success": 52,
+      "traps": 14,
+      "admit": 66,
+      "normalAdmit": 52,
+      "fallback": 0
+    },
+    {
+      "id": "s02.u7.17",
+      "success": 53,
+      "traps": 13,
+      "admit": 66,
+      "normalAdmit": 53,
+      "fallback": 0
+    },
+    {
+      "id": "s02.u7.18",
+      "success": 53,
+      "traps": 13,
+      "admit": 66,
+      "normalAdmit": 53,
+      "fallback": 0
+    },
+    {
+      "id": "s02.u7.19",
+      "success": 53,
+      "traps": 13,
+      "admit": 66,
+      "normalAdmit": 53,
+      "fallback": 0
+    },
+    {
+      "id": "s02.u7.20",
+      "success": 54,
+      "traps": 12,
+      "admit": 66,
+      "normalAdmit": 54,
+      "fallback": 0
+    },
+    {
+      "id": "s02.u8.24",
+      "success": 51,
+      "traps": 15,
+      "admit": 66,
+      "normalAdmit": 51,
+      "fallback": 0
+    },
+    {
+      "id": "s02.u9.25",
+      "success": 50,
+      "traps": 16,
+      "admit": 63,
+      "normalAdmit": 50,
+      "fallback": 3
+    },
+    {
+      "id": "s02.u10.27",
+      "success": 48,
+      "traps": 18,
+      "admit": 66,
+      "normalAdmit": 48,
+      "fallback": 0
+    },
+    {
+      "id": "s02.u11.28",
+      "success": 66,
+      "traps": 0,
+      "admit": 66,
+      "normalAdmit": 66,
+      "fallback": 0
+    },
+    {
+      "id": "s02.u12.30",
+      "success": 52,
+      "traps": 14,
+      "admit": 66,
+      "normalAdmit": 52,
+      "fallback": 0
+    },
+    {
+      "id": "s02.u13.31",
+      "success": 50,
+      "traps": 16,
+      "admit": 63,
+      "normalAdmit": 50,
+      "fallback": 3
+    },
+    {
+      "id": "s03.u0.3",
+      "success": 50,
+      "traps": 16,
+      "admit": 64,
+      "normalAdmit": 50,
+      "fallback": 2
+    },
+    {
+      "id": "s03.u1.4",
+      "success": 49,
+      "traps": 17,
+      "admit": 66,
+      "normalAdmit": 49,
+      "fallback": 0
+    },
+    {
+      "id": "s03.u2.6",
+      "success": 49,
+      "traps": 17,
+      "admit": 63,
+      "normalAdmit": 49,
+      "fallback": 3
+    },
+    {
+      "id": "s03.u3.7",
+      "success": 52,
+      "traps": 14,
+      "admit": 66,
+      "normalAdmit": 52,
+      "fallback": 0
+    },
+    {
+      "id": "s03.u4.9",
+      "success": 48,
+      "traps": 18,
+      "admit": 5,
+      "normalAdmit": 5,
+      "fallback": 61
+    },
+    {
+      "id": "s03.u5.12",
+      "success": 48,
+      "traps": 18,
+      "admit": 66,
+      "normalAdmit": 48,
+      "fallback": 0
+    },
+    {
+      "id": "s03.u6.14",
+      "success": 32,
+      "traps": 34,
+      "admit": 61,
+      "normalAdmit": 32,
+      "fallback": 5
+    },
+    {
+      "id": "s03.u7.18",
+      "success": 52,
+      "traps": 14,
+      "admit": 66,
+      "normalAdmit": 52,
+      "fallback": 0
+    },
+    {
+      "id": "s03.u40.19",
+      "success": 52,
+      "traps": 14,
+      "admit": 64,
+      "normalAdmit": 52,
+      "fallback": 2
+    },
+    {
+      "id": "s03.u8.20",
+      "success": 51,
+      "traps": 15,
+      "admit": 66,
+      "normalAdmit": 51,
+      "fallback": 0
+    },
+    {
+      "id": "s03.u9.22",
+      "success": 48,
+      "traps": 18,
+      "admit": 61,
+      "normalAdmit": 48,
+      "fallback": 5
+    },
+    {
+      "id": "s03.u24.23",
+      "success": 55,
+      "traps": 11,
+      "admit": 66,
+      "normalAdmit": 55,
+      "fallback": 0
+    },
+    {
+      "id": "s03.u10.24",
+      "success": 56,
+      "traps": 10,
+      "admit": 66,
+      "normalAdmit": 56,
+      "fallback": 0
+    },
+    {
+      "id": "s03.u11.27",
+      "success": 53,
+      "traps": 13,
+      "admit": 66,
+      "normalAdmit": 53,
+      "fallback": 0
+    },
+    {
+      "id": "s03.u12.30",
+      "success": 54,
+      "traps": 12,
+      "admit": 66,
+      "normalAdmit": 54,
+      "fallback": 0
+    },
+    {
+      "id": "s03.u13.32",
+      "success": 57,
+      "traps": 9,
+      "admit": 66,
+      "normalAdmit": 57,
+      "fallback": 0
+    },
+    {
+      "id": "s03.u14.33",
+      "success": 53,
+      "traps": 13,
+      "admit": 66,
+      "normalAdmit": 53,
+      "fallback": 0
+    },
+    {
+      "id": "s03.u14.45",
+      "success": 50,
+      "traps": 16,
+      "admit": 66,
+      "normalAdmit": 50,
+      "fallback": 0
+    },
+    {
+      "id": "s03.u15.58",
+      "success": 50,
+      "traps": 16,
+      "admit": 66,
+      "normalAdmit": 50,
+      "fallback": 0
+    },
+    {
+      "id": "s03.u16.61",
+      "success": 48,
+      "traps": 18,
+      "admit": 61,
+      "normalAdmit": 48,
+      "fallback": 5
+    },
+    {
+      "id": "s03.u17.62",
+      "success": 51,
+      "traps": 15,
+      "admit": 66,
+      "normalAdmit": 51,
+      "fallback": 0
+    },
+    {
+      "id": "s03.u18.64",
+      "success": 45,
+      "traps": 21,
+      "admit": 66,
+      "normalAdmit": 45,
+      "fallback": 0
+    },
+    {
+      "id": "s03.u19.72",
+      "success": 66,
+      "traps": 0,
+      "admit": 66,
+      "normalAdmit": 66,
+      "fallback": 0
+    },
+    {
+      "id": "s03.u20.73",
+      "success": 19,
+      "traps": 47,
+      "admit": 66,
+      "normalAdmit": 19,
+      "fallback": 0
+    },
+    {
+      "id": "s03.u21.77",
+      "success": 66,
+      "traps": 0,
+      "admit": 66,
+      "normalAdmit": 66,
+      "fallback": 0
+    },
+    {
+      "id": "s03.u22.79",
+      "success": 66,
+      "traps": 0,
+      "admit": 66,
+      "normalAdmit": 66,
+      "fallback": 0
+    },
+    {
+      "id": "s03.u23.82",
+      "success": 50,
+      "traps": 16,
+      "admit": 63,
+      "normalAdmit": 50,
+      "fallback": 3
+    },
+    {
+      "id": "s03.u24.85",
+      "success": 56,
+      "traps": 10,
+      "admit": 66,
+      "normalAdmit": 56,
+      "fallback": 0
+    },
+    {
+      "id": "s03.u25.89",
+      "success": 66,
+      "traps": 0,
+      "admit": 66,
+      "normalAdmit": 66,
+      "fallback": 0
+    },
+    {
+      "id": "s03.u26.91",
+      "success": 48,
+      "traps": 18,
+      "admit": 66,
+      "normalAdmit": 48,
+      "fallback": 0
+    },
+    {
+      "id": "s03.u29.92",
+      "success": 66,
+      "traps": 0,
+      "admit": 66,
+      "normalAdmit": 66,
+      "fallback": 0
+    },
+    {
+      "id": "s03.u27.94",
+      "success": 66,
+      "traps": 0,
+      "admit": 66,
+      "normalAdmit": 66,
+      "fallback": 0
+    },
+    {
+      "id": "s03.u28.95",
+      "success": 66,
+      "traps": 0,
+      "admit": 66,
+      "normalAdmit": 66,
+      "fallback": 0
+    },
+    {
+      "id": "s03.u29.97",
+      "success": 66,
+      "traps": 0,
+      "admit": 66,
+      "normalAdmit": 66,
+      "fallback": 0
+    },
+    {
+      "id": "s03.u30.99",
+      "success": 66,
+      "traps": 0,
+      "admit": 66,
+      "normalAdmit": 66,
+      "fallback": 0
+    },
+    {
+      "id": "s03.u31.100",
+      "success": 66,
+      "traps": 0,
+      "admit": 66,
+      "normalAdmit": 66,
+      "fallback": 0
+    },
+    {
+      "id": "s03.u32.102",
+      "success": 66,
+      "traps": 0,
+      "admit": 66,
+      "normalAdmit": 66,
+      "fallback": 0
+    },
+    {
+      "id": "s03.u34.106",
+      "success": 66,
+      "traps": 0,
+      "admit": 66,
+      "normalAdmit": 66,
+      "fallback": 0
+    },
+    {
+      "id": "s03.u33.108",
+      "success": 32,
+      "traps": 34,
+      "admit": 60,
+      "normalAdmit": 32,
+      "fallback": 6
+    },
+    {
+      "id": "s03.u34.109",
+      "success": 66,
+      "traps": 0,
+      "admit": 66,
+      "normalAdmit": 66,
+      "fallback": 0
+    },
+    {
+      "id": "s03.u35.115",
+      "success": 66,
+      "traps": 0,
+      "admit": 66,
+      "normalAdmit": 66,
+      "fallback": 0
+    },
+    {
+      "id": "s03.u36.116",
+      "success": 51,
+      "traps": 15,
+      "admit": 62,
+      "normalAdmit": 51,
+      "fallback": 4
+    },
+    {
+      "id": "s03.u37.117",
+      "success": 66,
+      "traps": 0,
+      "admit": 66,
+      "normalAdmit": 66,
+      "fallback": 0
+    },
+    {
+      "id": "s03.u38.124",
+      "success": 53,
+      "traps": 13,
+      "admit": 66,
+      "normalAdmit": 53,
+      "fallback": 0
+    },
+    {
+      "id": "s03.u40.125",
+      "success": 66,
+      "traps": 0,
+      "admit": 66,
+      "normalAdmit": 66,
+      "fallback": 0
+    },
+    {
+      "id": "s03.u39.126",
+      "success": 66,
+      "traps": 0,
+      "admit": 66,
+      "normalAdmit": 66,
+      "fallback": 0
+    },
+    {
+      "id": "s03.u40.131",
+      "success": 66,
+      "traps": 0,
+      "admit": 66,
+      "normalAdmit": 66,
+      "fallback": 0
+    },
+    {
+      "id": "s03.u41.136",
+      "success": 66,
+      "traps": 0,
+      "admit": 66,
+      "normalAdmit": 66,
+      "fallback": 0
+    },
+    {
+      "id": "s03.u42.138",
+      "success": 49,
+      "traps": 17,
+      "admit": 61,
+      "normalAdmit": 49,
+      "fallback": 5
+    },
+    {
+      "id": "s04.u11.17",
+      "success": 50,
+      "traps": 16,
+      "admit": 62,
+      "normalAdmit": 50,
+      "fallback": 4
+    },
+    {
+      "id": "s04.u0.19",
+      "success": 53,
+      "traps": 13,
+      "admit": 66,
+      "normalAdmit": 53,
+      "fallback": 0
+    },
+    {
+      "id": "s04.u1.20",
+      "success": 52,
+      "traps": 14,
+      "admit": 66,
+      "normalAdmit": 52,
+      "fallback": 0
+    },
+    {
+      "id": "s04.u2.21",
+      "success": 53,
+      "traps": 13,
+      "admit": 66,
+      "normalAdmit": 53,
+      "fallback": 0
+    },
+    {
+      "id": "s04.u3.22",
+      "success": 31,
+      "traps": 35,
+      "admit": 66,
+      "normalAdmit": 31,
+      "fallback": 0
+    },
+    {
+      "id": "s04.u5.24",
+      "success": 50,
+      "traps": 16,
+      "admit": 63,
+      "normalAdmit": 50,
+      "fallback": 3
+    },
+    {
+      "id": "s04.u6.25",
+      "success": 50,
+      "traps": 16,
+      "admit": 61,
+      "normalAdmit": 50,
+      "fallback": 5
+    },
+    {
+      "id": "s04.u8.38",
+      "success": 50,
+      "traps": 16,
+      "admit": 63,
+      "normalAdmit": 50,
+      "fallback": 3
+    },
+    {
+      "id": "s04.u7.42",
+      "success": 49,
+      "traps": 17,
+      "admit": 63,
+      "normalAdmit": 49,
+      "fallback": 3
+    },
+    {
+      "id": "s04.u8.43",
+      "success": 48,
+      "traps": 18,
+      "admit": 62,
+      "normalAdmit": 48,
+      "fallback": 4
+    },
+    {
+      "id": "s04.u10.50",
+      "success": 49,
+      "traps": 17,
+      "admit": 62,
+      "normalAdmit": 49,
+      "fallback": 4
+    },
+    {
+      "id": "s04.u11.55",
+      "success": 48,
+      "traps": 18,
+      "admit": 63,
+      "normalAdmit": 48,
+      "fallback": 3
+    },
+    {
+      "id": "s04.u12.56",
+      "success": 49,
+      "traps": 17,
+      "admit": 63,
+      "normalAdmit": 49,
+      "fallback": 3
+    },
+    {
+      "id": "s04.u12.58",
+      "success": 48,
+      "traps": 18,
+      "admit": 63,
+      "normalAdmit": 48,
+      "fallback": 3
+    },
+    {
+      "id": "s04.u13.66",
+      "success": 51,
+      "traps": 15,
+      "admit": 63,
+      "normalAdmit": 51,
+      "fallback": 3
+    },
+    {
+      "id": "s05.u133.0",
+      "success": 47,
+      "traps": 19,
+      "admit": 60,
+      "normalAdmit": 47,
+      "fallback": 6
+    },
+    {
+      "id": "s05.u0.2",
+      "success": 51,
+      "traps": 15,
+      "admit": 66,
+      "normalAdmit": 51,
+      "fallback": 0
+    },
+    {
+      "id": "s05.u2.3",
+      "success": 66,
+      "traps": 0,
+      "admit": 66,
+      "normalAdmit": 66,
+      "fallback": 0
+    },
+    {
+      "id": "s05.u1.6",
+      "success": 34,
+      "traps": 32,
+      "admit": 61,
+      "normalAdmit": 34,
+      "fallback": 5
+    },
+    {
+      "id": "s05.u2.7",
+      "success": 66,
+      "traps": 0,
+      "admit": 66,
+      "normalAdmit": 66,
+      "fallback": 0
+    },
+    {
+      "id": "s05.u3.12",
+      "success": 46,
+      "traps": 20,
+      "admit": 66,
+      "normalAdmit": 46,
+      "fallback": 0
+    },
+    {
+      "id": "s05.u4.14",
+      "success": 51,
+      "traps": 15,
+      "admit": 66,
+      "normalAdmit": 51,
+      "fallback": 0
+    },
+    {
+      "id": "s05.u5.15",
+      "success": 34,
+      "traps": 32,
+      "admit": 66,
+      "normalAdmit": 34,
+      "fallback": 0
+    },
+    {
+      "id": "s05.u7.18",
+      "success": 66,
+      "traps": 0,
+      "admit": 66,
+      "normalAdmit": 66,
+      "fallback": 0
+    },
+    {
+      "id": "s05.u8.19",
+      "success": 66,
+      "traps": 0,
+      "admit": 66,
+      "normalAdmit": 66,
+      "fallback": 0
+    },
+    {
+      "id": "s05.u10.25",
+      "success": 66,
+      "traps": 0,
+      "admit": 66,
+      "normalAdmit": 66,
+      "fallback": 0
+    },
+    {
+      "id": "s05.u140.27",
+      "success": 66,
+      "traps": 0,
+      "admit": 66,
+      "normalAdmit": 66,
+      "fallback": 0
+    },
+    {
+      "id": "s05.u11.28",
+      "success": 66,
+      "traps": 0,
+      "admit": 66,
+      "normalAdmit": 66,
+      "fallback": 0
+    },
+    {
+      "id": "s05.u140.30",
+      "success": 66,
+      "traps": 0,
+      "admit": 66,
+      "normalAdmit": 66,
+      "fallback": 0
+    },
+    {
+      "id": "s05.u12.31",
+      "success": 18,
+      "traps": 48,
+      "admit": 62,
+      "normalAdmit": 18,
+      "fallback": 4
+    },
+    {
+      "id": "s05.u13.39",
+      "success": 66,
+      "traps": 0,
+      "admit": 66,
+      "normalAdmit": 66,
+      "fallback": 0
+    },
+    {
+      "id": "s05.u40.40",
+      "success": 66,
+      "traps": 0,
+      "admit": 66,
+      "normalAdmit": 66,
+      "fallback": 0
+    },
+    {
+      "id": "s05.u39.42",
+      "success": 66,
+      "traps": 0,
+      "admit": 66,
+      "normalAdmit": 66,
+      "fallback": 0
+    },
+    {
+      "id": "s05.u15.49",
+      "success": 66,
+      "traps": 0,
+      "admit": 66,
+      "normalAdmit": 66,
+      "fallback": 0
+    },
+    {
+      "id": "s05.u16.50",
+      "success": 47,
+      "traps": 19,
+      "admit": 66,
+      "normalAdmit": 47,
+      "fallback": 0
+    },
+    {
+      "id": "s05.u17.52",
+      "success": 66,
+      "traps": 0,
+      "admit": 66,
+      "normalAdmit": 66,
+      "fallback": 0
+    },
+    {
+      "id": "s05.u18.53",
+      "success": 66,
+      "traps": 0,
+      "admit": 66,
+      "normalAdmit": 66,
+      "fallback": 0
+    },
+    {
+      "id": "s05.u19.55",
+      "success": 66,
+      "traps": 0,
+      "admit": 66,
+      "normalAdmit": 66,
+      "fallback": 0
+    },
+    {
+      "id": "s05.u20.56",
+      "success": 66,
+      "traps": 0,
+      "admit": 66,
+      "normalAdmit": 66,
+      "fallback": 0
+    },
+    {
+      "id": "s05.u21.58",
+      "success": 66,
+      "traps": 0,
+      "admit": 66,
+      "normalAdmit": 66,
+      "fallback": 0
+    },
+    {
+      "id": "s05.u22.59",
+      "success": 66,
+      "traps": 0,
+      "admit": 66,
+      "normalAdmit": 66,
+      "fallback": 0
+    },
+    {
+      "id": "s05.u23.60",
+      "success": 66,
+      "traps": 0,
+      "admit": 66,
+      "normalAdmit": 66,
+      "fallback": 0
+    },
+    {
+      "id": "s05.u24.62",
+      "success": 66,
+      "traps": 0,
+      "admit": 66,
+      "normalAdmit": 66,
+      "fallback": 0
+    },
+    {
+      "id": "s05.u26.64",
+      "success": 48,
+      "traps": 18,
+      "admit": 66,
+      "normalAdmit": 48,
+      "fallback": 0
+    },
+    {
+      "id": "s05.u27.65",
+      "success": 32,
+      "traps": 34,
+      "admit": 66,
+      "normalAdmit": 32,
+      "fallback": 0
+    },
+    {
+      "id": "s05.u28.66",
+      "success": 66,
+      "traps": 0,
+      "admit": 66,
+      "normalAdmit": 66,
+      "fallback": 0
+    },
+    {
+      "id": "s05.u29.69",
+      "success": 51,
+      "traps": 15,
+      "admit": 66,
+      "normalAdmit": 51,
+      "fallback": 0
+    },
+    {
+      "id": "s05.u30.70",
+      "success": 33,
+      "traps": 33,
+      "admit": 66,
+      "normalAdmit": 33,
+      "fallback": 0
+    },
+    {
+      "id": "s05.u32.73",
+      "success": 66,
+      "traps": 0,
+      "admit": 66,
+      "normalAdmit": 66,
+      "fallback": 0
+    },
+    {
+      "id": "s05.u33.74",
+      "success": 50,
+      "traps": 16,
+      "admit": 62,
+      "normalAdmit": 50,
+      "fallback": 4
+    },
+    {
+      "id": "s05.u34.80",
+      "success": 50,
+      "traps": 16,
+      "admit": 66,
+      "normalAdmit": 50,
+      "fallback": 0
+    },
+    {
+      "id": "s05.u35.82",
+      "success": 49,
+      "traps": 17,
+      "admit": 66,
+      "normalAdmit": 49,
+      "fallback": 0
+    },
+    {
+      "id": "s05.u37.87",
+      "success": 66,
+      "traps": 0,
+      "admit": 66,
+      "normalAdmit": 66,
+      "fallback": 0
+    },
+    {
+      "id": "s05.u38.88",
+      "success": 34,
+      "traps": 32,
+      "admit": 62,
+      "normalAdmit": 34,
+      "fallback": 4
+    },
+    {
+      "id": "s05.u39.89",
+      "success": 66,
+      "traps": 0,
+      "admit": 66,
+      "normalAdmit": 66,
+      "fallback": 0
+    },
+    {
+      "id": "s05.u40.93",
+      "success": 66,
+      "traps": 0,
+      "admit": 66,
+      "normalAdmit": 66,
+      "fallback": 0
+    },
+    {
+      "id": "s05.u140.94",
+      "success": 49,
+      "traps": 17,
+      "admit": 63,
+      "normalAdmit": 49,
+      "fallback": 3
+    },
+    {
+      "id": "s05.u130.95",
+      "success": 50,
+      "traps": 16,
+      "admit": 61,
+      "normalAdmit": 50,
+      "fallback": 5
+    },
+    {
+      "id": "s05.u140.96",
+      "success": 50,
+      "traps": 16,
+      "admit": 61,
+      "normalAdmit": 50,
+      "fallback": 5
+    },
+    {
+      "id": "s05.u80.99",
+      "success": 51,
+      "traps": 15,
+      "admit": 63,
+      "normalAdmit": 51,
+      "fallback": 3
+    },
+    {
+      "id": "s05.u128.100",
+      "success": 49,
+      "traps": 17,
+      "admit": 62,
+      "normalAdmit": 49,
+      "fallback": 4
+    },
+    {
+      "id": "s05.u41.101",
+      "success": 47,
+      "traps": 19,
+      "admit": 63,
+      "normalAdmit": 47,
+      "fallback": 3
+    },
+    {
+      "id": "s05.u143.102",
+      "success": 50,
+      "traps": 16,
+      "admit": 63,
+      "normalAdmit": 50,
+      "fallback": 3
+    },
+    {
+      "id": "s05.u81.107",
+      "success": 51,
+      "traps": 15,
+      "admit": 62,
+      "normalAdmit": 51,
+      "fallback": 4
+    },
+    {
+      "id": "s05.u42.108",
+      "success": 48,
+      "traps": 18,
+      "admit": 60,
+      "normalAdmit": 48,
+      "fallback": 6
+    },
+    {
+      "id": "s05.u133.109",
+      "success": 49,
+      "traps": 17,
+      "admit": 60,
+      "normalAdmit": 49,
+      "fallback": 6
+    },
+    {
+      "id": "s05.u43.110",
+      "success": 42,
+      "traps": 24,
+      "admit": 66,
+      "normalAdmit": 42,
+      "fallback": 0
+    },
+    {
+      "id": "s05.u99.112",
+      "success": 48,
+      "traps": 18,
+      "admit": 62,
+      "normalAdmit": 48,
+      "fallback": 4
+    },
+    {
+      "id": "s05.u99.113",
+      "success": 49,
+      "traps": 17,
+      "admit": 61,
+      "normalAdmit": 49,
+      "fallback": 5
+    },
+    {
+      "id": "s05.u44.115",
+      "success": 52,
+      "traps": 14,
+      "admit": 66,
+      "normalAdmit": 52,
+      "fallback": 0
+    },
+    {
+      "id": "s05.u45.116",
+      "success": 66,
+      "traps": 0,
+      "admit": 66,
+      "normalAdmit": 66,
+      "fallback": 0
+    },
+    {
+      "id": "s05.u47.118",
+      "success": 49,
+      "traps": 17,
+      "admit": 63,
+      "normalAdmit": 49,
+      "fallback": 3
+    },
+    {
+      "id": "s05.u121.121",
+      "success": 50,
+      "traps": 16,
+      "admit": 61,
+      "normalAdmit": 50,
+      "fallback": 5
+    },
+    {
+      "id": "s05.u48.122",
+      "success": 50,
+      "traps": 16,
+      "admit": 62,
+      "normalAdmit": 50,
+      "fallback": 4
+    },
+    {
+      "id": "s05.u49.123",
+      "success": 50,
+      "traps": 16,
+      "admit": 62,
+      "normalAdmit": 50,
+      "fallback": 4
+    },
+    {
+      "id": "s05.u94.125",
+      "success": 50,
+      "traps": 16,
+      "admit": 62,
+      "normalAdmit": 50,
+      "fallback": 4
+    },
+    {
+      "id": "s05.u50.126",
+      "success": 47,
+      "traps": 19,
+      "admit": 60,
+      "normalAdmit": 47,
+      "fallback": 6
+    },
+    {
+      "id": "s05.u51.127",
+      "success": 51,
+      "traps": 15,
+      "admit": 66,
+      "normalAdmit": 51,
+      "fallback": 0
+    },
+    {
+      "id": "s05.u52.130",
+      "success": 50,
+      "traps": 16,
+      "admit": 63,
+      "normalAdmit": 50,
+      "fallback": 3
+    },
+    {
+      "id": "s05.u113.132",
+      "success": 48,
+      "traps": 18,
+      "admit": 63,
+      "normalAdmit": 48,
+      "fallback": 3
+    },
+    {
+      "id": "s05.u53.139",
+      "success": 41,
+      "traps": 25,
+      "admit": 66,
+      "normalAdmit": 41,
+      "fallback": 0
+    },
+    {
+      "id": "s05.u120.141",
+      "success": 47,
+      "traps": 19,
+      "admit": 61,
+      "normalAdmit": 47,
+      "fallback": 5
+    },
+    {
+      "id": "s05.u54.144",
+      "success": 50,
+      "traps": 16,
+      "admit": 64,
+      "normalAdmit": 50,
+      "fallback": 2
+    },
+    {
+      "id": "s05.u55.145",
+      "success": 48,
+      "traps": 18,
+      "admit": 66,
+      "normalAdmit": 48,
+      "fallback": 0
+    },
+    {
+      "id": "s05.u140.146",
+      "success": 50,
+      "traps": 16,
+      "admit": 63,
+      "normalAdmit": 50,
+      "fallback": 3
+    },
+    {
+      "id": "s05.u140.147",
+      "success": 49,
+      "traps": 17,
+      "admit": 60,
+      "normalAdmit": 49,
+      "fallback": 6
+    },
+    {
+      "id": "s05.u140.148",
+      "success": 48,
+      "traps": 18,
+      "admit": 61,
+      "normalAdmit": 48,
+      "fallback": 5
+    },
+    {
+      "id": "s05.u56.149",
+      "success": 44,
+      "traps": 22,
+      "admit": 66,
+      "normalAdmit": 44,
+      "fallback": 0
+    },
+    {
+      "id": "s05.u57.150",
+      "success": 52,
+      "traps": 14,
+      "admit": 66,
+      "normalAdmit": 52,
+      "fallback": 0
+    },
+    {
+      "id": "s05.u58.151",
+      "success": 50,
+      "traps": 16,
+      "admit": 66,
+      "normalAdmit": 50,
+      "fallback": 0
+    },
+    {
+      "id": "s05.u58.152",
+      "success": 51,
+      "traps": 15,
+      "admit": 66,
+      "normalAdmit": 51,
+      "fallback": 0
+    },
+    {
+      "id": "s05.u59.154",
+      "success": 54,
+      "traps": 12,
+      "admit": 66,
+      "normalAdmit": 54,
+      "fallback": 0
+    },
+    {
+      "id": "s05.u60.160",
+      "success": 52,
+      "traps": 14,
+      "admit": 65,
+      "normalAdmit": 52,
+      "fallback": 1
+    },
+    {
+      "id": "s05.u60.161",
+      "success": 53,
+      "traps": 13,
+      "admit": 65,
+      "normalAdmit": 53,
+      "fallback": 1
+    },
+    {
+      "id": "s05.u61.162",
+      "success": 52,
+      "traps": 14,
+      "admit": 65,
+      "normalAdmit": 52,
+      "fallback": 1
+    },
+    {
+      "id": "s05.u89.164",
+      "success": 48,
+      "traps": 18,
+      "admit": 61,
+      "normalAdmit": 48,
+      "fallback": 5
+    },
+    {
+      "id": "s05.u130.165",
+      "success": 49,
+      "traps": 17,
+      "admit": 61,
+      "normalAdmit": 49,
+      "fallback": 5
+    },
+    {
+      "id": "s05.u62.168",
+      "success": 48,
+      "traps": 18,
+      "admit": 63,
+      "normalAdmit": 48,
+      "fallback": 3
+    },
+    {
+      "id": "s05.u63.172",
+      "success": 51,
+      "traps": 15,
+      "admit": 66,
+      "normalAdmit": 51,
+      "fallback": 0
+    },
+    {
+      "id": "s05.u64.173",
+      "success": 47,
+      "traps": 19,
+      "admit": 60,
+      "normalAdmit": 47,
+      "fallback": 6
+    },
+    {
+      "id": "s05.u65.174",
+      "success": 50,
+      "traps": 16,
+      "admit": 62,
+      "normalAdmit": 50,
+      "fallback": 4
+    },
+    {
+      "id": "s05.u66.175",
+      "success": 50,
+      "traps": 16,
+      "admit": 62,
+      "normalAdmit": 50,
+      "fallback": 4
+    },
+    {
+      "id": "s05.u109.177",
+      "success": 50,
+      "traps": 16,
+      "admit": 62,
+      "normalAdmit": 50,
+      "fallback": 4
+    },
+    {
+      "id": "s05.u67.179",
+      "success": 49,
+      "traps": 17,
+      "admit": 62,
+      "normalAdmit": 49,
+      "fallback": 4
+    },
+    {
+      "id": "s05.u68.182",
+      "success": 50,
+      "traps": 16,
+      "admit": 66,
+      "normalAdmit": 50,
+      "fallback": 0
+    },
+    {
+      "id": "s05.u69.183",
+      "success": 49,
+      "traps": 17,
+      "admit": 66,
+      "normalAdmit": 49,
+      "fallback": 0
+    },
+    {
+      "id": "s05.u70.187",
+      "success": 66,
+      "traps": 0,
+      "admit": 66,
+      "normalAdmit": 66,
+      "fallback": 0
+    },
+    {
+      "id": "s05.u72.189",
+      "success": 47,
+      "traps": 19,
+      "admit": 66,
+      "normalAdmit": 47,
+      "fallback": 0
+    },
+    {
+      "id": "s05.u73.191",
+      "success": 31,
+      "traps": 35,
+      "admit": 66,
+      "normalAdmit": 31,
+      "fallback": 0
+    },
+    {
+      "id": "s05.u140.201",
+      "success": 66,
+      "traps": 0,
+      "admit": 66,
+      "normalAdmit": 66,
+      "fallback": 0
+    },
+    {
+      "id": "s05.u74.202",
+      "success": 50,
+      "traps": 16,
+      "admit": 63,
+      "normalAdmit": 50,
+      "fallback": 3
+    },
+    {
+      "id": "s05.u131.204",
+      "success": 51,
+      "traps": 15,
+      "admit": 66,
+      "normalAdmit": 51,
+      "fallback": 0
+    },
+    {
+      "id": "s05.u110.205",
+      "success": 48,
+      "traps": 18,
+      "admit": 66,
+      "normalAdmit": 48,
+      "fallback": 0
+    },
+    {
+      "id": "s05.u131.206",
+      "success": 51,
+      "traps": 15,
+      "admit": 66,
+      "normalAdmit": 51,
+      "fallback": 0
+    },
+    {
+      "id": "s05.u75.208",
+      "success": 50,
+      "traps": 16,
+      "admit": 62,
+      "normalAdmit": 50,
+      "fallback": 4
+    },
+    {
+      "id": "s05.u84.212",
+      "success": 50,
+      "traps": 16,
+      "admit": 61,
+      "normalAdmit": 50,
+      "fallback": 5
+    },
+    {
+      "id": "s05.u84.213",
+      "success": 49,
+      "traps": 17,
+      "admit": 62,
+      "normalAdmit": 49,
+      "fallback": 4
+    },
+    {
+      "id": "s05.u76.216",
+      "success": 50,
+      "traps": 16,
+      "admit": 63,
+      "normalAdmit": 50,
+      "fallback": 3
+    },
+    {
+      "id": "s05.u84.217",
+      "success": 47,
+      "traps": 19,
+      "admit": 61,
+      "normalAdmit": 47,
+      "fallback": 5
+    },
+    {
+      "id": "s05.u76.219",
+      "success": 49,
+      "traps": 17,
+      "admit": 61,
+      "normalAdmit": 49,
+      "fallback": 5
+    },
+    {
+      "id": "s05.u84.221",
+      "success": 50,
+      "traps": 16,
+      "admit": 62,
+      "normalAdmit": 50,
+      "fallback": 4
+    },
+    {
+      "id": "s05.u131.222",
+      "success": 51,
+      "traps": 15,
+      "admit": 66,
+      "normalAdmit": 51,
+      "fallback": 0
+    },
+    {
+      "id": "s05.u77.223",
+      "success": 49,
+      "traps": 17,
+      "admit": 62,
+      "normalAdmit": 49,
+      "fallback": 4
+    },
+    {
+      "id": "s05.u146.225",
+      "success": 48,
+      "traps": 18,
+      "admit": 66,
+      "normalAdmit": 48,
+      "fallback": 0
+    },
+    {
+      "id": "s05.u78.226",
+      "success": 50,
+      "traps": 16,
+      "admit": 61,
+      "normalAdmit": 50,
+      "fallback": 5
+    },
+    {
+      "id": "s05.u79.227",
+      "success": 48,
+      "traps": 18,
+      "admit": 61,
+      "normalAdmit": 48,
+      "fallback": 5
+    },
+    {
+      "id": "s05.u80.228",
+      "success": 51,
+      "traps": 15,
+      "admit": 64,
+      "normalAdmit": 51,
+      "fallback": 2
+    },
+    {
+      "id": "s05.u81.229",
+      "success": 52,
+      "traps": 14,
+      "admit": 66,
+      "normalAdmit": 52,
+      "fallback": 0
+    },
+    {
+      "id": "s05.u149.230",
+      "success": 51,
+      "traps": 15,
+      "admit": 66,
+      "normalAdmit": 51,
+      "fallback": 0
+    },
+    {
+      "id": "s05.u146.231",
+      "success": 51,
+      "traps": 15,
+      "admit": 66,
+      "normalAdmit": 51,
+      "fallback": 0
+    },
+    {
+      "id": "s05.u146.234",
+      "success": 52,
+      "traps": 14,
+      "admit": 66,
+      "normalAdmit": 52,
+      "fallback": 0
+    },
+    {
+      "id": "s05.u82.235",
+      "success": 51,
+      "traps": 15,
+      "admit": 66,
+      "normalAdmit": 51,
+      "fallback": 0
+    },
+    {
+      "id": "s05.u83.236",
+      "success": 50,
+      "traps": 16,
+      "admit": 61,
+      "normalAdmit": 50,
+      "fallback": 5
+    },
+    {
+      "id": "s05.u84.237",
+      "success": 50,
+      "traps": 16,
+      "admit": 61,
+      "normalAdmit": 50,
+      "fallback": 5
+    },
+    {
+      "id": "s05.u84.238",
+      "success": 49,
+      "traps": 17,
+      "admit": 61,
+      "normalAdmit": 49,
+      "fallback": 5
+    },
+    {
+      "id": "s05.u84.244",
+      "success": 48,
+      "traps": 18,
+      "admit": 60,
+      "normalAdmit": 48,
+      "fallback": 6
+    },
+    {
+      "id": "s05.u84.245",
+      "success": 49,
+      "traps": 17,
+      "admit": 60,
+      "normalAdmit": 49,
+      "fallback": 6
+    },
+    {
+      "id": "s05.u148.246",
+      "success": 50,
+      "traps": 16,
+      "admit": 62,
+      "normalAdmit": 50,
+      "fallback": 4
+    },
+    {
+      "id": "s05.u85.247",
+      "success": 50,
+      "traps": 16,
+      "admit": 62,
+      "normalAdmit": 50,
+      "fallback": 4
+    },
+    {
+      "id": "s05.u86.248",
+      "success": 44,
+      "traps": 22,
+      "admit": 66,
+      "normalAdmit": 44,
+      "fallback": 0
+    },
+    {
+      "id": "s05.u133.249",
+      "success": 50,
+      "traps": 16,
+      "admit": 63,
+      "normalAdmit": 50,
+      "fallback": 3
+    },
+    {
+      "id": "s05.u87.251",
+      "success": 42,
+      "traps": 24,
+      "admit": 66,
+      "normalAdmit": 42,
+      "fallback": 0
+    },
+    {
+      "id": "s05.u131.252",
+      "success": 50,
+      "traps": 16,
+      "admit": 66,
+      "normalAdmit": 50,
+      "fallback": 0
+    },
+    {
+      "id": "s05.u88.253",
+      "success": 50,
+      "traps": 16,
+      "admit": 63,
+      "normalAdmit": 50,
+      "fallback": 3
+    },
+    {
+      "id": "s05.u89.255",
+      "success": 51,
+      "traps": 15,
+      "admit": 62,
+      "normalAdmit": 51,
+      "fallback": 4
+    },
+    {
+      "id": "s05.u90.256",
+      "success": 51,
+      "traps": 15,
+      "admit": 62,
+      "normalAdmit": 51,
+      "fallback": 4
+    },
+    {
+      "id": "s05.u91.258",
+      "success": 48,
+      "traps": 18,
+      "admit": 61,
+      "normalAdmit": 48,
+      "fallback": 5
+    },
+    {
+      "id": "s05.u92.260",
+      "success": 49,
+      "traps": 17,
+      "admit": 60,
+      "normalAdmit": 49,
+      "fallback": 6
+    },
+    {
+      "id": "s05.u93.261",
+      "success": 50,
+      "traps": 16,
+      "admit": 62,
+      "normalAdmit": 50,
+      "fallback": 4
+    },
+    {
+      "id": "s05.u94.263",
+      "success": 49,
+      "traps": 17,
+      "admit": 62,
+      "normalAdmit": 49,
+      "fallback": 4
+    },
+    {
+      "id": "s05.u95.264",
+      "success": 47,
+      "traps": 19,
+      "admit": 60,
+      "normalAdmit": 47,
+      "fallback": 6
+    },
+    {
+      "id": "s05.u109.266",
+      "success": 50,
+      "traps": 16,
+      "admit": 62,
+      "normalAdmit": 50,
+      "fallback": 4
+    },
+    {
+      "id": "s05.u96.267",
+      "success": 51,
+      "traps": 15,
+      "admit": 66,
+      "normalAdmit": 51,
+      "fallback": 0
+    },
+    {
+      "id": "s05.u97.268",
+      "success": 49,
+      "traps": 17,
+      "admit": 61,
+      "normalAdmit": 49,
+      "fallback": 5
+    },
+    {
+      "id": "s05.u124.271",
+      "success": 49,
+      "traps": 17,
+      "admit": 61,
+      "normalAdmit": 49,
+      "fallback": 5
+    },
+    {
+      "id": "s05.u98.272",
+      "success": 50,
+      "traps": 16,
+      "admit": 63,
+      "normalAdmit": 50,
+      "fallback": 3
+    },
+    {
+      "id": "s05.u98.273",
+      "success": 49,
+      "traps": 17,
+      "admit": 63,
+      "normalAdmit": 49,
+      "fallback": 3
+    },
+    {
+      "id": "s05.u99.276",
+      "success": 49,
+      "traps": 17,
+      "admit": 62,
+      "normalAdmit": 49,
+      "fallback": 4
+    },
+    {
+      "id": "s05.u100.279",
+      "success": 34,
+      "traps": 32,
+      "admit": 66,
+      "normalAdmit": 34,
+      "fallback": 0
+    },
+    {
+      "id": "s05.u101.280",
+      "success": 50,
+      "traps": 16,
+      "admit": 63,
+      "normalAdmit": 50,
+      "fallback": 3
+    },
+    {
+      "id": "s05.u140.282",
+      "success": 48,
+      "traps": 18,
+      "admit": 62,
+      "normalAdmit": 48,
+      "fallback": 4
+    },
+    {
+      "id": "s05.u102.283",
+      "success": 57,
+      "traps": 9,
+      "admit": 66,
+      "normalAdmit": 57,
+      "fallback": 0
+    },
+    {
+      "id": "s05.u103.287",
+      "success": 48,
+      "traps": 18,
+      "admit": 66,
+      "normalAdmit": 48,
+      "fallback": 0
+    },
+    {
+      "id": "s05.u103.289",
+      "success": 49,
+      "traps": 17,
+      "admit": 66,
+      "normalAdmit": 49,
+      "fallback": 0
+    },
+    {
+      "id": "s05.u131.290",
+      "success": 51,
+      "traps": 15,
+      "admit": 66,
+      "normalAdmit": 51,
+      "fallback": 0
+    },
+    {
+      "id": "s05.u108.291",
+      "success": 52,
+      "traps": 14,
+      "admit": 66,
+      "normalAdmit": 52,
+      "fallback": 0
+    },
+    {
+      "id": "s05.u104.292",
+      "success": 53,
+      "traps": 13,
+      "admit": 66,
+      "normalAdmit": 53,
+      "fallback": 0
+    },
+    {
+      "id": "s05.u105.293",
+      "success": 51,
+      "traps": 15,
+      "admit": 63,
+      "normalAdmit": 51,
+      "fallback": 3
+    },
+    {
+      "id": "s05.u106.294",
+      "success": 53,
+      "traps": 13,
+      "admit": 66,
+      "normalAdmit": 53,
+      "fallback": 0
+    },
+    {
+      "id": "s05.u115.295",
+      "success": 51,
+      "traps": 15,
+      "admit": 65,
+      "normalAdmit": 51,
+      "fallback": 1
+    },
+    {
+      "id": "s05.u140.296",
+      "success": 49,
+      "traps": 17,
+      "admit": 62,
+      "normalAdmit": 49,
+      "fallback": 4
+    },
+    {
+      "id": "s05.u107.297",
+      "success": 32,
+      "traps": 34,
+      "admit": 66,
+      "normalAdmit": 32,
+      "fallback": 0
+    },
+    {
+      "id": "s05.u108.298",
+      "success": 50,
+      "traps": 16,
+      "admit": 66,
+      "normalAdmit": 50,
+      "fallback": 0
+    },
+    {
+      "id": "s05.u108.299",
+      "success": 52,
+      "traps": 14,
+      "admit": 66,
+      "normalAdmit": 52,
+      "fallback": 0
+    },
+    {
+      "id": "s05.u108.300",
+      "success": 52,
+      "traps": 14,
+      "admit": 66,
+      "normalAdmit": 52,
+      "fallback": 0
+    },
+    {
+      "id": "s05.u109.303",
+      "success": 50,
+      "traps": 16,
+      "admit": 66,
+      "normalAdmit": 50,
+      "fallback": 0
+    },
+    {
+      "id": "s05.u109.304",
+      "success": 51,
+      "traps": 15,
+      "admit": 66,
+      "normalAdmit": 51,
+      "fallback": 0
+    },
+    {
+      "id": "s05.u110.308",
+      "success": 50,
+      "traps": 16,
+      "admit": 66,
+      "normalAdmit": 50,
+      "fallback": 0
+    },
+    {
+      "id": "s05.u111.309",
+      "success": 66,
+      "traps": 0,
+      "admit": 66,
+      "normalAdmit": 66,
+      "fallback": 0
+    },
+    {
+      "id": "s05.u112.311",
+      "success": 50,
+      "traps": 16,
+      "admit": 61,
+      "normalAdmit": 50,
+      "fallback": 5
+    },
+    {
+      "id": "s05.u113.314",
+      "success": 48,
+      "traps": 18,
+      "admit": 62,
+      "normalAdmit": 48,
+      "fallback": 4
+    },
+    {
+      "id": "s05.u114.315",
+      "success": 47,
+      "traps": 19,
+      "admit": 61,
+      "normalAdmit": 47,
+      "fallback": 5
+    },
+    {
+      "id": "s05.u115.317",
+      "success": 50,
+      "traps": 16,
+      "admit": 62,
+      "normalAdmit": 50,
+      "fallback": 4
+    },
+    {
+      "id": "s05.u115.318",
+      "success": 48,
+      "traps": 18,
+      "admit": 61,
+      "normalAdmit": 48,
+      "fallback": 5
+    },
+    {
+      "id": "s05.u116.319",
+      "success": 47,
+      "traps": 19,
+      "admit": 60,
+      "normalAdmit": 47,
+      "fallback": 6
+    },
+    {
+      "id": "s05.u117.320",
+      "success": 51,
+      "traps": 15,
+      "admit": 62,
+      "normalAdmit": 51,
+      "fallback": 4
+    },
+    {
+      "id": "s05.u140.322",
+      "success": 49,
+      "traps": 17,
+      "admit": 62,
+      "normalAdmit": 49,
+      "fallback": 4
+    },
+    {
+      "id": "s05.u118.323",
+      "success": 48,
+      "traps": 18,
+      "admit": 62,
+      "normalAdmit": 48,
+      "fallback": 4
+    },
+    {
+      "id": "s05.u119.324",
+      "success": 49,
+      "traps": 17,
+      "admit": 61,
+      "normalAdmit": 49,
+      "fallback": 5
+    },
+    {
+      "id": "s05.u120.326",
+      "success": 49,
+      "traps": 17,
+      "admit": 61,
+      "normalAdmit": 49,
+      "fallback": 5
+    },
+    {
+      "id": "s05.u121.328",
+      "success": 49,
+      "traps": 17,
+      "admit": 60,
+      "normalAdmit": 49,
+      "fallback": 6
+    },
+    {
+      "id": "s05.u125.329",
+      "success": 49,
+      "traps": 17,
+      "admit": 61,
+      "normalAdmit": 49,
+      "fallback": 5
+    },
+    {
+      "id": "s05.u132.330",
+      "success": 49,
+      "traps": 17,
+      "admit": 61,
+      "normalAdmit": 49,
+      "fallback": 5
+    },
+    {
+      "id": "s05.u122.331",
+      "success": 49,
+      "traps": 17,
+      "admit": 61,
+      "normalAdmit": 49,
+      "fallback": 5
+    },
+    {
+      "id": "s05.u123.332",
+      "success": 51,
+      "traps": 15,
+      "admit": 66,
+      "normalAdmit": 51,
+      "fallback": 0
+    },
+    {
+      "id": "s05.u146.333",
+      "success": 51,
+      "traps": 15,
+      "admit": 66,
+      "normalAdmit": 51,
+      "fallback": 0
+    },
+    {
+      "id": "s05.u129.334",
+      "success": 51,
+      "traps": 15,
+      "admit": 63,
+      "normalAdmit": 51,
+      "fallback": 3
+    },
+    {
+      "id": "s05.u124.335",
+      "success": 48,
+      "traps": 18,
+      "admit": 61,
+      "normalAdmit": 48,
+      "fallback": 5
+    },
+    {
+      "id": "s05.u125.338",
+      "success": 48,
+      "traps": 18,
+      "admit": 61,
+      "normalAdmit": 48,
+      "fallback": 5
+    },
+    {
+      "id": "s05.u126.339",
+      "success": 49,
+      "traps": 17,
+      "admit": 61,
+      "normalAdmit": 49,
+      "fallback": 5
+    },
+    {
+      "id": "s05.u128.340",
+      "success": 49,
+      "traps": 17,
+      "admit": 62,
+      "normalAdmit": 49,
+      "fallback": 4
+    },
+    {
+      "id": "s05.u129.341",
+      "success": 50,
+      "traps": 16,
+      "admit": 62,
+      "normalAdmit": 50,
+      "fallback": 4
+    },
+    {
+      "id": "s05.u146.342",
+      "success": 49,
+      "traps": 17,
+      "admit": 66,
+      "normalAdmit": 49,
+      "fallback": 0
+    },
+    {
+      "id": "s05.u148.343",
+      "success": 51,
+      "traps": 15,
+      "admit": 64,
+      "normalAdmit": 51,
+      "fallback": 2
+    },
+    {
+      "id": "s05.u127.344",
+      "success": 56,
+      "traps": 10,
+      "admit": 66,
+      "normalAdmit": 56,
+      "fallback": 0
+    },
+    {
+      "id": "s05.u128.346",
+      "success": 51,
+      "traps": 15,
+      "admit": 62,
+      "normalAdmit": 51,
+      "fallback": 4
+    },
+    {
+      "id": "s05.u129.347",
+      "success": 48,
+      "traps": 18,
+      "admit": 63,
+      "normalAdmit": 48,
+      "fallback": 3
+    },
+    {
+      "id": "s05.u130.348",
+      "success": 49,
+      "traps": 17,
+      "admit": 62,
+      "normalAdmit": 49,
+      "fallback": 4
+    },
+    {
+      "id": "s05.u131.349",
+      "success": 51,
+      "traps": 15,
+      "admit": 66,
+      "normalAdmit": 51,
+      "fallback": 0
+    },
+    {
+      "id": "s05.u132.350",
+      "success": 48,
+      "traps": 18,
+      "admit": 62,
+      "normalAdmit": 48,
+      "fallback": 4
+    },
+    {
+      "id": "s05.u133.351",
+      "success": 48,
+      "traps": 18,
+      "admit": 61,
+      "normalAdmit": 48,
+      "fallback": 5
+    },
+    {
+      "id": "s05.u134.354",
+      "success": 50,
+      "traps": 16,
+      "admit": 66,
+      "normalAdmit": 50,
+      "fallback": 0
+    },
+    {
+      "id": "s05.u135.355",
+      "success": 50,
+      "traps": 16,
+      "admit": 61,
+      "normalAdmit": 50,
+      "fallback": 5
+    },
+    {
+      "id": "s05.u136.356",
+      "success": 48,
+      "traps": 18,
+      "admit": 62,
+      "normalAdmit": 48,
+      "fallback": 4
+    },
+    {
+      "id": "s05.u137.357",
+      "success": 49,
+      "traps": 17,
+      "admit": 62,
+      "normalAdmit": 49,
+      "fallback": 4
+    },
+    {
+      "id": "s05.u138.358",
+      "success": 50,
+      "traps": 16,
+      "admit": 65,
+      "normalAdmit": 50,
+      "fallback": 1
+    },
+    {
+      "id": "s05.u139.359",
+      "success": 34,
+      "traps": 32,
+      "admit": 61,
+      "normalAdmit": 34,
+      "fallback": 5
+    },
+    {
+      "id": "s05.u140.360",
+      "success": 48,
+      "traps": 18,
+      "admit": 61,
+      "normalAdmit": 48,
+      "fallback": 5
+    },
+    {
+      "id": "s05.u141.366",
+      "success": 51,
+      "traps": 15,
+      "admit": 62,
+      "normalAdmit": 51,
+      "fallback": 4
+    },
+    {
+      "id": "s05.u142.367",
+      "success": 47,
+      "traps": 19,
+      "admit": 62,
+      "normalAdmit": 47,
+      "fallback": 4
+    },
+    {
+      "id": "s05.u143.368",
+      "success": 52,
+      "traps": 14,
+      "admit": 66,
+      "normalAdmit": 52,
+      "fallback": 0
+    },
+    {
+      "id": "s05.u144.370",
+      "success": 48,
+      "traps": 18,
+      "admit": 61,
+      "normalAdmit": 48,
+      "fallback": 5
+    },
+    {
+      "id": "s05.u145.371",
+      "success": 49,
+      "traps": 17,
+      "admit": 63,
+      "normalAdmit": 49,
+      "fallback": 3
+    },
+    {
+      "id": "s05.u146.372",
+      "success": 49,
+      "traps": 17,
+      "admit": 66,
+      "normalAdmit": 49,
+      "fallback": 0
+    },
+    {
+      "id": "s05.u147.373",
+      "success": 53,
+      "traps": 13,
+      "admit": 33,
+      "normalAdmit": 24,
+      "fallback": 33
+    },
+    {
+      "id": "s05.u148.375",
+      "success": 51,
+      "traps": 15,
+      "admit": 64,
+      "normalAdmit": 51,
+      "fallback": 2
+    },
+    {
+      "id": "s05.u149.377",
+      "success": 51,
+      "traps": 15,
+      "admit": 66,
+      "normalAdmit": 51,
+      "fallback": 0
+    },
+    {
+      "id": "s05.u150.378",
+      "success": 56,
+      "traps": 10,
+      "admit": 66,
+      "normalAdmit": 56,
+      "fallback": 0
+    },
+    {
+      "id": "s07.u0.0",
+      "success": 66,
+      "traps": 0,
+      "admit": 66,
+      "normalAdmit": 66,
+      "fallback": 0
+    },
+    {
+      "id": "s07.u1.2",
+      "success": 66,
+      "traps": 0,
+      "admit": 66,
+      "normalAdmit": 66,
+      "fallback": 0
+    },
+    {
+      "id": "s07.u2.3",
+      "success": 66,
+      "traps": 0,
+      "admit": 66,
+      "normalAdmit": 66,
+      "fallback": 0
+    },
+    {
+      "id": "s07.u3.4",
+      "success": 66,
+      "traps": 0,
+      "admit": 66,
+      "normalAdmit": 66,
+      "fallback": 0
+    },
+    {
+      "id": "s07.u4.6",
+      "success": 66,
+      "traps": 0,
+      "admit": 66,
+      "normalAdmit": 66,
+      "fallback": 0
+    },
+    {
+      "id": "s07.u5.7",
+      "success": 66,
+      "traps": 0,
+      "admit": 66,
+      "normalAdmit": 66,
+      "fallback": 0
+    },
+    {
+      "id": "s07.u6.9",
+      "success": 66,
+      "traps": 0,
+      "admit": 66,
+      "normalAdmit": 66,
+      "fallback": 0
+    },
+    {
+      "id": "s07.u7.10",
+      "success": 66,
+      "traps": 0,
+      "admit": 66,
+      "normalAdmit": 66,
+      "fallback": 0
+    },
+    {
+      "id": "s07.u90.11",
+      "success": 66,
+      "traps": 0,
+      "admit": 66,
+      "normalAdmit": 66,
+      "fallback": 0
+    },
+    {
+      "id": "s07.u8.12",
+      "success": 66,
+      "traps": 0,
+      "admit": 66,
+      "normalAdmit": 66,
+      "fallback": 0
+    },
+    {
+      "id": "s07.u90.13",
+      "success": 66,
+      "traps": 0,
+      "admit": 66,
+      "normalAdmit": 66,
+      "fallback": 0
+    },
+    {
+      "id": "s07.u9.14",
+      "success": 49,
+      "traps": 17,
+      "admit": 62,
+      "normalAdmit": 49,
+      "fallback": 4
+    },
+    {
+      "id": "s07.u10.15",
+      "success": 66,
+      "traps": 0,
+      "admit": 66,
+      "normalAdmit": 66,
+      "fallback": 0
+    },
+    {
+      "id": "s07.u11.16",
+      "success": 52,
+      "traps": 14,
+      "admit": 66,
+      "normalAdmit": 52,
+      "fallback": 0
+    },
+    {
+      "id": "s07.u12.17",
+      "success": 66,
+      "traps": 0,
+      "admit": 66,
+      "normalAdmit": 66,
+      "fallback": 0
+    },
+    {
+      "id": "s07.u13.18",
+      "success": 51,
+      "traps": 15,
+      "admit": 66,
+      "normalAdmit": 51,
+      "fallback": 0
+    },
+    {
+      "id": "s07.u14.19",
+      "success": 48,
+      "traps": 18,
+      "admit": 66,
+      "normalAdmit": 48,
+      "fallback": 0
+    },
+    {
+      "id": "s07.u90.20",
+      "success": 66,
+      "traps": 0,
+      "admit": 66,
+      "normalAdmit": 66,
+      "fallback": 0
+    },
+    {
+      "id": "s07.u15.24",
+      "success": 66,
+      "traps": 0,
+      "admit": 66,
+      "normalAdmit": 66,
+      "fallback": 0
+    },
+    {
+      "id": "s07.u16.25",
+      "success": 52,
+      "traps": 14,
+      "admit": 66,
+      "normalAdmit": 52,
+      "fallback": 0
+    },
+    {
+      "id": "s07.u17.26",
+      "success": 66,
+      "traps": 0,
+      "admit": 66,
+      "normalAdmit": 66,
+      "fallback": 0
+    },
+    {
+      "id": "s07.u18.28",
+      "success": 66,
+      "traps": 0,
+      "admit": 66,
+      "normalAdmit": 66,
+      "fallback": 0
+    },
+    {
+      "id": "s07.u19.29",
+      "success": 66,
+      "traps": 0,
+      "admit": 66,
+      "normalAdmit": 66,
+      "fallback": 0
+    },
+    {
+      "id": "s07.u87.30",
+      "success": 66,
+      "traps": 0,
+      "admit": 66,
+      "normalAdmit": 66,
+      "fallback": 0
+    },
+    {
+      "id": "s07.u20.31",
+      "success": 55,
+      "traps": 11,
+      "admit": 66,
+      "normalAdmit": 55,
+      "fallback": 0
+    },
+    {
+      "id": "s07.u21.33",
+      "success": 50,
+      "traps": 16,
+      "admit": 63,
+      "normalAdmit": 50,
+      "fallback": 3
+    },
+    {
+      "id": "s07.u22.34",
+      "success": 49,
+      "traps": 17,
+      "admit": 66,
+      "normalAdmit": 49,
+      "fallback": 0
+    },
+    {
+      "id": "s07.u23.35",
+      "success": 51,
+      "traps": 15,
+      "admit": 65,
+      "normalAdmit": 51,
+      "fallback": 1
+    },
+    {
+      "id": "s07.u24.36",
+      "success": 50,
+      "traps": 16,
+      "admit": 1,
+      "normalAdmit": 1,
+      "fallback": 65
+    },
+    {
+      "id": "s07.u25.37",
+      "success": 49,
+      "traps": 17,
+      "admit": 66,
+      "normalAdmit": 49,
+      "fallback": 0
+    },
+    {
+      "id": "s07.u26.40",
+      "success": 49,
+      "traps": 17,
+      "admit": 66,
+      "normalAdmit": 49,
+      "fallback": 0
+    },
+    {
+      "id": "s07.u27.41",
+      "success": 52,
+      "traps": 14,
+      "admit": 66,
+      "normalAdmit": 52,
+      "fallback": 0
+    },
+    {
+      "id": "s07.u28.42",
+      "success": 50,
+      "traps": 16,
+      "admit": 63,
+      "normalAdmit": 50,
+      "fallback": 3
+    },
+    {
+      "id": "s07.u29.43",
+      "success": 49,
+      "traps": 17,
+      "admit": 66,
+      "normalAdmit": 49,
+      "fallback": 0
+    },
+    {
+      "id": "s07.u85.44",
+      "success": 49,
+      "traps": 17,
+      "admit": 60,
+      "normalAdmit": 49,
+      "fallback": 6
+    },
+    {
+      "id": "s07.u85.45",
+      "success": 48,
+      "traps": 18,
+      "admit": 60,
+      "normalAdmit": 48,
+      "fallback": 6
+    },
+    {
+      "id": "s07.u88.46",
+      "success": 50,
+      "traps": 16,
+      "admit": 61,
+      "normalAdmit": 50,
+      "fallback": 5
+    },
+    {
+      "id": "s07.u88.47",
+      "success": 48,
+      "traps": 18,
+      "admit": 61,
+      "normalAdmit": 48,
+      "fallback": 5
+    },
+    {
+      "id": "s07.u85.48",
+      "success": 50,
+      "traps": 16,
+      "admit": 61,
+      "normalAdmit": 50,
+      "fallback": 5
+    },
+    {
+      "id": "s07.u29.50",
+      "success": 48,
+      "traps": 18,
+      "admit": 66,
+      "normalAdmit": 48,
+      "fallback": 0
+    },
+    {
+      "id": "s07.u30.51",
+      "success": 55,
+      "traps": 11,
+      "admit": 66,
+      "normalAdmit": 55,
+      "fallback": 0
+    },
+    {
+      "id": "s07.u31.52",
+      "success": 49,
+      "traps": 17,
+      "admit": 61,
+      "normalAdmit": 49,
+      "fallback": 5
+    },
+    {
+      "id": "s07.u85.53",
+      "success": 49,
+      "traps": 17,
+      "admit": 61,
+      "normalAdmit": 49,
+      "fallback": 5
+    },
+    {
+      "id": "s07.u85.54",
+      "success": 50,
+      "traps": 16,
+      "admit": 61,
+      "normalAdmit": 50,
+      "fallback": 5
+    },
+    {
+      "id": "s07.u85.55",
+      "success": 49,
+      "traps": 17,
+      "admit": 61,
+      "normalAdmit": 49,
+      "fallback": 5
+    },
+    {
+      "id": "s07.u85.56",
+      "success": 49,
+      "traps": 17,
+      "admit": 61,
+      "normalAdmit": 49,
+      "fallback": 5
+    },
+    {
+      "id": "s07.u77.57",
+      "success": 46,
+      "traps": 20,
+      "admit": 61,
+      "normalAdmit": 46,
+      "fallback": 5
+    },
+    {
+      "id": "s07.u32.58",
+      "success": 49,
+      "traps": 17,
+      "admit": 62,
+      "normalAdmit": 49,
+      "fallback": 4
+    },
+    {
+      "id": "s07.u33.59",
+      "success": 49,
+      "traps": 17,
+      "admit": 62,
+      "normalAdmit": 49,
+      "fallback": 4
+    },
+    {
+      "id": "s07.u88.60",
+      "success": 47,
+      "traps": 19,
+      "admit": 62,
+      "normalAdmit": 47,
+      "fallback": 4
+    },
+    {
+      "id": "s07.u34.61",
+      "success": 49,
+      "traps": 17,
+      "admit": 66,
+      "normalAdmit": 49,
+      "fallback": 0
+    },
+    {
+      "id": "s07.u85.62",
+      "success": 50,
+      "traps": 16,
+      "admit": 62,
+      "normalAdmit": 50,
+      "fallback": 4
+    },
+    {
+      "id": "s07.u35.63",
+      "success": 50,
+      "traps": 16,
+      "admit": 66,
+      "normalAdmit": 50,
+      "fallback": 0
+    },
+    {
+      "id": "s07.u85.64",
+      "success": 50,
+      "traps": 16,
+      "admit": 62,
+      "normalAdmit": 50,
+      "fallback": 4
+    },
+    {
+      "id": "s07.u85.65",
+      "success": 49,
+      "traps": 17,
+      "admit": 61,
+      "normalAdmit": 49,
+      "fallback": 5
+    },
+    {
+      "id": "s07.u85.66",
+      "success": 47,
+      "traps": 19,
+      "admit": 61,
+      "normalAdmit": 47,
+      "fallback": 5
+    },
+    {
+      "id": "s07.u36.67",
+      "success": 51,
+      "traps": 15,
+      "admit": 66,
+      "normalAdmit": 51,
+      "fallback": 0
+    },
+    {
+      "id": "s07.u37.68",
+      "success": 51,
+      "traps": 15,
+      "admit": 66,
+      "normalAdmit": 51,
+      "fallback": 0
+    },
+    {
+      "id": "s07.u38.69",
+      "success": 57,
+      "traps": 9,
+      "admit": 66,
+      "normalAdmit": 57,
+      "fallback": 0
+    },
+    {
+      "id": "s07.u39.70",
+      "success": 49,
+      "traps": 17,
+      "admit": 66,
+      "normalAdmit": 49,
+      "fallback": 0
+    },
+    {
+      "id": "s07.u40.72",
+      "success": 48,
+      "traps": 18,
+      "admit": 66,
+      "normalAdmit": 48,
+      "fallback": 0
+    },
+    {
+      "id": "s07.u42.83",
+      "success": 66,
+      "traps": 0,
+      "admit": 66,
+      "normalAdmit": 66,
+      "fallback": 0
+    },
+    {
+      "id": "s07.u71.84",
+      "success": 66,
+      "traps": 0,
+      "admit": 66,
+      "normalAdmit": 66,
+      "fallback": 0
+    },
+    {
+      "id": "s07.u43.102",
+      "success": 66,
+      "traps": 0,
+      "admit": 66,
+      "normalAdmit": 66,
+      "fallback": 0
+    },
+    {
+      "id": "s07.u44.103",
+      "success": 66,
+      "traps": 0,
+      "admit": 66,
+      "normalAdmit": 66,
+      "fallback": 0
+    },
+    {
+      "id": "s07.u45.104",
+      "success": 51,
+      "traps": 15,
+      "admit": 66,
+      "normalAdmit": 51,
+      "fallback": 0
+    },
+    {
+      "id": "s07.u46.105",
+      "success": 66,
+      "traps": 0,
+      "admit": 66,
+      "normalAdmit": 66,
+      "fallback": 0
+    },
+    {
+      "id": "s07.u47.109",
+      "success": 54,
+      "traps": 12,
+      "admit": 66,
+      "normalAdmit": 54,
+      "fallback": 0
+    },
+    {
+      "id": "s07.u48.122",
+      "success": 49,
+      "traps": 17,
+      "admit": 66,
+      "normalAdmit": 49,
+      "fallback": 0
+    },
+    {
+      "id": "s07.u49.129",
+      "success": 66,
+      "traps": 0,
+      "admit": 66,
+      "normalAdmit": 66,
+      "fallback": 0
+    },
+    {
+      "id": "s07.u50.130",
+      "success": 50,
+      "traps": 16,
+      "admit": 66,
+      "normalAdmit": 50,
+      "fallback": 0
+    },
+    {
+      "id": "s07.u51.132",
+      "success": 49,
+      "traps": 17,
+      "admit": 63,
+      "normalAdmit": 49,
+      "fallback": 3
+    },
+    {
+      "id": "s07.u52.140",
+      "success": 46,
+      "traps": 20,
+      "admit": 61,
+      "normalAdmit": 46,
+      "fallback": 5
+    },
+    {
+      "id": "s07.u67.141",
+      "success": 53,
+      "traps": 13,
+      "admit": 66,
+      "normalAdmit": 53,
+      "fallback": 0
+    },
+    {
+      "id": "s07.u67.142",
+      "success": 55,
+      "traps": 11,
+      "admit": 66,
+      "normalAdmit": 55,
+      "fallback": 0
+    },
+    {
+      "id": "s07.u53.144",
+      "success": 49,
+      "traps": 17,
+      "admit": 62,
+      "normalAdmit": 49,
+      "fallback": 4
+    },
+    {
+      "id": "s07.u55.146",
+      "success": 49,
+      "traps": 17,
+      "admit": 63,
+      "normalAdmit": 49,
+      "fallback": 3
+    },
+    {
+      "id": "s07.u65.147",
+      "success": 52,
+      "traps": 14,
+      "admit": 66,
+      "normalAdmit": 52,
+      "fallback": 0
+    },
+    {
+      "id": "s07.u56.148",
+      "success": 48,
+      "traps": 18,
+      "admit": 66,
+      "normalAdmit": 48,
+      "fallback": 0
+    },
+    {
+      "id": "s07.u57.149",
+      "success": 51,
+      "traps": 15,
+      "admit": 62,
+      "normalAdmit": 51,
+      "fallback": 4
+    },
+    {
+      "id": "s07.u58.150",
+      "success": 66,
+      "traps": 0,
+      "admit": 66,
+      "normalAdmit": 66,
+      "fallback": 0
+    },
+    {
+      "id": "s07.u59.151",
+      "success": 53,
+      "traps": 13,
+      "admit": 66,
+      "normalAdmit": 53,
+      "fallback": 0
+    },
+    {
+      "id": "s07.u60.156",
+      "success": 33,
+      "traps": 33,
+      "admit": 61,
+      "normalAdmit": 33,
+      "fallback": 5
+    },
+    {
+      "id": "s07.u61.158",
+      "success": 49,
+      "traps": 17,
+      "admit": 60,
+      "normalAdmit": 49,
+      "fallback": 6
+    },
+    {
+      "id": "s07.u62.162",
+      "success": 50,
+      "traps": 16,
+      "admit": 63,
+      "normalAdmit": 50,
+      "fallback": 3
+    },
+    {
+      "id": "s07.u64.169",
+      "success": 47,
+      "traps": 19,
+      "admit": 59,
+      "normalAdmit": 47,
+      "fallback": 7
+    },
+    {
+      "id": "s07.u65.171",
+      "success": 52,
+      "traps": 14,
+      "admit": 66,
+      "normalAdmit": 52,
+      "fallback": 0
+    },
+    {
+      "id": "s07.u77.172",
+      "success": 48,
+      "traps": 18,
+      "admit": 61,
+      "normalAdmit": 48,
+      "fallback": 5
+    },
+    {
+      "id": "s07.u69.173",
+      "success": 53,
+      "traps": 13,
+      "admit": 66,
+      "normalAdmit": 53,
+      "fallback": 0
+    },
+    {
+      "id": "s07.u66.174",
+      "success": 53,
+      "traps": 13,
+      "admit": 66,
+      "normalAdmit": 53,
+      "fallback": 0
+    },
+    {
+      "id": "s07.u67.175",
+      "success": 53,
+      "traps": 13,
+      "admit": 66,
+      "normalAdmit": 53,
+      "fallback": 0
+    },
+    {
+      "id": "s07.u68.177",
+      "success": 49,
+      "traps": 17,
+      "admit": 66,
+      "normalAdmit": 49,
+      "fallback": 0
+    },
+    {
+      "id": "s07.u88.178",
+      "success": 49,
+      "traps": 17,
+      "admit": 62,
+      "normalAdmit": 49,
+      "fallback": 4
+    },
+    {
+      "id": "s07.u69.180",
+      "success": 54,
+      "traps": 12,
+      "admit": 66,
+      "normalAdmit": 54,
+      "fallback": 0
+    },
+    {
+      "id": "s07.u70.188",
+      "success": 66,
+      "traps": 0,
+      "admit": 66,
+      "normalAdmit": 66,
+      "fallback": 0
+    },
+    {
+      "id": "s07.u71.189",
+      "success": 66,
+      "traps": 0,
+      "admit": 66,
+      "normalAdmit": 66,
+      "fallback": 0
+    },
+    {
+      "id": "s07.u72.191",
+      "success": 66,
+      "traps": 0,
+      "admit": 66,
+      "normalAdmit": 66,
+      "fallback": 0
+    },
+    {
+      "id": "s07.u75.196",
+      "success": 66,
+      "traps": 0,
+      "admit": 66,
+      "normalAdmit": 66,
+      "fallback": 0
+    },
+    {
+      "id": "s07.u76.197",
+      "success": 50,
+      "traps": 16,
+      "admit": 65,
+      "normalAdmit": 50,
+      "fallback": 1
+    },
+    {
+      "id": "s07.u90.199",
+      "success": 51,
+      "traps": 15,
+      "admit": 64,
+      "normalAdmit": 51,
+      "fallback": 2
+    },
+    {
+      "id": "s07.u77.210",
+      "success": 50,
+      "traps": 16,
+      "admit": 63,
+      "normalAdmit": 50,
+      "fallback": 3
+    },
+    {
+      "id": "s07.u78.211",
+      "success": 48,
+      "traps": 18,
+      "admit": 64,
+      "normalAdmit": 48,
+      "fallback": 2
+    },
+    {
+      "id": "s07.u90.213",
+      "success": 51,
+      "traps": 15,
+      "admit": 63,
+      "normalAdmit": 51,
+      "fallback": 3
+    },
+    {
+      "id": "s07.u81.214",
+      "success": 49,
+      "traps": 17,
+      "admit": 62,
+      "normalAdmit": 49,
+      "fallback": 4
+    },
+    {
+      "id": "s07.u83.215",
+      "success": 50,
+      "traps": 16,
+      "admit": 62,
+      "normalAdmit": 50,
+      "fallback": 4
+    },
+    {
+      "id": "s07.u79.216",
+      "success": 49,
+      "traps": 17,
+      "admit": 61,
+      "normalAdmit": 49,
+      "fallback": 5
+    },
+    {
+      "id": "s07.u80.217",
+      "success": 51,
+      "traps": 15,
+      "admit": 66,
+      "normalAdmit": 51,
+      "fallback": 0
+    },
+    {
+      "id": "s07.u81.218",
+      "success": 47,
+      "traps": 19,
+      "admit": 64,
+      "normalAdmit": 47,
+      "fallback": 2
+    },
+    {
+      "id": "s07.u83.219",
+      "success": 50,
+      "traps": 16,
+      "admit": 63,
+      "normalAdmit": 50,
+      "fallback": 3
+    },
+    {
+      "id": "s07.u82.220",
+      "success": 50,
+      "traps": 16,
+      "admit": 61,
+      "normalAdmit": 50,
+      "fallback": 5
+    },
+    {
+      "id": "s07.u83.221",
+      "success": 49,
+      "traps": 17,
+      "admit": 62,
+      "normalAdmit": 49,
+      "fallback": 4
+    },
+    {
+      "id": "s07.u83.222",
+      "success": 49,
+      "traps": 17,
+      "admit": 63,
+      "normalAdmit": 49,
+      "fallback": 3
+    },
+    {
+      "id": "s07.u84.223",
+      "success": 48,
+      "traps": 18,
+      "admit": 61,
+      "normalAdmit": 48,
+      "fallback": 5
+    },
+    {
+      "id": "s07.u85.226",
+      "success": 49,
+      "traps": 17,
+      "admit": 61,
+      "normalAdmit": 49,
+      "fallback": 5
+    },
+    {
+      "id": "s07.u90.229",
+      "success": 51,
+      "traps": 15,
+      "admit": 63,
+      "normalAdmit": 51,
+      "fallback": 3
+    },
+    {
+      "id": "s07.u86.232",
+      "success": 49,
+      "traps": 17,
+      "admit": 61,
+      "normalAdmit": 49,
+      "fallback": 5
+    },
+    {
+      "id": "s07.u87.234",
+      "success": 48,
+      "traps": 18,
+      "admit": 64,
+      "normalAdmit": 48,
+      "fallback": 2
+    },
+    {
+      "id": "s07.u88.236",
+      "success": 51,
+      "traps": 15,
+      "admit": 62,
+      "normalAdmit": 51,
+      "fallback": 4
+    },
+    {
+      "id": "s07.u89.237",
+      "success": 50,
+      "traps": 16,
+      "admit": 61,
+      "normalAdmit": 50,
+      "fallback": 5
+    },
+    {
+      "id": "s07.u90.245",
+      "success": 51,
+      "traps": 15,
+      "admit": 64,
+      "normalAdmit": 51,
+      "fallback": 2
+    },
+    {
+      "id": "s07.u91.248",
+      "success": 66,
+      "traps": 0,
+      "admit": 66,
+      "normalAdmit": 66,
+      "fallback": 0
+    },
+    {
+      "id": "s08.u193.0",
+      "success": 48,
+      "traps": 18,
+      "admit": 61,
+      "normalAdmit": 48,
+      "fallback": 5
+    },
+    {
+      "id": "s08.u193.1",
+      "success": 51,
+      "traps": 15,
+      "admit": 62,
+      "normalAdmit": 51,
+      "fallback": 4
+    },
+    {
+      "id": "s08.u87.3",
+      "success": 48,
+      "traps": 18,
+      "admit": 60,
+      "normalAdmit": 48,
+      "fallback": 6
+    },
+    {
+      "id": "s08.u0.7",
+      "success": 50,
+      "traps": 16,
+      "admit": 61,
+      "normalAdmit": 50,
+      "fallback": 5
+    },
+    {
+      "id": "s08.u1.10",
+      "success": 48,
+      "traps": 18,
+      "admit": 61,
+      "normalAdmit": 48,
+      "fallback": 5
+    },
+    {
+      "id": "s08.u2.11",
+      "success": 49,
+      "traps": 17,
+      "admit": 62,
+      "normalAdmit": 49,
+      "fallback": 4
+    },
+    {
+      "id": "s08.u3.12",
+      "success": 51,
+      "traps": 15,
+      "admit": 63,
+      "normalAdmit": 51,
+      "fallback": 3
+    },
+    {
+      "id": "s08.u4.13",
+      "success": 51,
+      "traps": 15,
+      "admit": 66,
+      "normalAdmit": 51,
+      "fallback": 0
+    },
+    {
+      "id": "s08.u5.14",
+      "success": 50,
+      "traps": 16,
+      "admit": 61,
+      "normalAdmit": 50,
+      "fallback": 5
+    },
+    {
+      "id": "s08.u6.15",
+      "success": 34,
+      "traps": 32,
+      "admit": 62,
+      "normalAdmit": 34,
+      "fallback": 4
+    },
+    {
+      "id": "s08.u30.17",
+      "success": 52,
+      "traps": 14,
+      "admit": 66,
+      "normalAdmit": 52,
+      "fallback": 0
+    },
+    {
+      "id": "s08.u14.18",
+      "success": 49,
+      "traps": 17,
+      "admit": 62,
+      "normalAdmit": 49,
+      "fallback": 4
+    },
+    {
+      "id": "s08.u92.19",
+      "success": 49,
+      "traps": 17,
+      "admit": 66,
+      "normalAdmit": 49,
+      "fallback": 0
+    },
+    {
+      "id": "s08.u7.20",
+      "success": 47,
+      "traps": 19,
+      "admit": 60,
+      "normalAdmit": 47,
+      "fallback": 6
+    },
+    {
+      "id": "s08.u25.21",
+      "success": 48,
+      "traps": 18,
+      "admit": 61,
+      "normalAdmit": 48,
+      "fallback": 5
+    },
+    {
+      "id": "s08.u8.22",
+      "success": 53,
+      "traps": 13,
+      "admit": 66,
+      "normalAdmit": 53,
+      "fallback": 0
+    },
+    {
+      "id": "s08.u150.23",
+      "success": 47,
+      "traps": 19,
+      "admit": 60,
+      "normalAdmit": 47,
+      "fallback": 6
+    },
+    {
+      "id": "s08.u9.24",
+      "success": 49,
+      "traps": 17,
+      "admit": 61,
+      "normalAdmit": 49,
+      "fallback": 5
+    },
+    {
+      "id": "s08.u10.25",
+      "success": 50,
+      "traps": 16,
+      "admit": 62,
+      "normalAdmit": 50,
+      "fallback": 4
+    },
+    {
+      "id": "s08.u11.26",
+      "success": 47,
+      "traps": 19,
+      "admit": 61,
+      "normalAdmit": 47,
+      "fallback": 5
+    },
+    {
+      "id": "s08.u12.27",
+      "success": 49,
+      "traps": 17,
+      "admit": 62,
+      "normalAdmit": 49,
+      "fallback": 4
+    },
+    {
+      "id": "s08.u13.29",
+      "success": 33,
+      "traps": 33,
+      "admit": 62,
+      "normalAdmit": 33,
+      "fallback": 4
+    },
+    {
+      "id": "s08.u14.30",
+      "success": 50,
+      "traps": 16,
+      "admit": 66,
+      "normalAdmit": 50,
+      "fallback": 0
+    },
+    {
+      "id": "s08.u15.31",
+      "success": 48,
+      "traps": 18,
+      "admit": 60,
+      "normalAdmit": 48,
+      "fallback": 6
+    },
+    {
+      "id": "s08.u16.32",
+      "success": 48,
+      "traps": 18,
+      "admit": 61,
+      "normalAdmit": 48,
+      "fallback": 5
+    },
+    {
+      "id": "s08.u17.33",
+      "success": 50,
+      "traps": 16,
+      "admit": 61,
+      "normalAdmit": 50,
+      "fallback": 5
+    },
+    {
+      "id": "s08.u167.35",
+      "success": 50,
+      "traps": 16,
+      "admit": 66,
+      "normalAdmit": 50,
+      "fallback": 0
+    },
+    {
+      "id": "s08.u151.36",
+      "success": 52,
+      "traps": 14,
+      "admit": 66,
+      "normalAdmit": 52,
+      "fallback": 0
+    },
+    {
+      "id": "s08.u151.37",
+      "success": 51,
+      "traps": 15,
+      "admit": 66,
+      "normalAdmit": 51,
+      "fallback": 0
+    },
+    {
+      "id": "s08.u17.38",
+      "success": 51,
+      "traps": 15,
+      "admit": 64,
+      "normalAdmit": 51,
+      "fallback": 2
+    },
+    {
+      "id": "s08.u60.39",
+      "success": 53,
+      "traps": 13,
+      "admit": 66,
+      "normalAdmit": 53,
+      "fallback": 0
+    },
+    {
+      "id": "s08.u18.40",
+      "success": 48,
+      "traps": 18,
+      "admit": 60,
+      "normalAdmit": 48,
+      "fallback": 6
+    },
+    {
+      "id": "s08.u164.41",
+      "success": 47,
+      "traps": 19,
+      "admit": 61,
+      "normalAdmit": 47,
+      "fallback": 5
+    },
+    {
+      "id": "s08.u19.42",
+      "success": 51,
+      "traps": 15,
+      "admit": 62,
+      "normalAdmit": 51,
+      "fallback": 4
+    },
+    {
+      "id": "s08.u172.44",
+      "success": 51,
+      "traps": 15,
+      "admit": 62,
+      "normalAdmit": 51,
+      "fallback": 4
+    },
+    {
+      "id": "s08.u193.46",
+      "success": 49,
+      "traps": 17,
+      "admit": 61,
+      "normalAdmit": 49,
+      "fallback": 5
+    },
+    {
+      "id": "s08.u20.47",
+      "success": 54,
+      "traps": 12,
+      "admit": 66,
+      "normalAdmit": 54,
+      "fallback": 0
+    },
+    {
+      "id": "s08.u21.51",
+      "success": 47,
+      "traps": 19,
+      "admit": 59,
+      "normalAdmit": 47,
+      "fallback": 7
+    },
+    {
+      "id": "s08.u22.52",
+      "success": 55,
+      "traps": 11,
+      "admit": 66,
+      "normalAdmit": 55,
+      "fallback": 0
+    },
+    {
+      "id": "s08.u44.54",
+      "success": 49,
+      "traps": 17,
+      "admit": 62,
+      "normalAdmit": 49,
+      "fallback": 4
+    },
+    {
+      "id": "s08.u60.55",
+      "success": 53,
+      "traps": 13,
+      "admit": 66,
+      "normalAdmit": 53,
+      "fallback": 0
+    },
+    {
+      "id": "s08.u194.59",
+      "success": 49,
+      "traps": 17,
+      "admit": 60,
+      "normalAdmit": 49,
+      "fallback": 6
+    },
+    {
+      "id": "s08.u194.60",
+      "success": 50,
+      "traps": 16,
+      "admit": 62,
+      "normalAdmit": 50,
+      "fallback": 4
+    },
+    {
+      "id": "s08.u23.62",
+      "success": 54,
+      "traps": 12,
+      "admit": 66,
+      "normalAdmit": 54,
+      "fallback": 0
+    },
+    {
+      "id": "s08.u45.64",
+      "success": 49,
+      "traps": 17,
+      "admit": 60,
+      "normalAdmit": 49,
+      "fallback": 6
+    },
+    {
+      "id": "s08.u24.66",
+      "success": 53,
+      "traps": 13,
+      "admit": 66,
+      "normalAdmit": 53,
+      "fallback": 0
+    },
+    {
+      "id": "s08.u25.67",
+      "success": 47,
+      "traps": 19,
+      "admit": 61,
+      "normalAdmit": 47,
+      "fallback": 5
+    },
+    {
+      "id": "s08.u26.71",
+      "success": 48,
+      "traps": 18,
+      "admit": 61,
+      "normalAdmit": 48,
+      "fallback": 5
+    },
+    {
+      "id": "s08.u173.72",
+      "success": 50,
+      "traps": 16,
+      "admit": 61,
+      "normalAdmit": 50,
+      "fallback": 5
+    },
+    {
+      "id": "s08.u115.73",
+      "success": 50,
+      "traps": 16,
+      "admit": 62,
+      "normalAdmit": 50,
+      "fallback": 4
+    },
+    {
+      "id": "s08.u27.74",
+      "success": 49,
+      "traps": 17,
+      "admit": 62,
+      "normalAdmit": 49,
+      "fallback": 4
+    },
+    {
+      "id": "s08.u92.75",
+      "success": 48,
+      "traps": 18,
+      "admit": 66,
+      "normalAdmit": 48,
+      "fallback": 0
+    },
+    {
+      "id": "s08.u93.76",
+      "success": 47,
+      "traps": 19,
+      "admit": 66,
+      "normalAdmit": 47,
+      "fallback": 0
+    },
+    {
+      "id": "s08.u28.78",
+      "success": 49,
+      "traps": 17,
+      "admit": 62,
+      "normalAdmit": 49,
+      "fallback": 4
+    },
+    {
+      "id": "s08.u29.79",
+      "success": 48,
+      "traps": 18,
+      "admit": 62,
+      "normalAdmit": 48,
+      "fallback": 4
+    },
+    {
+      "id": "s08.u124.80",
+      "success": 48,
+      "traps": 18,
+      "admit": 61,
+      "normalAdmit": 48,
+      "fallback": 5
+    },
+    {
+      "id": "s08.u129.81",
+      "success": 48,
+      "traps": 18,
+      "admit": 62,
+      "normalAdmit": 48,
+      "fallback": 4
+    },
+    {
+      "id": "s08.u30.82",
+      "success": 50,
+      "traps": 16,
+      "admit": 66,
+      "normalAdmit": 50,
+      "fallback": 0
+    },
+    {
+      "id": "s08.u30.83",
+      "success": 52,
+      "traps": 14,
+      "admit": 66,
+      "normalAdmit": 52,
+      "fallback": 0
+    },
+    {
+      "id": "s08.u31.84",
+      "success": 49,
+      "traps": 17,
+      "admit": 63,
+      "normalAdmit": 49,
+      "fallback": 3
+    },
+    {
+      "id": "s08.u194.87",
+      "success": 49,
+      "traps": 17,
+      "admit": 61,
+      "normalAdmit": 49,
+      "fallback": 5
+    },
+    {
+      "id": "s08.u32.94",
+      "success": 51,
+      "traps": 15,
+      "admit": 66,
+      "normalAdmit": 51,
+      "fallback": 0
+    },
+    {
+      "id": "s08.u194.95",
+      "success": 48,
+      "traps": 18,
+      "admit": 62,
+      "normalAdmit": 48,
+      "fallback": 4
+    },
+    {
+      "id": "s08.u193.97",
+      "success": 50,
+      "traps": 16,
+      "admit": 62,
+      "normalAdmit": 50,
+      "fallback": 4
+    },
+    {
+      "id": "s08.u172.99",
+      "success": 49,
+      "traps": 17,
+      "admit": 62,
+      "normalAdmit": 49,
+      "fallback": 4
+    },
+    {
+      "id": "s08.u193.100",
+      "success": 49,
+      "traps": 17,
+      "admit": 61,
+      "normalAdmit": 49,
+      "fallback": 5
+    },
+    {
+      "id": "s08.u33.103",
+      "success": 50,
+      "traps": 16,
+      "admit": 62,
+      "normalAdmit": 50,
+      "fallback": 4
+    },
+    {
+      "id": "s08.u34.106",
+      "success": 48,
+      "traps": 18,
+      "admit": 66,
+      "normalAdmit": 48,
+      "fallback": 0
+    },
+    {
+      "id": "s08.u193.107",
+      "success": 48,
+      "traps": 18,
+      "admit": 61,
+      "normalAdmit": 48,
+      "fallback": 5
+    },
+    {
+      "id": "s08.u193.108",
+      "success": 51,
+      "traps": 15,
+      "admit": 62,
+      "normalAdmit": 51,
+      "fallback": 4
+    },
+    {
+      "id": "s08.u35.111",
+      "success": 48,
+      "traps": 18,
+      "admit": 62,
+      "normalAdmit": 48,
+      "fallback": 4
+    },
+    {
+      "id": "s08.u36.113",
+      "success": 50,
+      "traps": 16,
+      "admit": 66,
+      "normalAdmit": 50,
+      "fallback": 0
+    },
+    {
+      "id": "s08.u37.114",
+      "success": 54,
+      "traps": 12,
+      "admit": 66,
+      "normalAdmit": 54,
+      "fallback": 0
+    },
+    {
+      "id": "s08.u38.115",
+      "success": 54,
+      "traps": 12,
+      "admit": 66,
+      "normalAdmit": 54,
+      "fallback": 0
+    },
+    {
+      "id": "s08.u39.116",
+      "success": 49,
+      "traps": 17,
+      "admit": 61,
+      "normalAdmit": 49,
+      "fallback": 5
+    },
+    {
+      "id": "s08.u45.117",
+      "success": 50,
+      "traps": 16,
+      "admit": 62,
+      "normalAdmit": 50,
+      "fallback": 4
+    },
+    {
+      "id": "s08.u40.118",
+      "success": 47,
+      "traps": 19,
+      "admit": 62,
+      "normalAdmit": 47,
+      "fallback": 4
+    },
+    {
+      "id": "s08.u41.119",
+      "success": 52,
+      "traps": 14,
+      "admit": 66,
+      "normalAdmit": 52,
+      "fallback": 0
+    },
+    {
+      "id": "s08.u129.120",
+      "success": 49,
+      "traps": 17,
+      "admit": 61,
+      "normalAdmit": 49,
+      "fallback": 5
+    },
+    {
+      "id": "s08.u42.121",
+      "success": 55,
+      "traps": 11,
+      "admit": 66,
+      "normalAdmit": 55,
+      "fallback": 0
+    },
+    {
+      "id": "s08.u43.122",
+      "success": 48,
+      "traps": 18,
+      "admit": 60,
+      "normalAdmit": 48,
+      "fallback": 6
+    },
+    {
+      "id": "s08.u43.123",
+      "success": 51,
+      "traps": 15,
+      "admit": 63,
+      "normalAdmit": 51,
+      "fallback": 3
+    },
+    {
+      "id": "s08.u44.124",
+      "success": 50,
+      "traps": 16,
+      "admit": 62,
+      "normalAdmit": 50,
+      "fallback": 4
+    },
+    {
+      "id": "s08.u45.125",
+      "success": 51,
+      "traps": 15,
+      "admit": 66,
+      "normalAdmit": 51,
+      "fallback": 0
+    },
+    {
+      "id": "s08.u46.126",
+      "success": 50,
+      "traps": 16,
+      "admit": 66,
+      "normalAdmit": 50,
+      "fallback": 0
+    },
+    {
+      "id": "s08.u105.127",
+      "success": 52,
+      "traps": 14,
+      "admit": 66,
+      "normalAdmit": 52,
+      "fallback": 0
+    },
+    {
+      "id": "s08.u47.129",
+      "success": 52,
+      "traps": 14,
+      "admit": 66,
+      "normalAdmit": 52,
+      "fallback": 0
+    },
+    {
+      "id": "s08.u194.132",
+      "success": 51,
+      "traps": 15,
+      "admit": 62,
+      "normalAdmit": 51,
+      "fallback": 4
+    },
+    {
+      "id": "s08.u48.133",
+      "success": 50,
+      "traps": 16,
+      "admit": 66,
+      "normalAdmit": 50,
+      "fallback": 0
+    },
+    {
+      "id": "s08.u49.135",
+      "success": 50,
+      "traps": 16,
+      "admit": 66,
+      "normalAdmit": 50,
+      "fallback": 0
+    },
+    {
+      "id": "s08.u50.136",
+      "success": 51,
+      "traps": 15,
+      "admit": 66,
+      "normalAdmit": 51,
+      "fallback": 0
+    },
+    {
+      "id": "s08.u51.137",
+      "success": 51,
+      "traps": 15,
+      "admit": 62,
+      "normalAdmit": 51,
+      "fallback": 4
+    },
+    {
+      "id": "s08.u52.141",
+      "success": 51,
+      "traps": 15,
+      "admit": 66,
+      "normalAdmit": 51,
+      "fallback": 0
+    },
+    {
+      "id": "s08.u53.142",
+      "success": 52,
+      "traps": 14,
+      "admit": 66,
+      "normalAdmit": 52,
+      "fallback": 0
+    },
+    {
+      "id": "s08.u63.143",
+      "success": 54,
+      "traps": 12,
+      "admit": 66,
+      "normalAdmit": 54,
+      "fallback": 0
+    },
+    {
+      "id": "s08.u172.144",
+      "success": 48,
+      "traps": 18,
+      "admit": 61,
+      "normalAdmit": 48,
+      "fallback": 5
+    },
+    {
+      "id": "s08.u54.145",
+      "success": 27,
+      "traps": 39,
+      "admit": 66,
+      "normalAdmit": 27,
+      "fallback": 0
+    },
+    {
+      "id": "s08.u55.148",
+      "success": 40,
+      "traps": 26,
+      "admit": 66,
+      "normalAdmit": 40,
+      "fallback": 0
+    },
+    {
+      "id": "s08.u56.152",
+      "success": 48,
+      "traps": 18,
+      "admit": 64,
+      "normalAdmit": 48,
+      "fallback": 2
+    },
+    {
+      "id": "s08.u57.153",
+      "success": 50,
+      "traps": 16,
+      "admit": 62,
+      "normalAdmit": 50,
+      "fallback": 4
+    },
+    {
+      "id": "s08.u58.154",
+      "success": 30,
+      "traps": 36,
+      "admit": 66,
+      "normalAdmit": 30,
+      "fallback": 0
+    },
+    {
+      "id": "s08.u59.155",
+      "success": 24,
+      "traps": 42,
+      "admit": 66,
+      "normalAdmit": 24,
+      "fallback": 0
+    },
+    {
+      "id": "s08.u59.156",
+      "success": 21,
+      "traps": 45,
+      "admit": 66,
+      "normalAdmit": 21,
+      "fallback": 0
+    },
+    {
+      "id": "s08.u60.157",
+      "success": 34,
+      "traps": 32,
+      "admit": 66,
+      "normalAdmit": 34,
+      "fallback": 0
+    },
+    {
+      "id": "s08.u60.158",
+      "success": 29,
+      "traps": 37,
+      "admit": 66,
+      "normalAdmit": 29,
+      "fallback": 0
+    },
+    {
+      "id": "s08.u61.159",
+      "success": 19,
+      "traps": 47,
+      "admit": 66,
+      "normalAdmit": 19,
+      "fallback": 0
+    },
+    {
+      "id": "s08.u62.160",
+      "success": 18,
+      "traps": 48,
+      "admit": 66,
+      "normalAdmit": 18,
+      "fallback": 0
+    },
+    {
+      "id": "s08.u63.162",
+      "success": 34,
+      "traps": 32,
+      "admit": 66,
+      "normalAdmit": 34,
+      "fallback": 0
+    },
+    {
+      "id": "s08.u63.163",
+      "success": 28,
+      "traps": 38,
+      "admit": 66,
+      "normalAdmit": 28,
+      "fallback": 0
+    },
+    {
+      "id": "s08.u129.164",
+      "success": 50,
+      "traps": 16,
+      "admit": 64,
+      "normalAdmit": 50,
+      "fallback": 2
+    },
+    {
+      "id": "s08.u143.165",
+      "success": 48,
+      "traps": 18,
+      "admit": 66,
+      "normalAdmit": 48,
+      "fallback": 0
+    },
+    {
+      "id": "s08.u64.169",
+      "success": 66,
+      "traps": 0,
+      "admit": 66,
+      "normalAdmit": 66,
+      "fallback": 0
+    },
+    {
+      "id": "s08.u65.171",
+      "success": 66,
+      "traps": 0,
+      "admit": 66,
+      "normalAdmit": 66,
+      "fallback": 0
+    },
+    {
+      "id": "s08.u66.177",
+      "success": 66,
+      "traps": 0,
+      "admit": 66,
+      "normalAdmit": 66,
+      "fallback": 0
+    },
+    {
+      "id": "s08.u67.179",
+      "success": 66,
+      "traps": 0,
+      "admit": 66,
+      "normalAdmit": 66,
+      "fallback": 0
+    },
+    {
+      "id": "s08.u68.180",
+      "success": 66,
+      "traps": 0,
+      "admit": 66,
+      "normalAdmit": 66,
+      "fallback": 0
+    },
+    {
+      "id": "s08.u194.182",
+      "success": 66,
+      "traps": 0,
+      "admit": 66,
+      "normalAdmit": 66,
+      "fallback": 0
+    },
+    {
+      "id": "s08.u69.183",
+      "success": 66,
+      "traps": 0,
+      "admit": 66,
+      "normalAdmit": 66,
+      "fallback": 0
+    },
+    {
+      "id": "s08.u70.185",
+      "success": 51,
+      "traps": 15,
+      "admit": 66,
+      "normalAdmit": 51,
+      "fallback": 0
+    },
+    {
+      "id": "s08.u71.186",
+      "success": 49,
+      "traps": 17,
+      "admit": 66,
+      "normalAdmit": 49,
+      "fallback": 0
+    },
+    {
+      "id": "s08.u72.187",
+      "success": 52,
+      "traps": 14,
+      "admit": 66,
+      "normalAdmit": 52,
+      "fallback": 0
+    },
+    {
+      "id": "s08.u73.188",
+      "success": 66,
+      "traps": 0,
+      "admit": 66,
+      "normalAdmit": 66,
+      "fallback": 0
+    },
+    {
+      "id": "s08.u74.189",
+      "success": 66,
+      "traps": 0,
+      "admit": 66,
+      "normalAdmit": 66,
+      "fallback": 0
+    },
+    {
+      "id": "s08.u75.190",
+      "success": 66,
+      "traps": 0,
+      "admit": 66,
+      "normalAdmit": 66,
+      "fallback": 0
+    },
+    {
+      "id": "s08.u76.191",
+      "success": 47,
+      "traps": 19,
+      "admit": 66,
+      "normalAdmit": 47,
+      "fallback": 0
+    },
+    {
+      "id": "s08.u77.192",
+      "success": 66,
+      "traps": 0,
+      "admit": 66,
+      "normalAdmit": 66,
+      "fallback": 0
+    },
+    {
+      "id": "s08.u78.193",
+      "success": 50,
+      "traps": 16,
+      "admit": 66,
+      "normalAdmit": 50,
+      "fallback": 0
+    },
+    {
+      "id": "s08.u79.194",
+      "success": 66,
+      "traps": 0,
+      "admit": 66,
+      "normalAdmit": 66,
+      "fallback": 0
+    },
+    {
+      "id": "s08.u80.198",
+      "success": 66,
+      "traps": 0,
+      "admit": 66,
+      "normalAdmit": 66,
+      "fallback": 0
+    },
+    {
+      "id": "s08.u81.200",
+      "success": 51,
+      "traps": 15,
+      "admit": 66,
+      "normalAdmit": 51,
+      "fallback": 0
+    },
+    {
+      "id": "s08.u82.201",
+      "success": 33,
+      "traps": 33,
+      "admit": 66,
+      "normalAdmit": 33,
+      "fallback": 0
+    },
+    {
+      "id": "s08.u83.204",
+      "success": 49,
+      "traps": 17,
+      "admit": 63,
+      "normalAdmit": 49,
+      "fallback": 3
+    },
+    {
+      "id": "s08.u84.205",
+      "success": 66,
+      "traps": 0,
+      "admit": 66,
+      "normalAdmit": 66,
+      "fallback": 0
+    },
+    {
+      "id": "s08.u85.208",
+      "success": 66,
+      "traps": 0,
+      "admit": 66,
+      "normalAdmit": 66,
+      "fallback": 0
+    },
+    {
+      "id": "s08.u86.209",
+      "success": 18,
+      "traps": 48,
+      "admit": 66,
+      "normalAdmit": 18,
+      "fallback": 0
+    },
+    {
+      "id": "s08.u87.210",
+      "success": 51,
+      "traps": 15,
+      "admit": 66,
+      "normalAdmit": 51,
+      "fallback": 0
+    },
+    {
+      "id": "s08.u139.211",
+      "success": 47,
+      "traps": 19,
+      "admit": 61,
+      "normalAdmit": 47,
+      "fallback": 5
+    },
+    {
+      "id": "s08.u137.212",
+      "success": 54,
+      "traps": 12,
+      "admit": 66,
+      "normalAdmit": 54,
+      "fallback": 0
+    },
+    {
+      "id": "s08.u138.213",
+      "success": 48,
+      "traps": 18,
+      "admit": 62,
+      "normalAdmit": 48,
+      "fallback": 4
+    },
+    {
+      "id": "s08.u88.214",
+      "success": 47,
+      "traps": 19,
+      "admit": 4,
+      "normalAdmit": 4,
+      "fallback": 62
+    },
+    {
+      "id": "s08.u89.215",
+      "success": 50,
+      "traps": 16,
+      "admit": 62,
+      "normalAdmit": 50,
+      "fallback": 4
+    },
+    {
+      "id": "s08.u90.218",
+      "success": 53,
+      "traps": 13,
+      "admit": 66,
+      "normalAdmit": 53,
+      "fallback": 0
+    },
+    {
+      "id": "s08.u164.223",
+      "success": 49,
+      "traps": 17,
+      "admit": 62,
+      "normalAdmit": 49,
+      "fallback": 4
+    },
+    {
+      "id": "s08.u91.224",
+      "success": 49,
+      "traps": 17,
+      "admit": 61,
+      "normalAdmit": 49,
+      "fallback": 5
+    },
+    {
+      "id": "s08.u92.225",
+      "success": 48,
+      "traps": 18,
+      "admit": 66,
+      "normalAdmit": 48,
+      "fallback": 0
+    },
+    {
+      "id": "s08.u93.226",
+      "success": 49,
+      "traps": 17,
+      "admit": 66,
+      "normalAdmit": 49,
+      "fallback": 0
+    },
+    {
+      "id": "s08.u94.227",
+      "success": 51,
+      "traps": 15,
+      "admit": 66,
+      "normalAdmit": 51,
+      "fallback": 0
+    },
+    {
+      "id": "s08.u95.228",
+      "success": 49,
+      "traps": 17,
+      "admit": 66,
+      "normalAdmit": 49,
+      "fallback": 0
+    },
+    {
+      "id": "s08.u96.229",
+      "success": 48,
+      "traps": 18,
+      "admit": 1,
+      "normalAdmit": 1,
+      "fallback": 65
+    },
+    {
+      "id": "s08.u97.230",
+      "success": 51,
+      "traps": 15,
+      "admit": 66,
+      "normalAdmit": 51,
+      "fallback": 0
+    },
+    {
+      "id": "s08.u98.232",
+      "success": 51,
+      "traps": 15,
+      "admit": 63,
+      "normalAdmit": 51,
+      "fallback": 3
+    },
+    {
+      "id": "s08.u99.237",
+      "success": 48,
+      "traps": 18,
+      "admit": 66,
+      "normalAdmit": 48,
+      "fallback": 0
+    },
+    {
+      "id": "s08.u100.241",
+      "success": 48,
+      "traps": 18,
+      "admit": 62,
+      "normalAdmit": 48,
+      "fallback": 4
+    },
+    {
+      "id": "s08.u101.243",
+      "success": 50,
+      "traps": 16,
+      "admit": 66,
+      "normalAdmit": 50,
+      "fallback": 0
+    },
+    {
+      "id": "s08.u102.247",
+      "success": 49,
+      "traps": 17,
+      "admit": 61,
+      "normalAdmit": 49,
+      "fallback": 5
+    },
+    {
+      "id": "s08.u194.248",
+      "success": 48,
+      "traps": 18,
+      "admit": 61,
+      "normalAdmit": 48,
+      "fallback": 5
+    },
+    {
+      "id": "s08.u105.250",
+      "success": 54,
+      "traps": 12,
+      "admit": 66,
+      "normalAdmit": 54,
+      "fallback": 0
+    },
+    {
+      "id": "s08.u103.251",
+      "success": 46,
+      "traps": 20,
+      "admit": 60,
+      "normalAdmit": 46,
+      "fallback": 6
+    },
+    {
+      "id": "s08.u104.253",
+      "success": 50,
+      "traps": 16,
+      "admit": 61,
+      "normalAdmit": 50,
+      "fallback": 5
+    },
+    {
+      "id": "s08.u105.255",
+      "success": 52,
+      "traps": 14,
+      "admit": 66,
+      "normalAdmit": 52,
+      "fallback": 0
+    },
+    {
+      "id": "s08.u106.256",
+      "success": 50,
+      "traps": 16,
+      "admit": 62,
+      "normalAdmit": 50,
+      "fallback": 4
+    },
+    {
+      "id": "s08.u107.260",
+      "success": 43,
+      "traps": 23,
+      "admit": 66,
+      "normalAdmit": 43,
+      "fallback": 0
+    },
+    {
+      "id": "s08.u108.262",
+      "success": 50,
+      "traps": 16,
+      "admit": 66,
+      "normalAdmit": 50,
+      "fallback": 0
+    },
+    {
+      "id": "s08.u109.263",
+      "success": 49,
+      "traps": 17,
+      "admit": 62,
+      "normalAdmit": 49,
+      "fallback": 4
+    },
+    {
+      "id": "s08.u110.265",
+      "success": 53,
+      "traps": 13,
+      "admit": 66,
+      "normalAdmit": 53,
+      "fallback": 0
+    },
+    {
+      "id": "s08.u193.269",
+      "success": 47,
+      "traps": 19,
+      "admit": 60,
+      "normalAdmit": 47,
+      "fallback": 6
+    },
+    {
+      "id": "s08.u193.270",
+      "success": 48,
+      "traps": 18,
+      "admit": 63,
+      "normalAdmit": 48,
+      "fallback": 3
+    },
+    {
+      "id": "s08.u144.272",
+      "success": 47,
+      "traps": 19,
+      "admit": 61,
+      "normalAdmit": 47,
+      "fallback": 5
+    },
+    {
+      "id": "s08.u111.273",
+      "success": 66,
+      "traps": 0,
+      "admit": 66,
+      "normalAdmit": 66,
+      "fallback": 0
+    },
+    {
+      "id": "s08.u112.277",
+      "success": 32,
+      "traps": 34,
+      "admit": 66,
+      "normalAdmit": 32,
+      "fallback": 0
+    },
+    {
+      "id": "s08.u113.278",
+      "success": 50,
+      "traps": 16,
+      "admit": 66,
+      "normalAdmit": 50,
+      "fallback": 0
+    },
+    {
+      "id": "s08.u179.282",
+      "success": 66,
+      "traps": 0,
+      "admit": 66,
+      "normalAdmit": 66,
+      "fallback": 0
+    },
+    {
+      "id": "s08.u114.283",
+      "success": 66,
+      "traps": 0,
+      "admit": 66,
+      "normalAdmit": 66,
+      "fallback": 0
+    },
+    {
+      "id": "s08.u115.286",
+      "success": 50,
+      "traps": 16,
+      "admit": 66,
+      "normalAdmit": 50,
+      "fallback": 0
+    },
+    {
+      "id": "s08.u116.287",
+      "success": 49,
+      "traps": 17,
+      "admit": 62,
+      "normalAdmit": 49,
+      "fallback": 4
+    },
+    {
+      "id": "s08.u117.289",
+      "success": 41,
+      "traps": 25,
+      "admit": 66,
+      "normalAdmit": 41,
+      "fallback": 0
+    },
+    {
+      "id": "s08.u118.291",
+      "success": 39,
+      "traps": 27,
+      "admit": 66,
+      "normalAdmit": 39,
+      "fallback": 0
+    },
+    {
+      "id": "s08.u119.293",
+      "success": 49,
+      "traps": 17,
+      "admit": 63,
+      "normalAdmit": 49,
+      "fallback": 3
+    },
+    {
+      "id": "s08.u120.294",
+      "success": 48,
+      "traps": 18,
+      "admit": 63,
+      "normalAdmit": 48,
+      "fallback": 3
+    },
+    {
+      "id": "s08.u129.298",
+      "success": 48,
+      "traps": 18,
+      "admit": 60,
+      "normalAdmit": 48,
+      "fallback": 6
+    },
+    {
+      "id": "s08.u121.302",
+      "success": 66,
+      "traps": 0,
+      "admit": 66,
+      "normalAdmit": 66,
+      "fallback": 0
+    },
+    {
+      "id": "s08.u122.303",
+      "success": 51,
+      "traps": 15,
+      "admit": 33,
+      "normalAdmit": 23,
+      "fallback": 33
+    },
+    {
+      "id": "s08.u123.304",
+      "success": 66,
+      "traps": 0,
+      "admit": 66,
+      "normalAdmit": 66,
+      "fallback": 0
+    },
+    {
+      "id": "s08.u124.322",
+      "success": 51,
+      "traps": 15,
+      "admit": 66,
+      "normalAdmit": 51,
+      "fallback": 0
+    },
+    {
+      "id": "s08.u125.327",
+      "success": 50,
+      "traps": 16,
+      "admit": 63,
+      "normalAdmit": 50,
+      "fallback": 3
+    },
+    {
+      "id": "s08.u126.329",
+      "success": 34,
+      "traps": 32,
+      "admit": 66,
+      "normalAdmit": 34,
+      "fallback": 0
+    },
+    {
+      "id": "s08.u127.331",
+      "success": 48,
+      "traps": 18,
+      "admit": 66,
+      "normalAdmit": 48,
+      "fallback": 0
+    },
+    {
+      "id": "s08.u128.332",
+      "success": 48,
+      "traps": 18,
+      "admit": 63,
+      "normalAdmit": 48,
+      "fallback": 3
+    },
+    {
+      "id": "s08.u129.333",
+      "success": 48,
+      "traps": 18,
+      "admit": 60,
+      "normalAdmit": 48,
+      "fallback": 6
+    },
+    {
+      "id": "s08.u130.335",
+      "success": 49,
+      "traps": 17,
+      "admit": 61,
+      "normalAdmit": 49,
+      "fallback": 5
+    },
+    {
+      "id": "s08.u131.336",
+      "success": 50,
+      "traps": 16,
+      "admit": 61,
+      "normalAdmit": 50,
+      "fallback": 5
+    },
+    {
+      "id": "s08.u164.337",
+      "success": 50,
+      "traps": 16,
+      "admit": 62,
+      "normalAdmit": 50,
+      "fallback": 4
+    },
+    {
+      "id": "s08.u132.339",
+      "success": 49,
+      "traps": 17,
+      "admit": 60,
+      "normalAdmit": 49,
+      "fallback": 6
+    },
+    {
+      "id": "s08.u133.340",
+      "success": 55,
+      "traps": 11,
+      "admit": 66,
+      "normalAdmit": 55,
+      "fallback": 0
+    },
+    {
+      "id": "s08.u178.342",
+      "success": 49,
+      "traps": 17,
+      "admit": 62,
+      "normalAdmit": 49,
+      "fallback": 4
+    },
+    {
+      "id": "s08.u134.343",
+      "success": 49,
+      "traps": 17,
+      "admit": 61,
+      "normalAdmit": 49,
+      "fallback": 5
+    },
+    {
+      "id": "s08.u135.344",
+      "success": 48,
+      "traps": 18,
+      "admit": 66,
+      "normalAdmit": 48,
+      "fallback": 0
+    },
+    {
+      "id": "s08.u136.345",
+      "success": 47,
+      "traps": 19,
+      "admit": 5,
+      "normalAdmit": 5,
+      "fallback": 61
+    },
+    {
+      "id": "s08.u137.346",
+      "success": 54,
+      "traps": 12,
+      "admit": 66,
+      "normalAdmit": 54,
+      "fallback": 0
+    },
+    {
+      "id": "s08.u138.347",
+      "success": 50,
+      "traps": 16,
+      "admit": 61,
+      "normalAdmit": 50,
+      "fallback": 5
+    },
+    {
+      "id": "s08.u139.348",
+      "success": 50,
+      "traps": 16,
+      "admit": 66,
+      "normalAdmit": 50,
+      "fallback": 0
+    },
+    {
+      "id": "s08.u140.349",
+      "success": 48,
+      "traps": 18,
+      "admit": 63,
+      "normalAdmit": 48,
+      "fallback": 3
+    },
+    {
+      "id": "s08.u142.351",
+      "success": 48,
+      "traps": 18,
+      "admit": 62,
+      "normalAdmit": 48,
+      "fallback": 4
+    },
+    {
+      "id": "s08.u190.352",
+      "success": 48,
+      "traps": 18,
+      "admit": 60,
+      "normalAdmit": 48,
+      "fallback": 6
+    },
+    {
+      "id": "s08.u141.353",
+      "success": 47,
+      "traps": 19,
+      "admit": 60,
+      "normalAdmit": 47,
+      "fallback": 6
+    },
+    {
+      "id": "s08.u154.354",
+      "success": 55,
+      "traps": 11,
+      "admit": 66,
+      "normalAdmit": 55,
+      "fallback": 0
+    },
+    {
+      "id": "s08.u175.355",
+      "success": 54,
+      "traps": 12,
+      "admit": 66,
+      "normalAdmit": 54,
+      "fallback": 0
+    },
+    {
+      "id": "s08.u142.356",
+      "success": 51,
+      "traps": 15,
+      "admit": 62,
+      "normalAdmit": 51,
+      "fallback": 4
+    },
+    {
+      "id": "s08.u143.357",
+      "success": 49,
+      "traps": 17,
+      "admit": 33,
+      "normalAdmit": 22,
+      "fallback": 33
+    },
+    {
+      "id": "s08.u144.365",
+      "success": 49,
+      "traps": 17,
+      "admit": 61,
+      "normalAdmit": 49,
+      "fallback": 5
+    },
+    {
+      "id": "s08.u164.367",
+      "success": 50,
+      "traps": 16,
+      "admit": 62,
+      "normalAdmit": 50,
+      "fallback": 4
+    },
+    {
+      "id": "s08.u172.368",
+      "success": 50,
+      "traps": 16,
+      "admit": 61,
+      "normalAdmit": 50,
+      "fallback": 5
+    },
+    {
+      "id": "s08.u187.369",
+      "success": 49,
+      "traps": 17,
+      "admit": 61,
+      "normalAdmit": 49,
+      "fallback": 5
+    },
+    {
+      "id": "s08.u145.370",
+      "success": 49,
+      "traps": 17,
+      "admit": 66,
+      "normalAdmit": 49,
+      "fallback": 0
+    },
+    {
+      "id": "s08.u146.371",
+      "success": 48,
+      "traps": 18,
+      "admit": 66,
+      "normalAdmit": 48,
+      "fallback": 0
+    },
+    {
+      "id": "s08.u147.372",
+      "success": 51,
+      "traps": 15,
+      "admit": 64,
+      "normalAdmit": 51,
+      "fallback": 2
+    },
+    {
+      "id": "s08.u149.380",
+      "success": 47,
+      "traps": 19,
+      "admit": 64,
+      "normalAdmit": 47,
+      "fallback": 2
+    },
+    {
+      "id": "s08.u150.381",
+      "success": 48,
+      "traps": 18,
+      "admit": 63,
+      "normalAdmit": 48,
+      "fallback": 3
+    },
+    {
+      "id": "s08.u151.382",
+      "success": 52,
+      "traps": 14,
+      "admit": 66,
+      "normalAdmit": 52,
+      "fallback": 0
+    },
+    {
+      "id": "s08.u152.383",
+      "success": 50,
+      "traps": 16,
+      "admit": 66,
+      "normalAdmit": 50,
+      "fallback": 0
+    },
+    {
+      "id": "s08.u152.384",
+      "success": 49,
+      "traps": 17,
+      "admit": 66,
+      "normalAdmit": 49,
+      "fallback": 0
+    },
+    {
+      "id": "s08.u153.385",
+      "success": 47,
+      "traps": 19,
+      "admit": 62,
+      "normalAdmit": 47,
+      "fallback": 4
+    },
+    {
+      "id": "s08.u154.386",
+      "success": 50,
+      "traps": 16,
+      "admit": 66,
+      "normalAdmit": 50,
+      "fallback": 0
+    },
+    {
+      "id": "s08.u156.393",
+      "success": 53,
+      "traps": 13,
+      "admit": 66,
+      "normalAdmit": 53,
+      "fallback": 0
+    },
+    {
+      "id": "s08.u157.394",
+      "success": 51,
+      "traps": 15,
+      "admit": 66,
+      "normalAdmit": 51,
+      "fallback": 0
+    },
+    {
+      "id": "s08.u158.397",
+      "success": 50,
+      "traps": 16,
+      "admit": 62,
+      "normalAdmit": 50,
+      "fallback": 4
+    },
+    {
+      "id": "s08.u159.402",
+      "success": 49,
+      "traps": 17,
+      "admit": 64,
+      "normalAdmit": 49,
+      "fallback": 2
+    },
+    {
+      "id": "s08.u160.403",
+      "success": 51,
+      "traps": 15,
+      "admit": 66,
+      "normalAdmit": 51,
+      "fallback": 0
+    },
+    {
+      "id": "s08.u162.407",
+      "success": 49,
+      "traps": 17,
+      "admit": 66,
+      "normalAdmit": 49,
+      "fallback": 0
+    },
+    {
+      "id": "s08.u162.409",
+      "success": 52,
+      "traps": 14,
+      "admit": 66,
+      "normalAdmit": 52,
+      "fallback": 0
+    },
+    {
+      "id": "s08.u161.410",
+      "success": 54,
+      "traps": 12,
+      "admit": 66,
+      "normalAdmit": 54,
+      "fallback": 0
+    },
+    {
+      "id": "s08.u162.411",
+      "success": 49,
+      "traps": 17,
+      "admit": 66,
+      "normalAdmit": 49,
+      "fallback": 0
+    },
+    {
+      "id": "s08.u163.412",
+      "success": 50,
+      "traps": 16,
+      "admit": 66,
+      "normalAdmit": 50,
+      "fallback": 0
+    },
+    {
+      "id": "s08.u164.415",
+      "success": 50,
+      "traps": 16,
+      "admit": 62,
+      "normalAdmit": 50,
+      "fallback": 4
+    },
+    {
+      "id": "s08.u165.416",
+      "success": 51,
+      "traps": 15,
+      "admit": 66,
+      "normalAdmit": 51,
+      "fallback": 0
+    },
+    {
+      "id": "s08.u166.418",
+      "success": 50,
+      "traps": 16,
+      "admit": 64,
+      "normalAdmit": 50,
+      "fallback": 2
+    },
+    {
+      "id": "s08.u193.420",
+      "success": 47,
+      "traps": 19,
+      "admit": 63,
+      "normalAdmit": 47,
+      "fallback": 3
+    },
+    {
+      "id": "s08.u167.421",
+      "success": 48,
+      "traps": 18,
+      "admit": 66,
+      "normalAdmit": 48,
+      "fallback": 0
+    },
+    {
+      "id": "s08.u168.425",
+      "success": 33,
+      "traps": 33,
+      "admit": 60,
+      "normalAdmit": 33,
+      "fallback": 6
+    },
+    {
+      "id": "s08.u169.427",
+      "success": 48,
+      "traps": 18,
+      "admit": 62,
+      "normalAdmit": 48,
+      "fallback": 4
+    },
+    {
+      "id": "s08.u170.431",
+      "success": 49,
+      "traps": 17,
+      "admit": 63,
+      "normalAdmit": 49,
+      "fallback": 3
+    },
+    {
+      "id": "s08.u172.433",
+      "success": 49,
+      "traps": 17,
+      "admit": 63,
+      "normalAdmit": 49,
+      "fallback": 3
+    },
+    {
+      "id": "s08.u173.436",
+      "success": 48,
+      "traps": 18,
+      "admit": 61,
+      "normalAdmit": 48,
+      "fallback": 5
+    },
+    {
+      "id": "s08.u194.437",
+      "success": 50,
+      "traps": 16,
+      "admit": 63,
+      "normalAdmit": 50,
+      "fallback": 3
+    },
+    {
+      "id": "s08.u175.439",
+      "success": 54,
+      "traps": 12,
+      "admit": 66,
+      "normalAdmit": 54,
+      "fallback": 0
+    },
+    {
+      "id": "s08.u190.440",
+      "success": 50,
+      "traps": 16,
+      "admit": 62,
+      "normalAdmit": 50,
+      "fallback": 4
+    },
+    {
+      "id": "s08.u176.441",
+      "success": 51,
+      "traps": 15,
+      "admit": 62,
+      "normalAdmit": 51,
+      "fallback": 4
+    },
+    {
+      "id": "s08.u174.442",
+      "success": 49,
+      "traps": 17,
+      "admit": 66,
+      "normalAdmit": 49,
+      "fallback": 0
+    },
+    {
+      "id": "s08.u175.443",
+      "success": 55,
+      "traps": 11,
+      "admit": 66,
+      "normalAdmit": 55,
+      "fallback": 0
+    },
+    {
+      "id": "s08.u190.444",
+      "success": 48,
+      "traps": 18,
+      "admit": 60,
+      "normalAdmit": 48,
+      "fallback": 6
+    },
+    {
+      "id": "s08.u176.445",
+      "success": 49,
+      "traps": 17,
+      "admit": 62,
+      "normalAdmit": 49,
+      "fallback": 4
+    },
+    {
+      "id": "s08.u175.446",
+      "success": 54,
+      "traps": 12,
+      "admit": 66,
+      "normalAdmit": 54,
+      "fallback": 0
+    },
+    {
+      "id": "s08.u190.447",
+      "success": 47,
+      "traps": 19,
+      "admit": 61,
+      "normalAdmit": 47,
+      "fallback": 5
+    },
+    {
+      "id": "s08.u176.448",
+      "success": 49,
+      "traps": 17,
+      "admit": 60,
+      "normalAdmit": 49,
+      "fallback": 6
+    },
+    {
+      "id": "s08.u187.450",
+      "success": 49,
+      "traps": 17,
+      "admit": 60,
+      "normalAdmit": 49,
+      "fallback": 6
+    },
+    {
+      "id": "s08.u177.451",
+      "success": 48,
+      "traps": 18,
+      "admit": 60,
+      "normalAdmit": 48,
+      "fallback": 6
+    },
+    {
+      "id": "s08.u178.453",
+      "success": 47,
+      "traps": 19,
+      "admit": 62,
+      "normalAdmit": 47,
+      "fallback": 4
+    },
+    {
+      "id": "s08.u179.454",
+      "success": 66,
+      "traps": 0,
+      "admit": 66,
+      "normalAdmit": 66,
+      "fallback": 0
+    },
+    {
+      "id": "s08.u193.455",
+      "success": 50,
+      "traps": 16,
+      "admit": 62,
+      "normalAdmit": 50,
+      "fallback": 4
+    },
+    {
+      "id": "s08.u180.456",
+      "success": 66,
+      "traps": 0,
+      "admit": 66,
+      "normalAdmit": 66,
+      "fallback": 0
+    },
+    {
+      "id": "s08.u181.458",
+      "success": 35,
+      "traps": 31,
+      "admit": 66,
+      "normalAdmit": 35,
+      "fallback": 0
+    },
+    {
+      "id": "s08.u182.459",
+      "success": 47,
+      "traps": 19,
+      "admit": 63,
+      "normalAdmit": 47,
+      "fallback": 3
+    },
+    {
+      "id": "s08.u183.461",
+      "success": 48,
+      "traps": 18,
+      "admit": 63,
+      "normalAdmit": 48,
+      "fallback": 3
+    },
+    {
+      "id": "s08.u184.464",
+      "success": 48,
+      "traps": 18,
+      "admit": 63,
+      "normalAdmit": 48,
+      "fallback": 3
+    },
+    {
+      "id": "s08.u185.466",
+      "success": 48,
+      "traps": 18,
+      "admit": 61,
+      "normalAdmit": 48,
+      "fallback": 5
+    },
+    {
+      "id": "s08.u186.467",
+      "success": 49,
+      "traps": 17,
+      "admit": 61,
+      "normalAdmit": 49,
+      "fallback": 5
+    },
+    {
+      "id": "s08.u187.469",
+      "success": 50,
+      "traps": 16,
+      "admit": 62,
+      "normalAdmit": 50,
+      "fallback": 4
+    },
+    {
+      "id": "s08.u189.478",
+      "success": 66,
+      "traps": 0,
+      "admit": 66,
+      "normalAdmit": 66,
+      "fallback": 0
+    },
+    {
+      "id": "s08.u194.479",
+      "success": 49,
+      "traps": 17,
+      "admit": 62,
+      "normalAdmit": 49,
+      "fallback": 4
+    },
+    {
+      "id": "s08.u190.480",
+      "success": 49,
+      "traps": 17,
+      "admit": 62,
+      "normalAdmit": 49,
+      "fallback": 4
+    },
+    {
+      "id": "s08.u193.483",
+      "success": 48,
+      "traps": 18,
+      "admit": 63,
+      "normalAdmit": 48,
+      "fallback": 3
+    },
+    {
+      "id": "s08.u193.484",
+      "success": 48,
+      "traps": 18,
+      "admit": 64,
+      "normalAdmit": 48,
+      "fallback": 2
+    },
+    {
+      "id": "s08.u191.486",
+      "success": 49,
+      "traps": 17,
+      "admit": 61,
+      "normalAdmit": 49,
+      "fallback": 5
+    },
+    {
+      "id": "s08.u194.488",
+      "success": 51,
+      "traps": 15,
+      "admit": 64,
+      "normalAdmit": 51,
+      "fallback": 2
+    },
+    {
+      "id": "s08.u192.491",
+      "success": 49,
+      "traps": 17,
+      "admit": 61,
+      "normalAdmit": 49,
+      "fallback": 5
+    },
+    {
+      "id": "s08.u193.492",
+      "success": 50,
+      "traps": 16,
+      "admit": 63,
+      "normalAdmit": 50,
+      "fallback": 3
+    },
+    {
+      "id": "s08.u194.493",
+      "success": 49,
+      "traps": 17,
+      "admit": 62,
+      "normalAdmit": 49,
+      "fallback": 4
+    },
+    {
+      "id": "s08.u194.494",
+      "success": 48,
+      "traps": 18,
+      "admit": 62,
+      "normalAdmit": 48,
+      "fallback": 4
+    },
+    {
+      "id": "s08.u193.495",
+      "success": 51,
+      "traps": 15,
+      "admit": 63,
+      "normalAdmit": 51,
+      "fallback": 3
+    },
+    {
+      "id": "s08.u194.496",
+      "success": 50,
+      "traps": 16,
+      "admit": 64,
+      "normalAdmit": 50,
+      "fallback": 2
+    },
+    {
+      "id": "s08.u194.497",
+      "success": 49,
+      "traps": 17,
+      "admit": 63,
+      "normalAdmit": 49,
+      "fallback": 3
+    },
+    {
+      "id": "s08.u195.498",
+      "success": 52,
+      "traps": 14,
+      "admit": 66,
+      "normalAdmit": 52,
+      "fallback": 0
+    },
+    {
+      "id": "s08.u195.499",
+      "success": 52,
+      "traps": 14,
+      "admit": 66,
+      "normalAdmit": 52,
+      "fallback": 0
+    },
+    {
+      "id": "s08.u196.500",
+      "success": 66,
+      "traps": 0,
+      "admit": 66,
+      "normalAdmit": 66,
+      "fallback": 0
+    },
+    {
+      "id": "s09.u0.0",
+      "success": 47,
+      "traps": 19,
+      "admit": 62,
+      "normalAdmit": 47,
+      "fallback": 4
+    },
+    {
+      "id": "s09.u32.1",
+      "success": 49,
+      "traps": 17,
+      "admit": 62,
+      "normalAdmit": 49,
+      "fallback": 4
+    },
+    {
+      "id": "s09.u1.2",
+      "success": 53,
+      "traps": 13,
+      "admit": 66,
+      "normalAdmit": 53,
+      "fallback": 0
+    },
+    {
+      "id": "s09.u2.5",
+      "success": 52,
+      "traps": 14,
+      "admit": 66,
+      "normalAdmit": 52,
+      "fallback": 0
+    },
+    {
+      "id": "s09.u3.9",
+      "success": 51,
+      "traps": 15,
+      "admit": 62,
+      "normalAdmit": 51,
+      "fallback": 4
+    },
+    {
+      "id": "s09.u4.11",
+      "success": 50,
+      "traps": 16,
+      "admit": 66,
+      "normalAdmit": 50,
+      "fallback": 0
+    },
+    {
+      "id": "s09.u5.12",
+      "success": 48,
+      "traps": 18,
+      "admit": 60,
+      "normalAdmit": 48,
+      "fallback": 6
+    },
+    {
+      "id": "s09.u8.14",
+      "success": 55,
+      "traps": 11,
+      "admit": 66,
+      "normalAdmit": 55,
+      "fallback": 0
+    },
+    {
+      "id": "s09.u41.19",
+      "success": 51,
+      "traps": 15,
+      "admit": 66,
+      "normalAdmit": 51,
+      "fallback": 0
+    },
+    {
+      "id": "s09.u6.22",
+      "success": 46,
+      "traps": 20,
+      "admit": 60,
+      "normalAdmit": 46,
+      "fallback": 6
+    },
+    {
+      "id": "s09.u27.23",
+      "success": 50,
+      "traps": 16,
+      "admit": 66,
+      "normalAdmit": 50,
+      "fallback": 0
+    },
+    {
+      "id": "s09.u7.24",
+      "success": 48,
+      "traps": 18,
+      "admit": 62,
+      "normalAdmit": 48,
+      "fallback": 4
+    },
+    {
+      "id": "s09.u36.25",
+      "success": 55,
+      "traps": 11,
+      "admit": 66,
+      "normalAdmit": 55,
+      "fallback": 0
+    },
+    {
+      "id": "s09.u8.26",
+      "success": 54,
+      "traps": 12,
+      "admit": 66,
+      "normalAdmit": 54,
+      "fallback": 0
+    },
+    {
+      "id": "s09.u9.27",
+      "success": 47,
+      "traps": 19,
+      "admit": 61,
+      "normalAdmit": 47,
+      "fallback": 5
+    },
+    {
+      "id": "s09.u13.28",
+      "success": 54,
+      "traps": 12,
+      "admit": 66,
+      "normalAdmit": 54,
+      "fallback": 0
+    },
+    {
+      "id": "s09.u9.29",
+      "success": 47,
+      "traps": 19,
+      "admit": 60,
+      "normalAdmit": 47,
+      "fallback": 6
+    },
+    {
+      "id": "s09.u42.30",
+      "success": 48,
+      "traps": 18,
+      "admit": 63,
+      "normalAdmit": 48,
+      "fallback": 3
+    },
+    {
+      "id": "s09.u10.33",
+      "success": 47,
+      "traps": 19,
+      "admit": 62,
+      "normalAdmit": 47,
+      "fallback": 4
+    },
+    {
+      "id": "s09.u11.35",
+      "success": 26,
+      "traps": 40,
+      "admit": 61,
+      "normalAdmit": 26,
+      "fallback": 5
+    },
+    {
+      "id": "s09.u12.37",
+      "success": 48,
+      "traps": 18,
+      "admit": 62,
+      "normalAdmit": 48,
+      "fallback": 4
+    },
+    {
+      "id": "s09.u13.38",
+      "success": 52,
+      "traps": 14,
+      "admit": 66,
+      "normalAdmit": 52,
+      "fallback": 0
+    },
+    {
+      "id": "s09.u14.43",
+      "success": 50,
+      "traps": 16,
+      "admit": 63,
+      "normalAdmit": 50,
+      "fallback": 3
+    },
+    {
+      "id": "s09.u15.45",
+      "success": 54,
+      "traps": 12,
+      "admit": 66,
+      "normalAdmit": 54,
+      "fallback": 0
+    },
+    {
+      "id": "s09.u16.48",
+      "success": 52,
+      "traps": 14,
+      "admit": 66,
+      "normalAdmit": 52,
+      "fallback": 0
+    },
+    {
+      "id": "s09.u23.50",
+      "success": 49,
+      "traps": 17,
+      "admit": 63,
+      "normalAdmit": 49,
+      "fallback": 3
+    },
+    {
+      "id": "s09.u17.52",
+      "success": 50,
+      "traps": 16,
+      "admit": 63,
+      "normalAdmit": 50,
+      "fallback": 3
+    },
+    {
+      "id": "s09.u40.54",
+      "success": 49,
+      "traps": 17,
+      "admit": 61,
+      "normalAdmit": 49,
+      "fallback": 5
+    },
+    {
+      "id": "s09.u18.55",
+      "success": 51,
+      "traps": 15,
+      "admit": 66,
+      "normalAdmit": 51,
+      "fallback": 0
+    },
+    {
+      "id": "s09.u19.57",
+      "success": 49,
+      "traps": 17,
+      "admit": 62,
+      "normalAdmit": 49,
+      "fallback": 4
+    },
+    {
+      "id": "s09.u20.58",
+      "success": 51,
+      "traps": 15,
+      "admit": 62,
+      "normalAdmit": 51,
+      "fallback": 4
+    },
+    {
+      "id": "s09.u21.60",
+      "success": 54,
+      "traps": 12,
+      "admit": 66,
+      "normalAdmit": 54,
+      "fallback": 0
+    },
+    {
+      "id": "s09.u22.62",
+      "success": 54,
+      "traps": 12,
+      "admit": 66,
+      "normalAdmit": 54,
+      "fallback": 0
+    },
+    {
+      "id": "s09.u23.64",
+      "success": 48,
+      "traps": 18,
+      "admit": 61,
+      "normalAdmit": 48,
+      "fallback": 5
+    },
+    {
+      "id": "s09.u24.65",
+      "success": 54,
+      "traps": 12,
+      "admit": 66,
+      "normalAdmit": 54,
+      "fallback": 0
+    },
+    {
+      "id": "s09.u25.67",
+      "success": 51,
+      "traps": 15,
+      "admit": 66,
+      "normalAdmit": 51,
+      "fallback": 0
+    },
+    {
+      "id": "s09.u26.68",
+      "success": 52,
+      "traps": 14,
+      "admit": 66,
+      "normalAdmit": 52,
+      "fallback": 0
+    },
+    {
+      "id": "s09.u27.69",
+      "success": 47,
+      "traps": 19,
+      "admit": 66,
+      "normalAdmit": 47,
+      "fallback": 0
+    },
+    {
+      "id": "s09.u28.71",
+      "success": 52,
+      "traps": 14,
+      "admit": 66,
+      "normalAdmit": 52,
+      "fallback": 0
+    },
+    {
+      "id": "s09.u29.72",
+      "success": 51,
+      "traps": 15,
+      "admit": 66,
+      "normalAdmit": 51,
+      "fallback": 0
+    },
+    {
+      "id": "s09.u30.74",
+      "success": 48,
+      "traps": 18,
+      "admit": 62,
+      "normalAdmit": 48,
+      "fallback": 4
+    },
+    {
+      "id": "s09.u31.75",
+      "success": 51,
+      "traps": 15,
+      "admit": 66,
+      "normalAdmit": 51,
+      "fallback": 0
+    },
+    {
+      "id": "s09.u32.84",
+      "success": 49,
+      "traps": 17,
+      "admit": 62,
+      "normalAdmit": 49,
+      "fallback": 4
+    },
+    {
+      "id": "s09.u34.85",
+      "success": 55,
+      "traps": 11,
+      "admit": 66,
+      "normalAdmit": 55,
+      "fallback": 0
+    },
+    {
+      "id": "s09.u33.86",
+      "success": 53,
+      "traps": 13,
+      "admit": 66,
+      "normalAdmit": 53,
+      "fallback": 0
+    },
+    {
+      "id": "s09.u34.88",
+      "success": 54,
+      "traps": 12,
+      "admit": 66,
+      "normalAdmit": 54,
+      "fallback": 0
+    },
+    {
+      "id": "s09.u35.93",
+      "success": 51,
+      "traps": 15,
+      "admit": 62,
+      "normalAdmit": 51,
+      "fallback": 4
+    },
+    {
+      "id": "s09.u36.95",
+      "success": 54,
+      "traps": 12,
+      "admit": 66,
+      "normalAdmit": 54,
+      "fallback": 0
+    },
+    {
+      "id": "s09.u36.100",
+      "success": 54,
+      "traps": 12,
+      "admit": 66,
+      "normalAdmit": 54,
+      "fallback": 0
+    },
+    {
+      "id": "s09.u37.115",
+      "success": 48,
+      "traps": 18,
+      "admit": 63,
+      "normalAdmit": 48,
+      "fallback": 3
+    },
+    {
+      "id": "s09.u38.128",
+      "success": 49,
+      "traps": 17,
+      "admit": 61,
+      "normalAdmit": 49,
+      "fallback": 5
+    },
+    {
+      "id": "s09.u39.133",
+      "success": 56,
+      "traps": 10,
+      "admit": 66,
+      "normalAdmit": 56,
+      "fallback": 0
+    },
+    {
+      "id": "s09.u40.134",
+      "success": 49,
+      "traps": 17,
+      "admit": 62,
+      "normalAdmit": 49,
+      "fallback": 4
+    },
+    {
+      "id": "s09.u41.137",
+      "success": 54,
+      "traps": 12,
+      "admit": 66,
+      "normalAdmit": 54,
+      "fallback": 0
+    },
+    {
+      "id": "s09.u42.141",
+      "success": 49,
+      "traps": 17,
+      "admit": 62,
+      "normalAdmit": 49,
+      "fallback": 4
+    },
+    {
+      "id": "s09.u43.143",
+      "success": 49,
+      "traps": 17,
+      "admit": 62,
+      "normalAdmit": 49,
+      "fallback": 4
+    },
+    {
+      "id": "s09.u44.144",
+      "success": 49,
+      "traps": 17,
+      "admit": 62,
+      "normalAdmit": 49,
+      "fallback": 4
+    },
+    {
+      "id": "s09.u46.145",
+      "success": 51,
+      "traps": 15,
+      "admit": 64,
+      "normalAdmit": 51,
+      "fallback": 2
+    },
+    {
+      "id": "s09.u45.148",
+      "success": 52,
+      "traps": 14,
+      "admit": 66,
+      "normalAdmit": 52,
+      "fallback": 0
+    },
+    {
+      "id": "s09.u45.149",
+      "success": 54,
+      "traps": 12,
+      "admit": 66,
+      "normalAdmit": 54,
+      "fallback": 0
+    },
+    {
+      "id": "s09.u46.150",
+      "success": 49,
+      "traps": 17,
+      "admit": 62,
+      "normalAdmit": 49,
+      "fallback": 4
+    },
+    {
+      "id": "s09.u47.151",
+      "success": 50,
+      "traps": 16,
+      "admit": 62,
+      "normalAdmit": 50,
+      "fallback": 4
+    },
+    {
+      "id": "s09.u48.156",
+      "success": 48,
+      "traps": 18,
+      "admit": 61,
+      "normalAdmit": 48,
+      "fallback": 5
+    },
+    {
+      "id": "s09.u49.157",
+      "success": 49,
+      "traps": 17,
+      "admit": 61,
+      "normalAdmit": 49,
+      "fallback": 5
+    },
+    {
+      "id": "s09.u50.159",
+      "success": 49,
+      "traps": 17,
+      "admit": 62,
+      "normalAdmit": 49,
+      "fallback": 4
+    },
+    {
+      "id": "s09.u51.163",
+      "success": 66,
+      "traps": 0,
+      "admit": 66,
+      "normalAdmit": 66,
+      "fallback": 0
+    },
+    {
+      "id": "s10.u0.0",
+      "success": 66,
+      "traps": 0,
+      "admit": 66,
+      "normalAdmit": 66,
+      "fallback": 0
+    },
+    {
+      "id": "s10.u0.3",
+      "success": 66,
+      "traps": 0,
+      "admit": 66,
+      "normalAdmit": 66,
+      "fallback": 0
+    },
+    {
+      "id": "s11.u0.0",
+      "success": 66,
+      "traps": 0,
+      "admit": 66,
+      "normalAdmit": 66,
+      "fallback": 0
+    },
+    {
+      "id": "s11.u1.1",
+      "success": 20,
+      "traps": 46,
+      "admit": 66,
+      "normalAdmit": 20,
+      "fallback": 0
+    },
+    {
+      "id": "s11.u2.3",
+      "success": 24,
+      "traps": 42,
+      "admit": 66,
+      "normalAdmit": 24,
+      "fallback": 0
+    },
+    {
+      "id": "s11.u3.7",
+      "success": 33,
+      "traps": 33,
+      "admit": 60,
+      "normalAdmit": 33,
+      "fallback": 6
+    },
+    {
+      "id": "s11.u4.11",
+      "success": 66,
+      "traps": 0,
+      "admit": 66,
+      "normalAdmit": 66,
+      "fallback": 0
+    },
+    {
+      "id": "s11.u5.14",
+      "success": 66,
+      "traps": 0,
+      "admit": 66,
+      "normalAdmit": 66,
+      "fallback": 0
+    },
+    {
+      "id": "s11.u6.16",
+      "success": 66,
+      "traps": 0,
+      "admit": 66,
+      "normalAdmit": 66,
+      "fallback": 0
+    },
+    {
+      "id": "s11.u7.17",
+      "success": 48,
+      "traps": 18,
+      "admit": 61,
+      "normalAdmit": 48,
+      "fallback": 5
+    },
+    {
+      "id": "s11.u50.20",
+      "success": 66,
+      "traps": 0,
+      "admit": 66,
+      "normalAdmit": 66,
+      "fallback": 0
+    },
+    {
+      "id": "s11.u8.21",
+      "success": 48,
+      "traps": 18,
+      "admit": 66,
+      "normalAdmit": 48,
+      "fallback": 0
+    },
+    {
+      "id": "s11.u9.24",
+      "success": 66,
+      "traps": 0,
+      "admit": 66,
+      "normalAdmit": 66,
+      "fallback": 0
+    },
+    {
+      "id": "s11.u10.29",
+      "success": 49,
+      "traps": 17,
+      "admit": 62,
+      "normalAdmit": 49,
+      "fallback": 4
+    },
+    {
+      "id": "s11.u11.30",
+      "success": 66,
+      "traps": 0,
+      "admit": 66,
+      "normalAdmit": 66,
+      "fallback": 0
+    },
+    {
+      "id": "s11.u12.32",
+      "success": 66,
+      "traps": 0,
+      "admit": 66,
+      "normalAdmit": 66,
+      "fallback": 0
+    },
+    {
+      "id": "s11.u46.33",
+      "success": 66,
+      "traps": 0,
+      "admit": 66,
+      "normalAdmit": 66,
+      "fallback": 0
+    },
+    {
+      "id": "s11.u13.34",
+      "success": 50,
+      "traps": 16,
+      "admit": 66,
+      "normalAdmit": 50,
+      "fallback": 0
+    },
+    {
+      "id": "s11.u14.35",
+      "success": 66,
+      "traps": 0,
+      "admit": 66,
+      "normalAdmit": 66,
+      "fallback": 0
+    },
+    {
+      "id": "s11.u15.38",
+      "success": 55,
+      "traps": 11,
+      "admit": 66,
+      "normalAdmit": 55,
+      "fallback": 0
+    },
+    {
+      "id": "s11.u16.39",
+      "success": 52,
+      "traps": 14,
+      "admit": 66,
+      "normalAdmit": 52,
+      "fallback": 0
+    },
+    {
+      "id": "s11.u46.40",
+      "success": 66,
+      "traps": 0,
+      "admit": 66,
+      "normalAdmit": 66,
+      "fallback": 0
+    },
+    {
+      "id": "s11.u17.47",
+      "success": 66,
+      "traps": 0,
+      "admit": 66,
+      "normalAdmit": 66,
+      "fallback": 0
+    },
+    {
+      "id": "s11.u18.48",
+      "success": 18,
+      "traps": 48,
+      "admit": 66,
+      "normalAdmit": 18,
+      "fallback": 0
+    },
+    {
+      "id": "s11.u19.49",
+      "success": 48,
+      "traps": 18,
+      "admit": 66,
+      "normalAdmit": 48,
+      "fallback": 0
+    },
+    {
+      "id": "s11.u20.50",
+      "success": 48,
+      "traps": 18,
+      "admit": 66,
+      "normalAdmit": 48,
+      "fallback": 0
+    },
+    {
+      "id": "s11.u21.51",
+      "success": 66,
+      "traps": 0,
+      "admit": 66,
+      "normalAdmit": 66,
+      "fallback": 0
+    },
+    {
+      "id": "s11.u22.52",
+      "success": 52,
+      "traps": 14,
+      "admit": 66,
+      "normalAdmit": 52,
+      "fallback": 0
+    },
+    {
+      "id": "s11.u23.53",
+      "success": 66,
+      "traps": 0,
+      "admit": 66,
+      "normalAdmit": 66,
+      "fallback": 0
+    },
+    {
+      "id": "s11.u24.55",
+      "success": 66,
+      "traps": 0,
+      "admit": 66,
+      "normalAdmit": 66,
+      "fallback": 0
+    },
+    {
+      "id": "s11.u25.58",
+      "success": 66,
+      "traps": 0,
+      "admit": 66,
+      "normalAdmit": 66,
+      "fallback": 0
+    },
+    {
+      "id": "s11.u26.60",
+      "success": 49,
+      "traps": 17,
+      "admit": 64,
+      "normalAdmit": 49,
+      "fallback": 2
+    },
+    {
+      "id": "s11.u27.64",
+      "success": 66,
+      "traps": 0,
+      "admit": 66,
+      "normalAdmit": 66,
+      "fallback": 0
+    },
+    {
+      "id": "s11.u28.65",
+      "success": 50,
+      "traps": 16,
+      "admit": 66,
+      "normalAdmit": 50,
+      "fallback": 0
+    },
+    {
+      "id": "s11.u29.67",
+      "success": 33,
+      "traps": 33,
+      "admit": 66,
+      "normalAdmit": 33,
+      "fallback": 0
+    },
+    {
+      "id": "s11.u30.69",
+      "success": 48,
+      "traps": 18,
+      "admit": 62,
+      "normalAdmit": 48,
+      "fallback": 4
+    },
+    {
+      "id": "s11.u31.84",
+      "success": 48,
+      "traps": 18,
+      "admit": 62,
+      "normalAdmit": 48,
+      "fallback": 4
+    },
+    {
+      "id": "s11.u32.86",
+      "success": 51,
+      "traps": 15,
+      "admit": 65,
+      "normalAdmit": 51,
+      "fallback": 1
+    },
+    {
+      "id": "s11.u33.88",
+      "success": 50,
+      "traps": 16,
+      "admit": 63,
+      "normalAdmit": 50,
+      "fallback": 3
+    },
+    {
+      "id": "s11.u34.90",
+      "success": 50,
+      "traps": 16,
+      "admit": 66,
+      "normalAdmit": 50,
+      "fallback": 0
+    },
+    {
+      "id": "s11.u35.91",
+      "success": 33,
+      "traps": 33,
+      "admit": 66,
+      "normalAdmit": 33,
+      "fallback": 0
+    },
+    {
+      "id": "s11.u36.97",
+      "success": 66,
+      "traps": 0,
+      "admit": 66,
+      "normalAdmit": 66,
+      "fallback": 0
+    },
+    {
+      "id": "s11.u37.102",
+      "success": 50,
+      "traps": 16,
+      "admit": 62,
+      "normalAdmit": 50,
+      "fallback": 4
+    },
+    {
+      "id": "s11.u38.105",
+      "success": 52,
+      "traps": 14,
+      "admit": 66,
+      "normalAdmit": 52,
+      "fallback": 0
+    },
+    {
+      "id": "s11.u39.107",
+      "success": 66,
+      "traps": 0,
+      "admit": 66,
+      "normalAdmit": 66,
+      "fallback": 0
+    },
+    {
+      "id": "s11.u50.109",
+      "success": 50,
+      "traps": 16,
+      "admit": 64,
+      "normalAdmit": 50,
+      "fallback": 2
+    },
+    {
+      "id": "s11.u45.110",
+      "success": 48,
+      "traps": 18,
+      "admit": 60,
+      "normalAdmit": 48,
+      "fallback": 6
+    },
+    {
+      "id": "s11.u40.115",
+      "success": 48,
+      "traps": 18,
+      "admit": 63,
+      "normalAdmit": 48,
+      "fallback": 3
+    },
+    {
+      "id": "s11.u41.116",
+      "success": 51,
+      "traps": 15,
+      "admit": 64,
+      "normalAdmit": 51,
+      "fallback": 2
+    },
+    {
+      "id": "s11.u42.118",
+      "success": 49,
+      "traps": 17,
+      "admit": 66,
+      "normalAdmit": 49,
+      "fallback": 0
+    },
+    {
+      "id": "s11.u43.120",
+      "success": 49,
+      "traps": 17,
+      "admit": 64,
+      "normalAdmit": 49,
+      "fallback": 2
+    },
+    {
+      "id": "s11.u44.122",
+      "success": 50,
+      "traps": 16,
+      "admit": 63,
+      "normalAdmit": 50,
+      "fallback": 3
+    },
+    {
+      "id": "s11.u45.123",
+      "success": 46,
+      "traps": 20,
+      "admit": 59,
+      "normalAdmit": 46,
+      "fallback": 7
+    },
+    {
+      "id": "s11.u50.124",
+      "success": 49,
+      "traps": 17,
+      "admit": 63,
+      "normalAdmit": 49,
+      "fallback": 3
+    },
+    {
+      "id": "s11.u46.127",
+      "success": 50,
+      "traps": 16,
+      "admit": 63,
+      "normalAdmit": 50,
+      "fallback": 3
+    },
+    {
+      "id": "s11.u47.130",
+      "success": 54,
+      "traps": 12,
+      "admit": 66,
+      "normalAdmit": 54,
+      "fallback": 0
+    },
+    {
+      "id": "s11.u48.133",
+      "success": 49,
+      "traps": 17,
+      "admit": 66,
+      "normalAdmit": 49,
+      "fallback": 0
+    },
+    {
+      "id": "s11.u48.134",
+      "success": 48,
+      "traps": 18,
+      "admit": 66,
+      "normalAdmit": 48,
+      "fallback": 0
+    },
+    {
+      "id": "s11.u49.139",
+      "success": 66,
+      "traps": 0,
+      "admit": 66,
+      "normalAdmit": 66,
+      "fallback": 0
+    },
+    {
+      "id": "s11.u50.145",
+      "success": 66,
+      "traps": 0,
+      "admit": 66,
+      "normalAdmit": 66,
+      "fallback": 0
+    },
+    {
+      "id": "s11.u50.147",
+      "success": 50,
+      "traps": 16,
+      "admit": 64,
+      "normalAdmit": 50,
+      "fallback": 2
+    },
+    {
+      "id": "s11.u51.150",
+      "success": 66,
+      "traps": 0,
+      "admit": 66,
+      "normalAdmit": 66,
+      "fallback": 0
+    },
+    {
+      "id": "s12.u0.1",
+      "success": 49,
+      "traps": 17,
+      "admit": 60,
+      "normalAdmit": 49,
+      "fallback": 6
+    },
+    {
+      "id": "s12.u3.2",
+      "success": 47,
+      "traps": 19,
+      "admit": 60,
+      "normalAdmit": 47,
+      "fallback": 6
+    },
+    {
+      "id": "s12.u1.3",
+      "success": 49,
+      "traps": 17,
+      "admit": 61,
+      "normalAdmit": 49,
+      "fallback": 5
+    },
+    {
+      "id": "s12.u3.6",
+      "success": 51,
+      "traps": 15,
+      "admit": 62,
+      "normalAdmit": 51,
+      "fallback": 4
+    },
+    {
+      "id": "s12.u2.7",
+      "success": 51,
+      "traps": 15,
+      "admit": 64,
+      "normalAdmit": 51,
+      "fallback": 2
+    },
+    {
+      "id": "s12.u3.8",
+      "success": 48,
+      "traps": 18,
+      "admit": 61,
+      "normalAdmit": 48,
+      "fallback": 5
+    },
+    {
+      "id": "s12.u3.9",
+      "success": 49,
+      "traps": 17,
+      "admit": 61,
+      "normalAdmit": 49,
+      "fallback": 5
+    },
+    {
+      "id": "s12.u3.10",
+      "success": 48,
+      "traps": 18,
+      "admit": 60,
+      "normalAdmit": 48,
+      "fallback": 6
+    },
+    {
+      "id": "s12.u4.12",
+      "success": 49,
+      "traps": 17,
+      "admit": 62,
+      "normalAdmit": 49,
+      "fallback": 4
+    },
+    {
+      "id": "s12.u5.20",
+      "success": 47,
+      "traps": 19,
+      "admit": 62,
+      "normalAdmit": 47,
+      "fallback": 4
+    },
+    {
+      "id": "s12.u6.22",
+      "success": 51,
+      "traps": 15,
+      "admit": 64,
+      "normalAdmit": 51,
+      "fallback": 2
+    },
+    {
+      "id": "s12.u7.23",
+      "success": 41,
+      "traps": 25,
+      "admit": 66,
+      "normalAdmit": 41,
+      "fallback": 0
+    },
+    {
+      "id": "s12.u8.26",
+      "success": 50,
+      "traps": 16,
+      "admit": 62,
+      "normalAdmit": 50,
+      "fallback": 4
+    },
+    {
+      "id": "s12.u9.27",
+      "success": 50,
+      "traps": 16,
+      "admit": 61,
+      "normalAdmit": 50,
+      "fallback": 5
+    },
+    {
+      "id": "s12.u10.28",
+      "success": 49,
+      "traps": 17,
+      "admit": 60,
+      "normalAdmit": 49,
+      "fallback": 6
+    },
+    {
+      "id": "s12.u35.30",
+      "success": 47,
+      "traps": 19,
+      "admit": 60,
+      "normalAdmit": 47,
+      "fallback": 6
+    },
+    {
+      "id": "s12.u11.31",
+      "success": 48,
+      "traps": 18,
+      "admit": 66,
+      "normalAdmit": 48,
+      "fallback": 0
+    },
+    {
+      "id": "s12.u12.32",
+      "success": 34,
+      "traps": 32,
+      "admit": 66,
+      "normalAdmit": 34,
+      "fallback": 0
+    },
+    {
+      "id": "s12.u13.38",
+      "success": 40,
+      "traps": 26,
+      "admit": 66,
+      "normalAdmit": 40,
+      "fallback": 0
+    },
+    {
+      "id": "s12.u14.39",
+      "success": 52,
+      "traps": 14,
+      "admit": 66,
+      "normalAdmit": 52,
+      "fallback": 0
+    },
+    {
+      "id": "s12.u15.42",
+      "success": 34,
+      "traps": 32,
+      "admit": 66,
+      "normalAdmit": 34,
+      "fallback": 0
+    },
+    {
+      "id": "s12.u16.43",
+      "success": 38,
+      "traps": 28,
+      "admit": 66,
+      "normalAdmit": 38,
+      "fallback": 0
+    },
+    {
+      "id": "s12.u17.44",
+      "success": 1,
+      "traps": 65,
+      "admit": 66,
+      "normalAdmit": 1,
+      "fallback": 0
+    },
+    {
+      "id": "s12.u21.46",
+      "success": 44,
+      "traps": 22,
+      "admit": 66,
+      "normalAdmit": 44,
+      "fallback": 0
+    },
+    {
+      "id": "s12.u18.47",
+      "success": 52,
+      "traps": 14,
+      "admit": 66,
+      "normalAdmit": 52,
+      "fallback": 0
+    },
+    {
+      "id": "s12.u19.48",
+      "success": 20,
+      "traps": 46,
+      "admit": 66,
+      "normalAdmit": 20,
+      "fallback": 0
+    },
+    {
+      "id": "s12.u20.49",
+      "success": 50,
+      "traps": 16,
+      "admit": 64,
+      "normalAdmit": 50,
+      "fallback": 2
+    },
+    {
+      "id": "s12.u21.52",
+      "success": 49,
+      "traps": 17,
+      "admit": 66,
+      "normalAdmit": 49,
+      "fallback": 0
+    },
+    {
+      "id": "s12.u22.53",
+      "success": 52,
+      "traps": 14,
+      "admit": 66,
+      "normalAdmit": 52,
+      "fallback": 0
+    },
+    {
+      "id": "s12.u23.54",
+      "success": 50,
+      "traps": 16,
+      "admit": 66,
+      "normalAdmit": 50,
+      "fallback": 0
+    },
+    {
+      "id": "s12.u24.56",
+      "success": 49,
+      "traps": 17,
+      "admit": 63,
+      "normalAdmit": 49,
+      "fallback": 3
+    },
+    {
+      "id": "s12.u25.59",
+      "success": 48,
+      "traps": 18,
+      "admit": 61,
+      "normalAdmit": 48,
+      "fallback": 5
+    },
+    {
+      "id": "s12.u26.60",
+      "success": 50,
+      "traps": 16,
+      "admit": 63,
+      "normalAdmit": 50,
+      "fallback": 3
+    },
+    {
+      "id": "s12.u29.63",
+      "success": 52,
+      "traps": 14,
+      "admit": 66,
+      "normalAdmit": 52,
+      "fallback": 0
+    },
+    {
+      "id": "s12.u27.65",
+      "success": 49,
+      "traps": 17,
+      "admit": 62,
+      "normalAdmit": 49,
+      "fallback": 4
+    },
+    {
+      "id": "s12.u28.66",
+      "success": 52,
+      "traps": 14,
+      "admit": 66,
+      "normalAdmit": 52,
+      "fallback": 0
+    },
+    {
+      "id": "s12.u29.68",
+      "success": 50,
+      "traps": 16,
+      "admit": 66,
+      "normalAdmit": 50,
+      "fallback": 0
+    },
+    {
+      "id": "s12.u31.70",
+      "success": 47,
+      "traps": 19,
+      "admit": 66,
+      "normalAdmit": 47,
+      "fallback": 0
+    },
+    {
+      "id": "s12.u32.71",
+      "success": 52,
+      "traps": 14,
+      "admit": 66,
+      "normalAdmit": 52,
+      "fallback": 0
+    },
+    {
+      "id": "s12.u33.72",
+      "success": 43,
+      "traps": 23,
+      "admit": 66,
+      "normalAdmit": 43,
+      "fallback": 0
+    },
+    {
+      "id": "s12.u34.73",
+      "success": 18,
+      "traps": 48,
+      "admit": 61,
+      "normalAdmit": 18,
+      "fallback": 5
+    },
+    {
+      "id": "s12.u35.74",
+      "success": 47,
+      "traps": 19,
+      "admit": 61,
+      "normalAdmit": 47,
+      "fallback": 5
+    },
+    {
+      "id": "s12.u36.78",
+      "success": 54,
+      "traps": 12,
+      "admit": 66,
+      "normalAdmit": 54,
+      "fallback": 0
+    },
+    {
+      "id": "s12.u37.79",
+      "success": 53,
+      "traps": 13,
+      "admit": 66,
+      "normalAdmit": 53,
+      "fallback": 0
+    },
+    {
+      "id": "s12.u38.80",
+      "success": 51,
+      "traps": 15,
+      "admit": 66,
+      "normalAdmit": 51,
+      "fallback": 0
+    },
+    {
+      "id": "s12.u43.81",
+      "success": 49,
+      "traps": 17,
+      "admit": 62,
+      "normalAdmit": 49,
+      "fallback": 4
+    },
+    {
+      "id": "s12.u40.83",
+      "success": 48,
+      "traps": 18,
+      "admit": 61,
+      "normalAdmit": 48,
+      "fallback": 5
+    },
+    {
+      "id": "s12.u41.84",
+      "success": 48,
+      "traps": 18,
+      "admit": 62,
+      "normalAdmit": 48,
+      "fallback": 4
+    },
+    {
+      "id": "s12.u42.86",
+      "success": 52,
+      "traps": 14,
+      "admit": 66,
+      "normalAdmit": 52,
+      "fallback": 0
+    },
+    {
+      "id": "s12.u43.87",
+      "success": 50,
+      "traps": 16,
+      "admit": 63,
+      "normalAdmit": 50,
+      "fallback": 3
+    },
+    {
+      "id": "s12.u44.91",
+      "success": 57,
+      "traps": 9,
+      "admit": 66,
+      "normalAdmit": 57,
+      "fallback": 0
+    },
+    {
+      "id": "s12.u48.96",
+      "success": 48,
+      "traps": 18,
+      "admit": 61,
+      "normalAdmit": 48,
+      "fallback": 5
+    },
+    {
+      "id": "s12.u45.101",
+      "success": 47,
+      "traps": 19,
+      "admit": 61,
+      "normalAdmit": 47,
+      "fallback": 5
+    },
+    {
+      "id": "s12.u46.103",
+      "success": 52,
+      "traps": 14,
+      "admit": 66,
+      "normalAdmit": 52,
+      "fallback": 0
+    },
+    {
+      "id": "s12.u47.105",
+      "success": 49,
+      "traps": 17,
+      "admit": 64,
+      "normalAdmit": 49,
+      "fallback": 2
+    },
+    {
+      "id": "s12.u48.108",
+      "success": 50,
+      "traps": 16,
+      "admit": 61,
+      "normalAdmit": 50,
+      "fallback": 5
+    },
+    {
+      "id": "s12.u49.109",
+      "success": 48,
+      "traps": 18,
+      "admit": 66,
+      "normalAdmit": 48,
+      "fallback": 0
+    },
+    {
+      "id": "s12.u50.110",
+      "success": 49,
+      "traps": 17,
+      "admit": 66,
+      "normalAdmit": 49,
+      "fallback": 0
+    },
+    {
+      "id": "s12.u51.119",
+      "success": 48,
+      "traps": 18,
+      "admit": 5,
+      "normalAdmit": 5,
+      "fallback": 61
+    },
+    {
+      "id": "s12.u65.120",
+      "success": 49,
+      "traps": 17,
+      "admit": 62,
+      "normalAdmit": 49,
+      "fallback": 4
+    },
+    {
+      "id": "s12.u52.121",
+      "success": 47,
+      "traps": 19,
+      "admit": 64,
+      "normalAdmit": 47,
+      "fallback": 2
+    },
+    {
+      "id": "s12.u53.122",
+      "success": 48,
+      "traps": 18,
+      "admit": 61,
+      "normalAdmit": 48,
+      "fallback": 5
+    },
+    {
+      "id": "s12.u54.124",
+      "success": 49,
+      "traps": 17,
+      "admit": 66,
+      "normalAdmit": 49,
+      "fallback": 0
+    },
+    {
+      "id": "s12.u65.127",
+      "success": 49,
+      "traps": 17,
+      "admit": 63,
+      "normalAdmit": 49,
+      "fallback": 3
+    },
+    {
+      "id": "s12.u55.128",
+      "success": 50,
+      "traps": 16,
+      "admit": 63,
+      "normalAdmit": 50,
+      "fallback": 3
+    },
+    {
+      "id": "s12.u55.130",
+      "success": 50,
+      "traps": 16,
+      "admit": 63,
+      "normalAdmit": 50,
+      "fallback": 3
+    },
+    {
+      "id": "s12.u56.131",
+      "success": 52,
+      "traps": 14,
+      "admit": 64,
+      "normalAdmit": 52,
+      "fallback": 2
+    },
+    {
+      "id": "s12.u57.132",
+      "success": 48,
+      "traps": 18,
+      "admit": 66,
+      "normalAdmit": 48,
+      "fallback": 0
+    },
+    {
+      "id": "s12.u58.133",
+      "success": 51,
+      "traps": 15,
+      "admit": 63,
+      "normalAdmit": 51,
+      "fallback": 3
+    },
+    {
+      "id": "s12.u59.138",
+      "success": 47,
+      "traps": 19,
+      "admit": 64,
+      "normalAdmit": 47,
+      "fallback": 2
+    },
+    {
+      "id": "s12.u60.140",
+      "success": 49,
+      "traps": 17,
+      "admit": 1,
+      "normalAdmit": 1,
+      "fallback": 65
+    },
+    {
+      "id": "s12.u61.142",
+      "success": 55,
+      "traps": 11,
+      "admit": 66,
+      "normalAdmit": 55,
+      "fallback": 0
+    },
+    {
+      "id": "s12.u61.143",
+      "success": 54,
+      "traps": 12,
+      "admit": 66,
+      "normalAdmit": 54,
+      "fallback": 0
+    },
+    {
+      "id": "s12.u62.144",
+      "success": 50,
+      "traps": 16,
+      "admit": 61,
+      "normalAdmit": 50,
+      "fallback": 5
+    },
+    {
+      "id": "s12.u63.145",
+      "success": 50,
+      "traps": 16,
+      "admit": 61,
+      "normalAdmit": 50,
+      "fallback": 5
+    },
+    {
+      "id": "s12.u64.146",
+      "success": 46,
+      "traps": 20,
+      "admit": 63,
+      "normalAdmit": 46,
+      "fallback": 3
+    },
+    {
+      "id": "s12.u65.149",
+      "success": 49,
+      "traps": 17,
+      "admit": 61,
+      "normalAdmit": 49,
+      "fallback": 5
+    },
+    {
+      "id": "s12.u66.150",
+      "success": 50,
+      "traps": 16,
+      "admit": 62,
+      "normalAdmit": 50,
+      "fallback": 4
+    },
+    {
+      "id": "s12.u68.152",
+      "success": 50,
+      "traps": 16,
+      "admit": 61,
+      "normalAdmit": 50,
+      "fallback": 5
+    },
+    {
+      "id": "s12.u67.153",
+      "success": 48,
+      "traps": 18,
+      "admit": 60,
+      "normalAdmit": 48,
+      "fallback": 6
+    },
+    {
+      "id": "s12.u68.154",
+      "success": 48,
+      "traps": 18,
+      "admit": 61,
+      "normalAdmit": 48,
+      "fallback": 5
+    },
+    {
+      "id": "s12.u73.155",
+      "success": 47,
+      "traps": 19,
+      "admit": 61,
+      "normalAdmit": 47,
+      "fallback": 5
+    },
+    {
+      "id": "s12.u69.156",
+      "success": 49,
+      "traps": 17,
+      "admit": 62,
+      "normalAdmit": 49,
+      "fallback": 4
+    },
+    {
+      "id": "s12.u70.157",
+      "success": 54,
+      "traps": 12,
+      "admit": 66,
+      "normalAdmit": 54,
+      "fallback": 0
+    },
+    {
+      "id": "s12.u71.158",
+      "success": 49,
+      "traps": 17,
+      "admit": 61,
+      "normalAdmit": 49,
+      "fallback": 5
+    },
+    {
+      "id": "s12.u72.161",
+      "success": 48,
+      "traps": 18,
+      "admit": 61,
+      "normalAdmit": 48,
+      "fallback": 5
+    },
+    {
+      "id": "s12.u73.162",
+      "success": 50,
+      "traps": 16,
+      "admit": 62,
+      "normalAdmit": 50,
+      "fallback": 4
+    },
+    {
+      "id": "s12.u74.165",
+      "success": 50,
+      "traps": 16,
+      "admit": 66,
+      "normalAdmit": 50,
+      "fallback": 0
+    },
+    {
+      "id": "s12.u75.166",
+      "success": 49,
+      "traps": 17,
+      "admit": 62,
+      "normalAdmit": 49,
+      "fallback": 4
+    },
+    {
+      "id": "s12.u76.167",
+      "success": 50,
+      "traps": 16,
+      "admit": 63,
+      "normalAdmit": 50,
+      "fallback": 3
+    },
+    {
+      "id": "s12.u77.168",
+      "success": 33,
+      "traps": 33,
+      "admit": 63,
+      "normalAdmit": 33,
+      "fallback": 3
+    },
+    {
+      "id": "s12.u78.169",
+      "success": 51,
+      "traps": 15,
+      "admit": 62,
+      "normalAdmit": 51,
+      "fallback": 4
+    },
+    {
+      "id": "s12.u79.172",
+      "success": 55,
+      "traps": 11,
+      "admit": 66,
+      "normalAdmit": 55,
+      "fallback": 0
+    },
+    {
+      "id": "s12.u80.173",
+      "success": 47,
+      "traps": 19,
+      "admit": 61,
+      "normalAdmit": 47,
+      "fallback": 5
+    },
+    {
+      "id": "s12.u81.177",
+      "success": 48,
+      "traps": 18,
+      "admit": 61,
+      "normalAdmit": 48,
+      "fallback": 5
+    }
+  ]
+}

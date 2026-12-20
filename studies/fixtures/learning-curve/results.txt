@@ -1,0 +1,12 @@
+01 8 cases 27 → 27 sites 122 → 122 work instructions 0 new work calls 0 new setup calls
+02 11 cases 20 → 20 sites 97 → 97 work instructions 0 new work calls 0 new setup calls
+03 10 cases 52 → 52 sites 262 → 262 work instructions 0 new work calls 0 new setup calls
+04 8 cases 47 → 68 sites 218 → 335 work instructions 1079299 new work calls 71408 new setup calls
+05 8 cases 68 → 68 sites 325 → 325 work instructions 0 new work calls 0 new setup calls
+06 8 cases 0 → 0 sites 0 → 0 work instructions 0 new work calls 0 new setup calls
+07 8 cases 28 → 28 sites 122 → 122 work instructions 0 new work calls 0 new setup calls
+08 8 cases 92 → 92 sites 540 → 540 work instructions 0 new work calls 0 new setup calls
+09 8 cases 8 → 8 sites 53 → 53 work instructions 0 new work calls 0 new setup calls
+10 8 cases 0 → 0 sites 0 → 0 work instructions 0 new work calls 0 new setup calls
+11 13 cases 1 → 1 sites 5 → 5 work instructions 0 new work calls 0 new setup calls
+12 24 cases 55 → 55 sites 289 → 289 work instructions 0 new work calls 0 new setup calls

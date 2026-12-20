@@ -1,0 +1,5 @@
+base {"forms":63,"raw":108,"helpers":48,"sites":82,"parents":25,"instructions":472,"added":0,"addedHelpers":0}
+plus {"forms":73,"raw":126,"helpers":53,"sites":92,"parents":27,"instructions":543,"added":12,"addedHelpers":7}
+base3 {"forms":16,"raw":27,"helpers":11,"sites":18,"parents":10,"instructions":151,"added":0,"addedHelpers":0}
+plus3 {"forms":20,"raw":34,"helpers":15,"sites":25,"parents":14,"instructions":207,"added":7,"addedHelpers":4}
+516096 occurrence comparisons, including 73728 Brotli comparisons

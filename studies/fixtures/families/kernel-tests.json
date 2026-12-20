@@ -1,0 +1,200 @@
+[
+  {
+    "target": "s01.l22",
+    "fast": 620,
+    "fallback": 328,
+    "traps": 144,
+    "skipped": 252,
+    "zero": 150,
+    "boundary": 135
+  },
+  {
+    "target": "s01.l27",
+    "fast": 647,
+    "fallback": 511,
+    "traps": 132,
+    "skipped": 42,
+    "zero": 150,
+    "boundary": 130
+  },
+  {
+    "target": "s01.l28",
+    "fast": 285,
+    "fallback": 908,
+    "traps": 179,
+    "skipped": 7,
+    "zero": 150,
+    "boundary": 146
+  },
+  {
+    "target": "s01.l29",
+    "fast": 735,
+    "fallback": 429,
+    "traps": 147,
+    "skipped": 36,
+    "zero": 150,
+    "boundary": 132
+  },
+  {
+    "target": "s01.l30",
+    "fast": 615,
+    "fallback": 366,
+    "traps": 178,
+    "skipped": 219,
+    "zero": 150,
+    "boundary": 147
+  },
+  {
+    "target": "s02.l113",
+    "fast": 764,
+    "fallback": 170,
+    "traps": 170,
+    "skipped": 266,
+    "zero": 0,
+    "boundary": 132
+  },
+  {
+    "target": "s02.l116",
+    "fast": 747,
+    "fallback": 110,
+    "traps": 110,
+    "skipped": 343,
+    "zero": 0,
+    "boundary": 103
+  },
+  {
+    "target": "s04.l12",
+    "fast": 443,
+    "fallback": 673,
+    "traps": 60,
+    "skipped": 84,
+    "zero": 150,
+    "boundary": 132
+  },
+  {
+    "target": "s04.l18",
+    "fast": 298,
+    "fallback": 900,
+    "traps": 184,
+    "skipped": 2,
+    "zero": 150,
+    "boundary": 149
+  },
+  {
+    "target": "s04.l20",
+    "fast": 623,
+    "fallback": 371,
+    "traps": 183,
+    "skipped": 206,
+    "zero": 150,
+    "boundary": 147
+  },
+  {
+    "target": "s04.l30",
+    "fast": 578,
+    "fallback": 552,
+    "traps": 80,
+    "skipped": 70,
+    "zero": 150,
+    "boundary": 111
+  },
+  {
+    "target": "s05.l256",
+    "fast": 218,
+    "fallback": 807,
+    "traps": 807,
+    "skipped": 175,
+    "zero": 150,
+    "boundary": 125
+  },
+  {
+    "target": "s05.l263",
+    "fast": 666,
+    "fallback": 93,
+    "traps": 93,
+    "skipped": 441,
+    "zero": 0,
+    "boundary": 111
+  },
+  {
+    "target": "s07.l28",
+    "fast": 477,
+    "fallback": 691,
+    "traps": 121,
+    "skipped": 32,
+    "zero": 150,
+    "boundary": 139
+  },
+  {
+    "target": "s07.l35",
+    "fast": 502,
+    "fallback": 647,
+    "traps": 36,
+    "skipped": 51,
+    "zero": 150,
+    "boundary": 114
+  },
+  {
+    "target": "s07.l36",
+    "fast": 469,
+    "fallback": 617,
+    "traps": 28,
+    "skipped": 114,
+    "zero": 150,
+    "boundary": 107
+  },
+  {
+    "target": "s08.l152",
+    "fast": 628,
+    "fallback": 355,
+    "traps": 355,
+    "skipped": 217,
+    "zero": 150,
+    "boundary": 147
+  },
+  {
+    "target": "s08.l154",
+    "fast": 502,
+    "fallback": 152,
+    "traps": 152,
+    "skipped": 546,
+    "zero": 0,
+    "boundary": 133
+  },
+  {
+    "target": "s08.l169",
+    "fast": 643,
+    "fallback": 112,
+    "traps": 112,
+    "skipped": 445,
+    "zero": 0,
+    "boundary": 116
+  },
+  {
+    "target": "s12.l138",
+    "fast": 245,
+    "fallback": 145,
+    "traps": 145,
+    "skipped": 810,
+    "zero": 150,
+    "boundary": 111
+  },
+  {
+    "target": "s12.l158",
+    "fast": 469,
+    "fallback": 184,
+    "traps": 184,
+    "skipped": 547,
+    "zero": 0,
+    "boundary": 134
+  },
+  {
+    "target": "s12.l195",
+    "fast": 640,
+    "fallback": 95,
+    "traps": 95,
+    "skipped": 465,
+    "zero": 0,
+    "boundary": 111
+  }
+]

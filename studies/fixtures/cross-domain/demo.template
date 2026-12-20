@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Wasm / Transfer</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f5ef;color:#1b3434;font:16px/1.5 system-ui,sans-serif}main{max-width:980px;padding:24px 4% 46px;margin:auto}
+header,.line{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{font:600 13px ui-monospace,monospace;letter-spacing:.06em;border-bottom:1px solid #bfccc7;padding-bottom:12px}
+button,select{color:inherit;background:#fafbf8;padding:10px;border-radius:7px;border:1px solid #acbbb6;font:inherit;max-width:100%}button{cursor:pointer}
+h1{font-size:clamp(32px,4.8vw,50px);line-height:1.1;letter-spacing:-.04em;margin:30px 0 10px}h2{font-size:20px;line-height:1.3;margin:0}p{margin:12px 0;max-width:78ch}
+section{background:white;border:1px solid #d9ded5;border-radius:12px;margin:22px 0;padding:clamp(14px,3vw,26px)}input{width:100%;accent-color:#14695d;margin:9px 0}output,b{font-variant-numeric:tabular-nums}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:15px;margin:12px 0}th,td{text-align:right;padding:10px 6px;border-bottom:1px solid #d9e1de}th:first-child,td:first-child{text-align:left}th{color:#4a6160;font-size:14px;font-weight:500}.win{background:#e2f4e9;font-weight:600;color:#115749}small,.note{font-size:14px;color:#4c6260}
+.xy{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin:10px 0}#eq{border-radius:8px;background:#eaf1f2;padding:14px;font-weight:600}#result{font-size:20px;color:#14695d}
+#tiles{display:grid;grid-template-columns:repeat(5,1fr);gap:7px;margin:16px 0}#tiles button{padding:10px 0;line-height:1.4;border-color:#d1ddd7}#tiles button[aria-pressed=true]{outline:2px solid #0c6555;outline-offset:1px}#tiles b{display:block}#tiles button.saving{background:#cef0df}
+#source{overflow-wrap:anywhere}#matrix td:not(:first-child){text-align:center}#matrix th:not(:first-child){text-align:center}
+@media(max-width:580px){table,th{font-size:12px}td,th{padding:8px 3px}#matrix th:first-child{max-width:100px}#tiles button{font-size:14px}#tiles{gap:5px}}
+</style>
+<main>
+<header>WASM / TRANSFER 01<button id="lang">Русский</button></header>
+<h1 data-t="title"></h1><p data-t="intro"></p>
+<section>
+<div class="line"><h2 data-t="budget"></h2><b id="cap"></b></div>
+<input type="range" min="1" max="6" value="3" id="budget" aria-label="Operation limit">
+<table><thead><tr><th data-t="training"></th><th data-t="cost"></th><th data-t="bytes"></th><th data-t="met"></th></tr></thead><tbody id="overview"></tbody></table>
+<p class="note" data-t="rule"></p></section>
+<section>
+<h2 data-t="live"></h2><p class="note" data-t="click"></p><div id="tiles"></div>
+<div class="line"><b id="task"></b><span id="result"></span></div>
+<div class="xy"><label>X · <output id="xv"></output><input id="x" type="range" min="0" max="255" value="60"></label>
+<label>Y · <output id="yv"></output><input id="y" type="range" min="0" max="255" value="134"></label></div>
+<div id="eq" aria-live="polite"></div><p id="source"></p>
+</section>
+<section><h2 data-t="origins"></h2>
+<p data-t="how"></p><table id="matrix"></table><p class="note" data-t="matrix"></p>
+</section><p data-t="blind"></p><p class="note" data-t="limit"></p>
+</main>
+<script>
+const data=__DATA__
+const copy={
+en:{title:'What carries over between domains?',intro:'A second agent chose 25 tasks across five domains. Fifteen trained the planner. Ten stayed unseen. Other-domain examples reduced the total expression cost by 12%. The resulting binaries were slightly larger.',budget:'New operations allowed per task',training:'Training added',cost:'Total cost',bytes:'Bytes',met:'Within limit',modes:['None','Same domain','Other domains','All domains'],rule:'One primitive or helper call costs one. Inputs and constants are free. These counts describe new expression code, not execution time. All ten can be built without a limit.',live:'Run two versions on the same input',click:'Pick a task. Each tile shows the cost before and after training on other domains. Green means fewer new operations.',eq:'Original bank',other:'Other domains',used:'Executed helpers from training',none:'No new helper from a different domain ran.',origins:'Where did the savings come from?',how:'Each row adds just one source domain. Columns represent targets. Numbers show operations saved across two held-out tasks per target.',domains:['Raster','Warehouse','Text','Grid','Scores'],from:'Source ↓',matrix:'Column order matches the rows. The diagonal measures same-domain transfer. Combining domains can change the chosen plan.',blind:'When the planner saw only outputs, every training condition solved the same two tasks, kit counting and the narrow-loss bonus.',limit:'This page runs the linked Wasm and its instrumented twin on two unsigned bytes. Each tested implementation passed all 65,536 input pairs. No held-out task was used for learning.',titles:['Linear light','Rounded overlay','Complete kits','Dispatch with reserve','Find line feed','ASCII equality ignoring case','Steps to a rectangle','Tiled cell address','Narrow-loss bonus','Points to win'],helpers:{t06:'Warehouse · unfilled units',t13:'Text · decode two-byte UTF-8',t23:'Scores · game winner'}},
+ru:{title:'Что переносится между областями?',intro:'Другой агент выбрал 25 задач из пяти областей. Пятнадцать использовались для обучения, десять остались для проверки. Обучение на других областях уменьшило число новых операций на 12%. Размер программ немного вырос.',budget:'Лимит новых операций на задачу',training:'Обучение',cost:'Операций',bytes:'Байт',met:'В лимите',modes:['Исходная память','Своя область','Другие области','Все области'],rule:'Примитив или вызов функции стоит одну операцию. Аргументы и константы бесплатны. Метрика оценивает новый код выражения. Без лимита решаются все десять задач.',live:'Сравнение двух программ на одних данных',click:'Выберите задачу. Числа показывают стоимость до и после обучения на других областях. Зелёный цвет означает экономию.',eq:'Исходная память',other:'Другие области',used:'Вызванные функции из обучения',none:'Функции из других областей не вызывались.',origins:'Какие области помогли?',how:'Каждая строка добавляет одну область обучения. Столбцы соответствуют областям проверки. Числа показывают экономию операций на двух задачах каждого столбца.',domains:['Растр','Склад','Текст','Сетка','Счёт'],from:'Источник ↓',matrix:'Строки и столбцы идут в одном порядке. Диагональ показывает эффект обучения внутри области. При объединении областей план может измениться.',blind:'Когда планировщик видел только результаты, все варианты памяти решили те же две задачи — подсчёт комплектов и бонус за небольшое отставание.',limit:'Здесь исполняется Wasm и его версия с трассировкой. Каждая проверенная реализация прошла все 65 536 пар входных байтов. Контрольные задачи в обучении не участвовали.',titles:['Линейный свет','Наложение с округлением','Число комплектов','Отгрузка с резервом','Поиск перевода строки','Сравнение ASCII без учёта регистра','Шаги до прямоугольника','Адрес ячейки в блоках','Бонус за отставание','Очки до победы'],helpers:{t06:'Склад · недостающие единицы',t13:'Текст · декодирование двух байтов UTF-8',t23:'Счёт · определение победителя'}}}
+const el=id=>document.getElementById(id),keys=['base','same','other','all']
+let lang='en',index=6
+const memory=new WebAssembly.Memory({initial:1})
+let hits=[]
+const mods=Object.fromEntries(Object.entries(data.bins).map(([id,b])=>[id,new WebAssembly.Instance(new WebAssembly.Module(Uint8Array.from(atob(b),x=>x.charCodeAt(0))),{env:{memory},trace:{hit:i=>hits[i]=(hits[i]||0)+1}}).exports]))
+function measure(){
+ const t=copy[lang],limit=+el('budget').value
+ el('cap').textContent=limit
+ el('overview').innerHTML=keys.map((k,i)=>'<tr><td>'+t.modes[i]+'</td><td>'+data.totals[k].cost+'</td><td>'+data.totals[k].bytes+'</td><td>'+data.totals[k].thresholds[limit-1]+' / 10</td></tr>').join('')
+}
+function run(){
+ const t=copy[lang],a=data.sets.base[index],b=data.sets.other[index]
+ const x=+el('x').value,y=+el('y').value
+ el('xv').value=x;el('yv').value=y
+ const one=mods[a.app].apply(x,y),two=mods[b.app].apply(x,y)
+ hits=[]
+ const check=mods[b.app+'-trace'].apply(x,y)
+ if(one!==two||two!==check)throw Error('mismatch')
+ el('result').textContent='f('+x+', '+y+') = '+one
+ el('eq').textContent=t.eq+' · '+one+'   /   '+t.other+' · '+two
+ el('task').textContent=a.id+' · '+t.titles[index]
+ const uses=data.links[b.app].flatMap((k,i)=>k.startsWith('t')&&hits[i]?[t.helpers[k]+' × '+hits[i]]:[])
+ el('source').textContent=uses.length?t.used+' · '+uses.join(' / '):t.none
+ for(let i=0;i<10;i++)el('tile'+i).setAttribute('aria-pressed',String(i===index))
+}
+function setup(){
+ const t=copy[lang]
+ document.documentElement.lang=lang
+ document.querySelectorAll('[data-t]').forEach(x=>x.textContent=t[x.dataset.t])
+ el('lang').textContent=lang==='en'?'Русский':'English'
+ el('tiles').innerHTML=data.sets.base.map((r,i)=>'<button id="tile'+i+'" class="'+(r.cost>data.sets.other[i].cost?'saving':'')+'">'+r.id+'<b>'+r.cost+' → '+data.sets.other[i].cost+'</b></button>').join('')
+ for(let i=0;i<10;i++)el('tile'+i).onclick=()=>{index=i;run()}
+ el('matrix').innerHTML='<tr><th>'+t.from+'</th>'+t.domains.map((x,i)=>'<th>'+(i+1)+'</th>').join('')+'</tr>'+data.matrix.map((row,i)=>'<tr><td>'+(i+1)+' · '+t.domains[i]+'</td>'+row.map(x=>'<td class="'+(x?'win':'')+'">'+x+'</td>').join('')+'</tr>').join('')
+ measure();run()
+}
+el('budget').oninput=measure;el('x').oninput=run;el('y').oninput=run
+el('lang').onclick=()=>{lang=lang==='en'?'ru':'en';setup()}
+setup()
+</script></html>

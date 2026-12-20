@@ -1,0 +1,8 @@
+(require :asdf)
+(asdf:load-asd (truename "wasm-retrieval-run.asd"))
+(asdf:load-system "wasm-retrieval-run")
+(dolist (file '("base" "meter" "induce" "interface"))
+  (load (format nil "~a.lisp" file)))
+(dolist (dir '("opaque" "metered" "compiled" "blind"))
+  (ensure-directories-exist (format nil "~a/out" dir)))
+(od-run)
