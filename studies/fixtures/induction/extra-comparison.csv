@@ -1,0 +1,5 @@
+id,name,ins,tests,beforeStatic,afterStatic,netIns,before,loopOnly,seeded,literal,free,only,after,netWork,sites,used,calls,miss,bytes
+06,qoi-wasm,262,3,46,46,0,46,46,46,46,46,46,46,0,0,0,0,0,0
+08,wasm-diff,26081,3,5743,8618,2875,2615,2615,3725,3478,3782,3749,3761,1146,366,166,337295,275,12517
+09,mandelbrot-wasm,7605,3,2022,2570,548,312,312,419,370,419,419,419,107,88,16,660379,0,2981
+12,h3-wasm,26296,16,3411,4225,814,35,35,35,35,35,35,35,0,123,0,0,0,4904

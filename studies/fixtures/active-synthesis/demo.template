@@ -1,0 +1,70 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1">
+<title>Executable memory · Активный синтез</title>
+<style>
+:root{color-scheme:light dark;--accent:light-dark(#08685c,#65dfc8);--tint:color-mix(in srgb,var(--accent) 9%,transparent);--line:color-mix(in srgb,CanvasText 16%,transparent)}
+body{font:16px/1.55 system-ui;margin:2em auto;max-width:900px;padding:0 5%}button,select,input{max-width:100%;box-sizing:border-box;border:1px solid var(--line);padding:.4em;border-radius:.45em;font:inherit}button,select{cursor:pointer}input{width:5em}section,header{display:flex;flex-wrap:wrap;gap:.75em;align-items:center}header{justify-content:space-between;color:var(--accent)}h1{font-size:clamp(26px,5vw,44px);line-height:1.1;letter-spacing:-.035em}h2{font-size:1.3rem;margin:1.6em 0 .5em}table{width:100%;font-size:.91em;border-collapse:collapse;font-variant-numeric:tabular-nums}th,td{padding:.5em .2em;text-align:right;border-bottom:1px solid var(--line)}th:first-child,td:first-child{text-align:left}article{background:var(--tint);border-radius:.65em;padding:1em;margin:.7em auto}pre{white-space:pre-wrap;overflow-wrap:anywhere}output,b{color:var(--accent)}output{font:bold 1.15em monospace}small{display:block;margin:.7em auto}select{min-width:0}article p{margin:0} @media(max-width:530px){table{font-size:.76em}}</style>
+<header><b>WASM  /  02</b><button id="language">Русский</button></header>
+<h1 id="heading"></h1><p id="intro"></p><h2 id="active"></h2><table id="query"></table><small id="denom"></small>
+<section><select id="task" aria-label="Task"></select><select id="arm" aria-label="Strategy"></select><select id="seed" aria-label="Trial"></select></section>
+<article><p id="info"></p><pre id="trace"></pre></article>
+<h2 id="index"></h2><table id="lookup"></table><small id="caveat"></small>
+<h2 id="image"></h2><p id="jit"></p>
+<section><select id="function" aria-label="Export"></select><label>x <input id="x" type=number min=0 max=255 value=168></label><label>y <input id="y" type=number min=0 max=255 value=37></label><output id="out"></output></section>
+<article><p id="purpose"></p><pre id="code"></pre><p id="opt"></p></article>
+<small id="footer"></small>
+<script>
+const D=DATA_HERE
+const module2=new WebAssembly.Module(Uint8Array.from(atob(D.binary),c=>c.charCodeAt(0)))
+const memory=JSON.parse(new TextDecoder().decode(WebAssembly.Module.customSections(module2,'cl.memory.v1')[0]))
+const api=new WebAssembly.Instance(module2).exports
+const $=id=>document.getElementById(id),val=id=>$(id).value,put=(id,s)=>$(id).textContent=s
+let ru=false
+const l=(a,b)=>ru?b:a
+function opts(id,values,labels,start){
+ const prev=val(id)
+ $(id).innerHTML=values.map((v,i)=>'<option value="'+v+'">'+labels[i]+'</option>').join('')
+ $(id).value=values.includes(prev)?prev:start
+}
+function table(id,rows){$(id).innerHTML=rows.map((row,i)=>'<tr>'+row.map(c=>i?'<td>'+c+'</td>':'<th>'+c+'</th>').join('')+'</tr>').join('')}
+function render(){
+ document.documentElement.lang=ru?'ru':'en'
+ put('language',l('Русский','English'))
+ put('heading',l('From eight observations to executable memory','От восьми наблюдений к исполняемой памяти'))
+ put('intro',l('An external planner chooses the next input, compiles a hypothesis and submits it once. Only verified routines enter the image.','Внешний планировщик выбирает следующий вход, компилирует гипотезу и отправляет её на проверку один раз. В образ попадают только проверенные решения.'))
+ put('active',l('01  Oracle queries','01  Запросы к оракулу'))
+ const names=l(['Random','Literals','Earlier bank','Behavior','Shuffled','Ascending','Powers first'],['Случайно','Константы','Старая память','Поведение','Перемешано','По порядку','Степени 2'])
+ table('query',[l(['Method','Verified','All queries','Matched'],['Метод','Решено','Запросы','Общие']),...D.stats.map((s,i)=>[names[i],s.verified+'/100',s.total,s.allMatched])])
+ put('denom',l('Ten tasks × ten seeds. The last column totals queries for the 75 trials every method solved. Ordered baselines were added after the first run.','Десять задач × десять запусков. Последний столбец учитывает 75 общих верных решений. Два последних метода добавлены после первого опыта.'))
+ opts('task',D.ids,D.ids.map((id,i)=>id+' · '+l(D.titles[i],['Линейный свет','Наложение','Комплекты','Отгрузка','Перевод строки','Регистр ASCII','Расстояние','Адрес ячейки','Бонус','Осталось очков'][i])),'t14')
+ opts('arm',D.stats.map(s=>s.arm),names,'semantic')
+ const ns=Array.from({length:10},(_,i)=>String(i+1))
+ opts('seed',ns,ns.map(i=>l('Trial ','Запуск ')+i),'1')
+ put('index',l('02  Search among 1,285 functions','02  Поиск среди 1 285 функций'))
+ table('lookup',[l(['Index','Top 1','Top 5'],['Индекс','Топ 1','Топ 5']),...Object.values(D.retrieval).map(([a,b],i)=>[l(['Bytes','WAT','WAT with callees','Behavior','Behavior + WAT'],['Байты','WAT','WAT с вызовами','Поведение','Поведение + WAT'])[i],a+'/10',b+'/10'])])
+ put('caveat',l('Ten alternative builds of five functions. The scores use short sequences of bytes or instructions and 64 observed outputs. No neural model was trained.','Десять вариантов пяти функций. Для поиска применены короткие последовательности байтов или инструкций и 64 результата. Нейросеть не обучалась.'))
+ put('image',l('03  Run the second generation','03  Запуск второго поколения'))
+ put('jit',l('The tile address routine saw y = 37 in 3,584 of 4,096 calls. The planner folded that value and preserved a general path. Change y to take the fallback.','В 3 584 из 4 096 вызовов адресации карты y = 37. Планировщик подставил это значение и сохранил общий путь. Измените y, чтобы его вызвать.'))
+ const keys=memory.entries.map(r=>r.name)
+ opts('function',keys,keys.map(k=>k+' · '+(k[0]==='k'?l('fragment','фрагмент'):l('routine','процедура'))),'t20')
+ put('footer',l('The live result comes from the embedded Wasm image. Fragments have recorded behavior. Independent verification covers the eight original routines on byte pairs.','Результат вычисляет встроенный образ Wasm. Для фрагментов записано поведение. Восемь исходных процедур проверены независимо на всех парах байтов.'))
+ inspect();run()
+}
+function inspect(){
+ const a=D.trials.filter(t=>t.arm===val('arm')&&t.id===val('task'))[+val('seed')-1]
+ put('info',a.n+l(' queries · ',' запросов · ')+l(a.outcome,({verified:'проверено',abstain:'нет решения',budget:'исчерпан лимит',rejected:'отклонено'})[a.outcome]))
+ put('trace',a.flow.map(([k,n])=>l(k,D.labels[k]||k)+' × '+n).join(' → '))
+}
+function run(){
+ const u=id=>Math.max(0,Math.min(255,Math.trunc(+val(id)||0)))
+ const x=u('x'),y=u('y'),name=val('function'),rec=memory.entries.find(r=>r.name===name)
+ put('out','→ '+api[name](x,y))
+ const src=memory.sources.find(t=>t.id===rec.origin)
+ put('purpose',src.id+' · '+src.title+' · '+rec.min+' … '+rec.max)
+ put('code',rec.expression)
+ put('opt',name==='t20'?(y===37?l('Specialized path','Специализированный путь'):l('Generic path','Общий путь'))+' · '+l('Original','Исходное значение')+' = '+api.fallback(x,y):l('Pure function','Чистая функция'))
+}
+$('language').onclick=()=>{ru=!ru;render()}
+for(const key of ['arm','seed','task'])$(key).oninput=inspect
+for(const key of ['x','y','function'])$(key).oninput=run
+render()
+</script></html>

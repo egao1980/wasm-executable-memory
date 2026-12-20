@@ -1,0 +1,19 @@
+{
+  "D": {
+    "package": "brotli-wasm",
+    "version": "3.0.1",
+    "url": "https://registry.npmjs.org/brotli-wasm/-/brotli-wasm-3.0.1.tgz",
+    "npmIntegrity": "sha512-U3K72/JAi3jITpdhZBqzSUq+DUY697tLxOuFXB+FpAE/Ug+5C3VZrv4uA674EUZHxNAuQ9wETXNqQkxZD6oL4A==",
+    "path": "package/pkg.web/brotli_wasm_bg.wasm",
+    "sha256": "9ef0a025046bf7d87b7cdb8eac3f73a5c8fea2f1adb848cc9768345573fcd8a9",
+    "license": "Apache-2.0",
+    "repository": "git+ssh://git@github.com/httptoolkit/brotli-wasm.git",
+    "revision": "9321f44f3df559b564fe08ce625bb51d70ac9ddc",
+    "licenseFiles": [
+      "D-LICENSE"
+    ],
+    "maskedSha256": "2ed58a713f0be65d9e1c951d783a56c78cdf6c32a019206d105a33ac05a2aecc",
+    "originalCodeUnchanged": true,
+    "codeSha256": "36a9da7f4b652bcb855e4ee567011ea884594c2d9dcef0d5bc669a94dd9db464"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "id": "12",
+  "before": 7815,
+  "after": 8092,
+  "functions": 283,
+  "forms": 378,
+  "outerForms": 259,
+  "outerSites": 620,
+  "outerFunctions": 157,
+  "eligible": 3906,
+  "instructions": 26296,
+  "comparisons": 225792,
+  "fixed": {
+    "forms": 100,
+    "forms3": 8,
+    "raw": 440,
+    "sites": 382,
+    "helpers": 95,
+    "parents": 133,
+    "ins": 2017
+  },
+  "growing": {
+    "forms": 101,
+    "forms3": 8,
+    "raw": 441,
+    "sites": 383,
+    "helpers": 96,
+    "parents": 133,
+    "ins": 2022
+  }
+}

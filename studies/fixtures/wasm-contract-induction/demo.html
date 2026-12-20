@@ -1,0 +1,55 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Wasm · Contract induction</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f4ee;color:#162f35;font:16px/1.5 system-ui,sans-serif}main{max-width:920px;margin:auto;padding:4vw 20px}header,.row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}header{font:600 13px monospace;letter-spacing:1px;color:#136559}h1{font-size:clamp(29px,5vw,50px);letter-spacing:-.045em;line-height:1.06;margin:.6em 0 .3em}h2{font-size:22px;letter-spacing:-.03em;margin:.4em 0}p{max-width:78ch}button,input{border:1px solid #bbc8c8;border-radius:7px;padding:9px 13px;background:#fff;color:inherit;font:inherit}button{cursor:pointer}input{width:min(100%,400px);font-family:monospace}button:hover{border-color:#236a60}#seek{background:#155f54;color:white}section{padding:22px;margin:22px 0;background:#fff;border:1px solid #dddcd8;border-radius:16px}.bytes{display:grid;grid-template-columns:repeat(12,1fr);gap:4px;margin:16px 0}.bytes div{padding:5px 0;font:600 15px/1.5 monospace;background:#f2f6f5;border-radius:6px;text-align:center}.bytes .hot{background:#ffe3ae}.bytes .n{background:#a2e4d3}.bytes .y{background:#c2dbfc}small{display:block;font:12px/1.6 monospace;color:#405961}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:10px;margin:14px 0}.card{border-left:4px solid #158675;background:#f2f6f5;padding:12px;overflow-wrap:anywhere}.card b{font:600 22px monospace;display:block}#verdict{font-weight:650;color:#156052}.bar{display:grid;grid-template-columns:minmax(125px,1fr) 1.5fr 70px;align-items:center;gap:10px;margin:12px 0;font-size:14px}.track{background:#e6eced;height:12px;border-radius:5px;overflow:hidden}.fill{background:#168073;height:100%}footer{font-size:14px}a{color:#155f54}html[lang=en] [lang=ru],html[lang=ru] [lang=en]{display:none}@media(max-width:570px){.bytes{grid-template-columns:repeat(6,1fr)}section{padding:14px}}
+
+#flow{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:5px;margin:15px 0}.step{border-radius:8px;background:#daece8;padding:12px}.step:nth-child(2){background:#fbe2ad}.step:nth-child(3){background:#dee8fc}.step:nth-child(4){background:#eedff3}.step b{font-size:18px}#aux{font:14px/1.65 monospace;word-break:break-all}#visual{display:flex;gap:3px;height:12px}#visual div{border-radius:4px;min-width:5px}#status{font-weight:600;color:#1c6a57;margin:12px 0}#candidates{display:flex;gap:8px;flex-wrap:wrap}#candidates span{background:#f3e7e0;border-radius:5px;padding:5px 8px}#candidates span.ok{background:#daece8}
+
+.bytes{grid-template-columns:repeat(auto-fill,minmax(42px,1fr))}#same{width:auto}label{cursor:pointer}input[type=range]{accent-color:#155f54;vertical-align:middle}input[type=checkbox]{accent-color:#155f54}#visual{height:28px;margin:14px 0}#visual div{flex:1}code{font-size:14px}
+</style><main><header>WASM / 504 × 195 <button id="language">Русский</button></header>
+<h1><span lang="en">What does this function need?</span><span lang="ru">Что нужно этой функции?</span></h1>
+<p><span lang="en">The analyzer saw two integers and a trace of memory accesses. Moving one integer moved the first read. Changing the other changed the size of the work. Following pointers in the record revealed three buffers.</span><span lang="ru">Анализатор видел два числа и трассу обращений к памяти. При изменении одного числа смещался адрес первого чтения. От другого зависел объём работы. По указателям в записи нашлись три буфера.</span></p>
+<section><small>apple0-z007.wasm &nbsp; × &nbsp; p045-0.wasm</small>
+<h2><span lang="en">Run the inferred adapter</span><span lang="ru">Запуск восстановленного адаптера</span></h2>
+<p><span lang="en">This procedure expands three bytes per pixel into four. Both runs start with identical bytes. Give the two buffers the same address to see which results change.</span><span lang="ru">Процедура расширяет каждый пиксель с трёх байтов до четырёх. Начальные данные в двух запусках совпадают. Задайте двум буферам один адрес и сравните результаты.</span></p>
+<div class="row"><label>n = <b id="count"></b> <input type="range" id="size" min="1" max="12" value="5"></label><label><input type="checkbox" id="same" checked> x = y</label></div>
+<div id="flow"><div class="step">x → <span lang="en">read</span><span lang="ru">чтение</span><br><b id="read"></b></div><div class="step">y ← <span lang="en">write</span><span lang="ru">запись</span><br><b id="write"></b></div><div class="step">y → <span lang="en">read back</span><span lang="ru">чтение после записи</span><br><b id="back"></b></div><div class="step">z ← <span lang="en">write</span><span lang="ru">запись</span><br><b id="out"></b></div></div>
+<small><span lang="en">Original input colors</span><span lang="ru">Исходные цвета</span></small><div id="visual"></div>
+<small><span lang="en">Reference · separate buffers</span><span lang="ru">Эталон · раздельные буферы</span></small><div id="ref" class="bytes"></div>
+<small><span lang="en">Selected run · primary output</span><span lang="ru">Выбранный запуск · основной результат</span></small><div id="primary" class="bytes"></div>
+<small><span lang="en">Selected run · auxiliary output</span><span lang="ru">Выбранный запуск · дополнительный результат</span></small><div id="sink" class="bytes"></div>
+<div id="status" aria-live="polite"></div>
+<p><span lang="en">Orange marks bytes that differ from the separate run. The extra byte per pixel can overwrite the next input. A successful return alone misses this error.</span><span lang="ru">Оранжевым отмечены отличия от запуска с раздельными буферами. Дополнительный байт пикселя может затереть часть следующего пикселя. Успешный возврат не выявляет эту ошибку.</span></p>
+<button id="gate"><span lang="en">Try n = 65</span><span lang="ru">Проверить n = 65</span></button> <b id="trap"></b></section>
+<section><h2><span lang="en">What transferred across compilers?</span><span lang="ru">Что удалось перенести между компиляторами?</span></h2>
+<div class="bar"><div><span lang="en">Clear roles only</span><span lang="ru">Только однозначные роли</span></div><div class="track"><div class="fill" style="width:95.20833333333334%"></div></div><strong>914/960</strong></div><div class="bar"><div><span lang="en">Branch alternatives</span><span lang="ru">Варианты ветвей</span></div><div class="track"><div class="fill" style="width:98.95833333333334%"></div></div><strong>950/960</strong></div><div class="bar"><div><span lang="en">Other builds</span><span lang="ru">Другие сборки</span></div><div class="track"><div class="fill" style="width:100%"></div></div><strong>960/960</strong></div>
+<p><span lang="en">The first strategy declined 46 replacements. Trying alternative bindings on tied branches produced ten execution failures. Using unambiguous layouts from other builds resolved the ties in this corpus.</span><span lang="ru">Первая стратегия отклонила 46 замен. При переборе вариантов на неоднозначных ветвях десять замен не прошли проверку исполнением. В этом наборе неоднозначность удалось снять с помощью других сборок.</span></p>
+<p><span lang="en">252 of 504 procedures gave different results with equal buffer addresses. All count gates allowed 0 through 64. The measured limits apply to this benchmark and do not certify safe memory access.</span><span lang="ru">У 252 из 504 процедур результат менялся при совпадении адресов буферов. Все обёртки принимали длину от 0 до 64. Измеренные границы относятся к этому эксперименту и не гарантируют безопасность доступа к памяти.</span></p></section>
+<footer><a href="README.md">English</a> · <a href="README.ru.md">Русский</a> · <a href="contracts.json">contracts.json</a> · <a href="summary.csv">summary.csv</a></footer></main>
+<script>
+const $=id=>document.getElementById(id), ru=()=>document.documentElement.lang==='ru';
+const modules=["AGFzbQEAAAABDgJgA39/fwF/YAJ/fwF/AwMCAAEFBAEBAgIGCAF/AUGAgAgLBxMDBm1lbW9yeQIAAnNwAwABZgABCvsDAo8CAQR/IwBBIGshAyADIAA2AhwgAyABNgIYIAMgAjYCFCADIAMoAhw2AhAgAyADKAIYNgIMIAMgAygCFEEDbDYCCCADQQA2AgQCQANAIAMoAgRBA2wgAygCCEhBAXFFDQEgAygCECADKAIEQQNsQQJqai0AACEEIAMoAgwgAygCBEECdEEAamogBDoAACADKAIQIAMoAgRBA2xBAWpqLQAAIQUgAygCDCADKAIEQQJ0QQFqaiAFOgAAIAMoAhAgAygCBEEDbEEAamotAAAhBiADKAIMIAMoAgRBAnRBAmpqIAY6AAAgAygCDCADKAIEQQJ0QQNqakH/AToAACADIAMoAgRBAWo2AgQMAAsLQQAPC+cBAQl/IAFBwABLBEAACyAAKAIAIAFBAXFHBEAACyAAKAIABEAgACgCCCICIAFqIAAoAgRHBEAACwUgACgCBCECCyAAQQhqIAAoAgBBCGxqIQAgACgCBCABRwRAAAsgACgCACEEIABBCGohACAAKAIEIQMgAkGAEGtB4MQDSwRAAAsgA0GAEGtB4MQDSwRAAAsgBEGAEGtB4MQDSwRAAAsgAiADIAEQACEKAkADQCAHIAFPDQEgByEIIAQgCGogAyAIai0AACACIAhqLQAAaiACIAhqLQAAajoAACAHQQFqIQcMAAsLIAoL","AGFzbQEAAAABEAJgAn9/AX9gBH9/f38Cf38CGgIEd2lyZQZtZW1vcnkCAQICBHdpcmUBZgAAAwIBAQcHAQNydW4AAQrHAQHEAQEBf0GAgARBgOAAQYAQ/AoAAEGA4ABBwQFBgBD8CwAgAkECcEEARgRAQYDgAEEANgIAQYTgACAANgIAQYjgACADNgIAQYzgACACNgIAQZTgACABNgIACyACQQJwQQFGBEBBgOAAQQE2AgBBhOAAIAAgAmo2AgBBiOAAIAA2AgBBkOAAIAM2AgBBlOAAIAI2AgBBnOAAIAE2AgALQYDgACACEABBgOAAQYCABEGAEPwKAABBgIAEQQBBgBD8CwAgAS0AAAs="].map(s=>new WebAssembly.Module(Uint8Array.from(atob(s),c=>c.charCodeAt(0))));
+const hex=x=>x.toString(16).padStart(2,'0');
+const input=Array.from({length:195},(_,i)=>(37+i*79+i*i*5)%256);
+function call(n,same){
+ const wire=new WebAssembly.Instance(modules[0]).exports;
+ const app=new WebAssembly.Instance(modules[1],{wire}).exports;
+ const mem=new Uint8Array(wire.memory.buffer,0,65536),x=18432,y=same?x:32768,z=49152;
+ mem.fill(193);mem.set(input,x);mem.set(input,32768);
+ const result=app.run(x,y,n,z);
+ return {primary:[...mem.slice(y,y+4*n)],sink:[...mem.slice(z,z+n)],result};
+}
+function draw(){
+ const n=+$('size').value,a=call(n,false),b=call(n,$('same').checked);
+ $('count').textContent=n;$('read').textContent='3n = '+3*n;$('write').textContent='4n = '+4*n;
+ $('back').textContent=$('out').textContent='n = '+n;
+ $('visual').innerHTML=Array.from({length:n},(_,i)=>'<div style="background:#'+input.slice(3*i,3*i+3).map(hex).join('')+'"></div>').join('');
+ let diff=0;
+ function show(id,values,ref){$(id).innerHTML=values.map((v,i)=>{const changed=v!==ref[i];diff+=+changed;return '<div class="'+(changed?'hot':'')+'">'+hex(v)+'</div>'}).join('')}
+ show('ref',a.primary,a.primary);show('primary',b.primary,a.primary);show('sink',b.sink,a.sink);
+ $('status').textContent=(ru()?'Изменилось байтов в двух буферах — ':'Changed bytes across both outputs · ')+diff+' / '+5*n+' · '+(ru()?'возврат ':'return ')+b.result[0];
+}
+$('size').oninput=$('same').onchange=draw;
+$('language').onclick=()=>{document.documentElement.lang=ru()?'en':'ru';$('language').textContent=ru()?'English':'Русский';$('trap').textContent='';draw()};
+$('gate').onclick=()=>{try{call(65,false);$('trap').textContent='OK'}catch(e){if(!(e instanceof WebAssembly.RuntimeError))throw e;$('trap').textContent=ru()?'Ловушка Wasm':'Wasm trap'}};
+draw();
+</script>

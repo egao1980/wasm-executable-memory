@@ -1,0 +1,12 @@
+7 × 32 = 224 pairs; 18 passed 33 screening probes.
+Validation cases per shortlisted pair 131293 ; extractions checked against reference: 5121714
+4 => 309,2287
+23 => 1480,2268,2272,2274
+24 => none
+29 => 1520,2266,2273,2277
+46 => 1465
+54 => 1969,2267,2270,2275
+65 => 2290,2291,2292
+Maximum helper also agreed on 131293 two-input cases.
+Relinked comparisons 1575516 actual shared calls { catmull_rom: 656465, triangle: 656465, max_prefer_first: 262586 }
+Same value, different memory writes on 0.25: { y: 0, changes: [] } { y: 0, changes: [ [ 1048574, 0, 128 ], [ 1048575, 0, 123 ] ] }

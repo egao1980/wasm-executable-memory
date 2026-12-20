@@ -1,0 +1,285 @@
+{
+  "01": {
+    "package": "levenshtein-wasm",
+    "version": "1.2.0",
+    "url": "https://registry.npmjs.org/levenshtein-wasm/-/levenshtein-wasm-1.2.0.tgz",
+    "npmIntegrity": "sha512-zV9idX7g55hk01Ous3+/K+GGq047mk0Ws8BgTz3Ec1ZXBQlzvqLZlSAVvHAsX9oweQzwpqakCsIcht6SfADXWg==",
+    "path": "package/build/optimized.wasm",
+    "sha256": "787959bde2695ac32a0ee4bb92350f6568139c75f120012770fb3de012919736",
+    "license": "MIT",
+    "domain": "string-similarity",
+    "licenseFiles": [
+      "01-package_LICENSE"
+    ],
+    "repository": {
+      "url": "git@github.com:kyranet/levenshtein-wasm.git",
+      "type": "git"
+    },
+    "maskedSha256": "62fad572722acda142939c625a774c31cd26761f3ff5ff7053bfb80e02cc617a",
+    "originalCodeUnchanged": true,
+    "codeSha256": "53810a42d295a4dd6a6f0d1f699711bb256cf76876c40a101e365c6a6adf107d",
+    "original": "01.wasm",
+    "revision": null,
+    "archiveIntegrityVerified": true
+  },
+  "02": {
+    "package": "base64-wasm",
+    "version": "0.2.1",
+    "url": "https://registry.npmjs.org/base64-wasm/-/base64-wasm-0.2.1.tgz",
+    "npmIntegrity": "sha512-YM4cjYOW9EdhnMOVupAS9N7TjOPZWziq2ZrIzQlodQOvd4wMvLqkjYImD2nJgRqa45iCDvLDn6bPM5KwerIbYA==",
+    "path": "package/base64.wasm",
+    "sha256": "2abbef658f12a71b4e3e476872f75c874d34181c0936cbbcde9da7ca25831b23",
+    "license": "MIT",
+    "domain": "binary-to-text",
+    "licenseFiles": [
+      "02-package_LICENSE"
+    ],
+    "repository": {
+      "url": "git+https://github.com/little-core-labs/base64-wasm.git",
+      "type": "git"
+    },
+    "maskedSha256": "926c58932a62552d31f6ac92c6d0e24de26a9cad3427ba76da6435c4934b0ed8",
+    "originalCodeUnchanged": true,
+    "codeSha256": "7966c2436d7d00105b5223c8213afc9c6145724e2c05aaf28b54afedc513e361",
+    "original": "02.wasm",
+    "revision": "77b58963a4247023d4486d51fd164b996221dfc5",
+    "archiveIntegrityVerified": true
+  },
+  "03": {
+    "package": "kissfft-wasm",
+    "version": "2.0.1",
+    "url": "https://registry.npmjs.org/kissfft-wasm/-/kissfft-wasm-2.0.1.tgz",
+    "npmIntegrity": "sha512-M8VY+stFxFxzmAM3BmywQ108a7bwfBZWL7PytAYw49U2nJ9v9nUEug9uTogo9QRXQgsGOc0idQfC1asmPsvF1Q==",
+    "path": "package/lib/kissfft.wasm",
+    "sha256": "c1a03390ade32bcfc4c4143796f7510c0fec06b59d42840591ad4721fe93caf4",
+    "license": "MIT",
+    "domain": "digital-signal-processing",
+    "licenseFiles": [
+      "03-package_LICENSE"
+    ],
+    "repository": {
+      "url": "git+https://github.com/iVilja/kissfft-wasm.git",
+      "type": "git"
+    },
+    "maskedSha256": "cff568840fea2020481d5af1bb463c680d4d6733ddd9dbdc208d17917116537d",
+    "originalCodeUnchanged": true,
+    "codeSha256": "46db49c958b79928c8a831ff969c25824b8bd220808a9dc89ec0209da103c43a",
+    "original": "03.wasm",
+    "revision": "751c35a6df24e789b3b97404644e13683d78acfa",
+    "archiveIntegrityVerified": true,
+    "codeSectionCopy": true
+  },
+  "04": {
+    "package": "qrcode-wasm",
+    "version": "1.2.0",
+    "url": "https://registry.npmjs.org/qrcode-wasm/-/qrcode-wasm-1.2.0.tgz",
+    "npmIntegrity": "sha512-L3Yd4t1qd+s2ziCkDSONltZKfOh4/TFw30Vn//xrmBw5isjH9uu4vv2dIwD4e91ooWKtP5OWwepSKxbE4FNQMw==",
+    "path": "package/dist/main.wasm",
+    "sha256": "2775f8d02956da12362c82690f8e1add4b34a5fa03a15d598f970a119cfdc30b",
+    "license": "MIT",
+    "domain": "barcode-generation",
+    "licenseFiles": [
+      "04-license-metadata.json"
+    ],
+    "repository": {
+      "url": "git+https://github.com/wawrzy/qrcode-wasm.git",
+      "type": "git"
+    },
+    "maskedSha256": "96496b983e52e50ca9e4f5e370525ee59004bd331442b55c70503045a718c81c",
+    "originalCodeUnchanged": true,
+    "codeSha256": "657aaa5651bc6bae57b4325991cc777f2684b7094b7018cfae7db0d629112ef8",
+    "original": "04.wasm",
+    "revision": "8b9fbda402fba196cc03287e7130a61e588a181b",
+    "archiveIntegrityVerified": true,
+    "licenseNote": "The npm registry declares the listed license. No standalone license file was included in the package or found via the repository license endpoint at the published revision."
+  },
+  "05": {
+    "package": "markdown-wasm",
+    "version": "1.2.0",
+    "url": "https://registry.npmjs.org/markdown-wasm/-/markdown-wasm-1.2.0.tgz",
+    "npmIntegrity": "sha512-S12OTkyXCkOgI1n1rZY9cg4bK/PGu80Emjpvwp8BEjwCxhPV3yddF0U6+QhCitdBsI1tzWcoeahmW7k0Pq81OA==",
+    "path": "package/dist/markdown.wasm",
+    "sha256": "2e8d10e83d9e247e506feb9c9a34e01d6f792c6fc8a5002dd4921ffa162a54e6",
+    "license": "MIT",
+    "domain": "markup-rendering",
+    "licenseFiles": [
+      "05-package_LICENSE"
+    ],
+    "repository": {
+      "url": "git+https://github.com/rsms/markdown-wasm.git",
+      "type": "git"
+    },
+    "maskedSha256": "f44fbcd0109fcb2d749e4bb3e04317a767bddfe399fe1747321929608c96b729",
+    "originalCodeUnchanged": true,
+    "codeSha256": "70cb5bd35898985c89327e49f0c1c09e591f2f5ec3412d01a8ced6c1365ed2a2",
+    "original": "05.wasm",
+    "revision": "0aa6c8ff6c717859599b32fb203166c1d73d838e",
+    "archiveIntegrityVerified": true
+  },
+  "06": {
+    "package": "qoi-wasm",
+    "version": "2.0.0",
+    "url": "https://registry.npmjs.org/qoi-wasm/-/qoi-wasm-2.0.0.tgz",
+    "npmIntegrity": "sha512-SzFZp8Q7hiWu6ru6Z0+EX1hn93BTJN3CcyzmiCff3fH2KZ8t2EsvCU+i2eVVkUHg7EzP/2JVrLHlyhI5M8+pyg==",
+    "path": "package/dist/qoi.wasm",
+    "sha256": "d8d3719cbdc6c6c5d494caacfe5f7d918caa45d15616eeafed4ea2e67da98876",
+    "license": "ISC",
+    "domain": "image-decoding",
+    "licenseFiles": [
+      "06-package_LICENSE"
+    ],
+    "repository": {
+      "url": "git+https://github.com/MartinEricsson/qoi-wasm.git",
+      "type": "git"
+    },
+    "maskedSha256": "aac3c41d1a3aa77c38909267c4e85f4cbde6174bafc6f289a335207a8de57e8e",
+    "originalCodeUnchanged": true,
+    "codeSha256": "4c425dec2e6d6ccbb4399350133abdccee27e78653e6e25d94d0b337571dc4bc",
+    "original": "06.wasm",
+    "revision": "a4a23bc97218635941c5c97a6aea06449a8351e6",
+    "archiveIntegrityVerified": true
+  },
+  "07": {
+    "package": "snappy-wasm",
+    "version": "0.3.0",
+    "url": "https://registry.npmjs.org/snappy-wasm/-/snappy-wasm-0.3.0.tgz",
+    "npmIntegrity": "sha512-mT2q7y2K0krf2WdsfR7YZL/vJ+BiTKcvgxIA/gJozPQibWJwV8VOl6TNZLjeUlGH2bqee/570fS/LUkO406Ixg==",
+    "path": "package/es/snappy_bg.wasm",
+    "sha256": "6b528b99d699f6732cc7047d85c1309f5fa7f9e272ba1e18320848c1ed8c8bca",
+    "license": "MIT",
+    "domain": "data-compression",
+    "licenseFiles": [
+      "07-package_cjs_LICENSE",
+      "07-package_es_LICENSE",
+      "07-package_LICENSE"
+    ],
+    "repository": null,
+    "maskedSha256": "8e9798ac6e1c3f11ac0737e5dd43dedc7c275ed4e564a3f6a4623935a3d51c5b",
+    "originalCodeUnchanged": true,
+    "codeSha256": "e64a1439941e69a688b434256fe72d7cc8752f768ac37c1daedb5ae533f65b16",
+    "original": "07.wasm",
+    "revision": "71ee7c9b32f12a8b36ee9b711f2fef0c438fb03c",
+    "archiveIntegrityVerified": true
+  },
+  "08": {
+    "package": "wasm-diff",
+    "version": "1.1.1",
+    "url": "https://registry.npmjs.org/wasm-diff/-/wasm-diff-1.1.1.tgz",
+    "npmIntegrity": "sha512-TCMJhGv4MCZ9uITSqbWentpb454jTNzqg6Hgo3O8Hzgr0RU7Z+5TXqqWZTT/2qQI3kwh+FzQFO4TMzVljjXtjg==",
+    "path": "package/wasm_diff_bg.wasm",
+    "sha256": "d0b55477d735e08abe0c1aa73331c32019d7910da63e59c73837548f5ccd7cb6",
+    "license": "MIT OR Apache-2.0",
+    "domain": "text-comparison",
+    "licenseFiles": [
+      "08-package_LICENSE_APACHE",
+      "08-package_LICENSE_MIT"
+    ],
+    "repository": {
+      "url": "git+https://github.com/jlricon/wasm-diff.git",
+      "type": "git"
+    },
+    "maskedSha256": "c4d25a3a10a35bf2667255a01a9702990c5a512baaae9300c9f7965ecc92098c",
+    "originalCodeUnchanged": true,
+    "codeSha256": "6d93dfe1ee6b2bc996ef1b3a19d183c2fd2fbedf8504280c8bdd67d70ad10bd9",
+    "original": "08.wasm",
+    "revision": null,
+    "archiveIntegrityVerified": true
+  },
+  "09": {
+    "package": "mandelbrot-wasm",
+    "version": "0.1.2",
+    "url": "https://registry.npmjs.org/mandelbrot-wasm/-/mandelbrot-wasm-0.1.2.tgz",
+    "npmIntegrity": "sha512-uQ62Tb4BZcRtteWXnxscAq9i0FuEs+PD6wBI0arrrbSfZ4S+IwwhsbwINbaOiIhsbSuCk3X9o1gJY3k3xg00MQ==",
+    "path": "package/mandelbrot_wasm_bg.wasm",
+    "sha256": "7dcd4c50d42cbef78511d228623f37d26b447dc3f663514daba176818280cf15",
+    "license": "Apache-2.0",
+    "domain": "fractal-rendering",
+    "licenseFiles": [
+      "09-package_LICENSE"
+    ],
+    "repository": {
+      "url": "git+https://github.com/KaindlJulian/mandelbrot.wasm.git",
+      "type": "git"
+    },
+    "maskedSha256": "9dabd5c336d83738cf740f538c654142fed5a9b0998e6e3207d8217b68a017d4",
+    "originalCodeUnchanged": true,
+    "codeSha256": "73c014abe15deb30a01bf56098172b5a712ac30709a2a4e845dd0d0f9b0a7fc4",
+    "original": "09.wasm",
+    "revision": null,
+    "archiveIntegrityVerified": true
+  },
+  "10": {
+    "package": "wasm-sort",
+    "version": "0.0.5",
+    "url": "https://registry.npmjs.org/wasm-sort/-/wasm-sort-0.0.5.tgz",
+    "npmIntegrity": "sha512-PHq1Jj+4Lvr3d3O7YjNcMP+GOYYheU4Xk2ILaAI7rzMi8eOf1CVgWn89rVaerUdozRVvW/d7rWkq1erIxOTlGw==",
+    "path": "package/wasm/algorithm.wasm",
+    "sha256": "76f9684c560ae86f445ab2826e479ae93add7aebcb9f0938b90a6658ca64a352",
+    "license": "MIT",
+    "domain": "array-sorting",
+    "licenseFiles": [
+      "10-package_LICENSE"
+    ],
+    "repository": {
+      "url": "git+https://github.com/fanmingfei/wasm-sort.git",
+      "type": "git"
+    },
+    "codeSectionCopy": true,
+    "maskedSha256": "a9b7389b2b70bd537116459823b533802b6fe499ad19e6cae03bd57d15046954",
+    "originalCodeUnchanged": true,
+    "codeSha256": "694183639ab30005b8f6d441bd438fee727b1d0097c03e2d74faa07fb88e0146",
+    "original": "10.wasm",
+    "revision": "5b851aefe264021fb1a7a1c12a5d4d15c990c83c",
+    "archiveIntegrityVerified": true
+  },
+  "11": {
+    "package": "wasm-math",
+    "version": "0.1.0",
+    "url": "https://registry.npmjs.org/wasm-math/-/wasm-math-0.1.0.tgz",
+    "npmIntegrity": "sha512-05BZgM3xAar6uxf06BsVzmWj++2V82lx6IRqG74B88ZdUuGyryJkWI5PEnisD///RgVNUf9r6iCsCI9oLtM03Q==",
+    "path": "package/wasm_math_bg.wasm",
+    "sha256": "c296da052937c5d447251eba5d72427cba3a163528ad14d030335449109f15f4",
+    "license": "MIT/Apache-2.0",
+    "domain": "integer-mathematics",
+    "licenseFiles": [
+      "11-license-metadata.json"
+    ],
+    "repository": {
+      "url": "git+https://github.com/egiron/hello-wasm.git",
+      "type": "git"
+    },
+    "maskedSha256": "5fb046ba87ab995a1103829c1645f5865e24654467300e7c2c744d2104d88cdf",
+    "originalCodeUnchanged": true,
+    "codeSha256": "76740e07a25a6c7e80db5e3189cd6f25caa71978a061f0b6ecc6fb9657d8e8a1",
+    "original": "11.wasm",
+    "revision": "1c4fa27f820de91055342e73b7d5e05f969e6168",
+    "archiveIntegrityVerified": true,
+    "licenseNote": "The npm registry declares the listed license. No standalone license file was included in the package or found via the repository license endpoint at the published revision."
+  },
+  "12": {
+    "package": "h3-wasm",
+    "version": "4.5.0",
+    "url": "https://registry.npmjs.org/h3-wasm/-/h3-wasm-4.5.0.tgz",
+    "npmIntegrity": "sha512-JA90qAtWO7b+hroC9wU1zZVgPpUPDxuAMSYHRzOpeHxw+6dHiMEfNNKpFPjKoax1mD1eLqGEj3+88bzSpmxKLQ==",
+    "path": "package/h3.wasm",
+    "sha256": "a083675de2184088f0d5363c72b3ac43a607cb49b412ff72853b9587a7703cfb",
+    "license": "MIT",
+    "domain": "geospatial-indexing",
+    "licenseFiles": [
+      "12-package_LICENSE",
+      "12-LICENSE.h3"
+    ],
+    "repository": {
+      "url": "git+ssh://git@github.com/dfellis/h3-wasm.git",
+      "type": "git"
+    },
+    "codeSectionCopy": true,
+    "maskedSha256": "811a0bb7c085ab09dabc627fbaf9766328e785083696ff36fddca316dde84290",
+    "originalCodeUnchanged": true,
+    "codeSha256": "a0e433fcad21efa1c05db944ea5920561820fda9ae8008f9aa56f493b5a33fcc",
+    "original": "12.wasm",
+    "revision": "10201ad20259f3aa4aa61efaa4d56c23603262b3",
+    "archiveIntegrityVerified": true,
+    "licenseNote": "Also included current underlying H3 notice from https://raw.githubusercontent.com/uber/h3/master/LICENSE, which may postdate this package."
+  }
+}

@@ -1,0 +1,7 @@
+# E · paired test
+
+Hold the masked input, extraction, selection, relinking and workload constant. Use the default bank of ten modules from the first five libraries in the baseline and append D's entire 1,263-expression catalog to the treatment. Index earlier exports first so previously known expressions earn no new credit. E never enters either bank. Check both manifests before interpreting results. No label prediction is required to measure transfer.
+
+Primary measure — the fraction of all disassembled instructions of E covered by outermost known typed expressions with at least two operations. Include local reads and constants in instruction counts. Exclude declarations, include end markers. Use the same inventory threshold for eligibility. Also compare distinct known forms, raw occurrences, selected sites and affected functions. Repeat at three operations to measure sensitivity to small matches. An outer match may replace several inner matches, so site deltas need not equal newly imported sites.
+
+Use exact tree equality with first-use local renumbering. Do not rewrite on sampled similarity alone. After locking the results and revealing E, confirm identical code and test clean and instrumented linked builds against the original on the same inputs. Count calls, unique reached sites, and newly exercised helpers from D. No training on test outputs or post-selection of the sample. A single blind test cannot estimate generalization across libraries.

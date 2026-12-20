@@ -1,0 +1,15 @@
+convert { pixels: 16777216, accepted: 513, refused: 213 }
+compact { pixels: 16777216, accepted: 206, refused: 520 }
+mix { pixels: 16777216, accepted: 206, refused: 520 }
+staged { pixels: 16777216, accepted: 206, refused: 520 }
+reverse { pixels: 16777216, accepted: 513, refused: 213 }
+separate { pixels: 16777216, accepted: 512, refused: 214 }
+unshared { pixels: 16777216, accepted: 206, refused: 520 }
+different { pixels: 16777216, accepted: 206, refused: 520 }
+{ accepted: 2568, refused: 3240 }
+Unsafe forward traversal detected {
+  sample: [ 255, 0, 0, 0, 255, 0 ],
+  expected: [ 82, 165, 53, 145, 44, 138 ],
+  got: [ 82, 165, 53, 125, 95, 124 ]
+}
+All three disjoint variants also passed the previous exhaustive Wasm verifier.

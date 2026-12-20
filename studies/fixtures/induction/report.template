@@ -1,0 +1,76 @@
+<style>
+.score{display:flex;gap:1em;flex-wrap:wrap}.score>div{flex:1;min-width:120px}.score strong{font:2.1rem Georgia;display:block}
+.comp{display:grid;grid-template-columns:minmax(128px,1fr) 1.5fr 60px;align-items:center;gap:.7em;padding:8px 0}
+.comp .track{margin:0;height:15px}.comp b{text-align:right}.comp span{overflow-wrap:anywhere}
+.flow{align-items:flex-start}.flow div{min-width:120px}.flow b{font-size:1rem}.flow span{padding-top:.75em}
+@media(max-width:540px){.comp{font-size:.84rem;gap:.4em;grid-template-columns: 108px 1fr 52px}.flow div{min-width:0}.score strong{font-size:1.75rem}}
+</style>
+<header><span class="label">WASM / 09 · <span id="title"></span></span><div><button id="en">EN</button> <button id="ru">RU</button></div></header>
+<main id="main"></main>
+<script>
+const data=__DATA__, $=id=>document.getElementById(id)
+let ru=location.hash==='#ru'||(!location.hash&&__RU__),mode='auto',delta=4
+const t=(a,b)=>ru?b:a,fmt=n=>n.toLocaleString(t('en-US','ru-RU')),on=(id,b)=>$(id).setAttribute('aria-pressed',String(b))
+const memory=new WebAssembly.Memory({initial:1}),view=new DataView(memory.buffer)
+const e=new WebAssembly.Instance(new WebAssembly.Module(Uint8Array.from(atob(data.wasm),c=>c.charCodeAt(0))),{env:{memory}}).exports
+const labels=()=>({family:t('Previous run','Прежний метод'),loops:t('Loops only','Только циклы'),literal:t('Constants, all regions','Константы, все участки'),seeded:t('Seven initial donors','Семь исходных модулей'),auto:t('Growing memory','С накоплением'),free:t('Independent parameters','Независимые параметры')})
+function draw(){
+document.documentElement.lang=t('en','ru')
+on('en',!ru);on('ru',ru)
+$('title').textContent=t('Family induction','Вывод семейств')
+$('main').innerHTML=`
+<section><h1>${t('What did the analyzer learn?','Чему научился анализатор?')}</h1>
+<p class="lead">${t('In 12 libraries, learned procedures covered 8,618 executed instruction positions, up from 6,244. Short memory operations accounted for 2,363 of the 2,374 additional positions.','В 12 библиотеках выведенные процедуры и прежние замены охватили 8 618 выполненных позиций вместо 6 244. Короткие операции с памятью дали 2 363 из 2 374 дополнительных позиций.')}</p>
+<div class="score"><div><strong>+38%</strong>${t('reached positions','выполненных позиций')}</div><div><strong>497</strong>${t('distinct kernels','разных ядер')}</div><div><strong>25 → 25</strong>${t('loop sites entered','выполненных участков с циклами')}</div></div>
+</section>
+<section><span class="label">01 / ${t('Controls','Контрольные запуски')}</span>
+<h2>${t('What explains the gain?','Откуда взялся прирост?')}</h2>
+<div class="panel">${Object.entries(labels()).map(([key,name])=>{let v=data.main.arms[key].workIns;return '<div class="comp"><span>'+name+'</span><div class="track"><i style="width:'+6244/87+'%"></i><em style="width:'+(v-6244)/87+'%"></em></div><b>'+fmt(v)+'</b></div>'}).join('')}
+<small>${t('Unique original positions reached · green marks the prior 6,244, orange the net gain. Each row starts with the same previous matcher.','Уникальные выполненные позиции оригинала. Зелёный цвет обозначает исходные 6 244, оранжевый — прирост. Во всех случаях сохранён предыдущий метод.')}</small></div>
+<p>${t('Extending the old constant matcher to all eligible regions gained 1,418 positions. Automatic families reached another 956 on the same search space. Learning from the preceding targets added 46 over the seven starting donors alone. These comparisons overlap.','Расширение старого поиска по константам на все подходящие участки дало 1 418 позиций. Автоматические семейства охватили ещё 956 на том же наборе. Обучение на предыдущих модулях добавило 46 к результату исходной семёрки. Эти сравнения пересекаются.')}</p>
+<p>${t('Independent parameters reached 34 more positions than learned constraints. The constraints saved 2,140 bytes across linked modules. Only the loop-only run isolates the effect on loops, with a gain of three positions.','Независимые параметры охватили на 34 позиции больше, чем выведенные ограничения. Ограничения сэкономили 2 140 байт в собранных модулях. Отдельный запуск только для циклов дал прирост в три позиции.')}</p>
+<details><summary>${t('Static and reached coverage','Статический и фактический охват')}</summary>
+<table><thead><tr><th>${t('Run','Запуск')}</th><th>${t('Static','Статика')}</th><th>${t('Reached','Выполнено')}</th><th>${t('Bytes','Байты')}</th></tr></thead><tbody>${Object.entries(labels()).map(([k,name])=>{const v=data.main.arms[k];return '<tr><td>'+name+'</td><td>'+fmt(v.ins)+'</td><td>'+fmt(v.workIns)+'</td><td>'+fmt(v.bytes)+'</td></tr>'}).join('')}</tbody></table>
+<p>${t('Each of the 134,072 original instructions can count once. A trace of the original body measures the accepted path. We exclude setup and fallback calls and subtract coverage displaced by larger replacements. Static coverage includes conditional sites.','Каждая из 134 072 исходных инструкций учитывается не более одного раза. Трассируем оригинал для принятых вызовов. Исключаем инициализацию и возвраты к исходному коду, вычитаем охват поглощённых замен. Статика включает условные замены.')}</p></details>
+</section>
+<section><span class="label">02 / ${t('Per library','По библиотекам')}</span><h2>${t('Net gain over the previous run','Прирост к прошлому запуску')}</h2>
+<p>${t('In a separate run without the predefined copy, fill and constant families, induction lifted the earlier semantic baseline from 6,086 to 8,537 reached positions. This run entered 17 reused loop sites. Combining both approaches reached 8,618 positions and 25 loop sites.','В отдельном запуске без заранее заданных семейств копирования, заполнения и констант автоматический вывод увеличил охват семантического метода с 6 086 до 8 537 выполненных позиций. Выполнено 17 участков с заимствованными циклами. Вместе оба подхода дали 8 618 позиций и 25 участков с циклами.')}</p>
+<div class="tabs">${['auto','literal','seeded','free','loops'].map(k=>'<button id="'+k+'">'+labels()[k]+'</button>').join('')}</div>
+<div id="bars" class="panel" aria-live="polite"></div>
+</section>
+<section><span class="label">03 / ${t('Induction','Вывод правил')}</span><h2>${t('From recurring code to a kernel','От повторений к общему ядру')}</h2>
+<div class="flow">${[t('Group typed operations','Сравнить операции и типы'),t('Find changing operands','Найти различия'),t('Infer relationships','Вывести связи'),t('Check and link','Проверить и подключить')].map((x,i)=>'<div><b>0'+(i+1)+'</b>'+x+'</div>').join('<span>→</span>')}</div>
+<p>${t('A family needs examples from at least two earlier libraries and two different sets of operands. The analyzer keeps the typed instructions and control flow in order. It finds constants, independent inputs and fixed differences between values. The search language is given. The actual families, values and relationships come from the binaries.','Для семейства нужны примеры из двух и более предыдущих библиотек и разные наборы операндов. Анализатор сохраняет порядок типизированных инструкций и переходов. Он выявляет константы, независимые входы и постоянные разности между значениями. Язык поиска задан заранее, сами семейства, значения и связи получены из бинарного кода.')}</p>
+<p>${t('For a KissFFT loop, two prior modules implied offsets of −412, −420 and −408 from a shared base. The value 5,244 recovers addresses 4,832, 4,824 and 4,836. One workload call exercised this region. Its inner loop was already covered.','Для цикла KissFFT два прежних модуля подсказали смещения −412, −420 и −408 от общей базы. Из 5 244 получаются адреса 4 832, 4 824 и 4 836. Участок сработал один раз. Внутренний цикл уже был охвачен.')}</p>
+</section>
+<section><span class="label">04 / ${t('Live Wasm','Запуск Wasm')}</span>
+<h2>${t('A plausible rule that failed in H3','Почему правило не сработало в H3')}</h2>
+<p>${t('Six examples from two libraries suggested that the read and write addresses coincide. H3 reads at B + 4 and writes at A + 8. Move B and watch the generated adapter choose a path.','Шесть примеров из двух библиотек указывали на совпадение адресов чтения и записи. H3 читает по адресу B + 4 и пишет по A + 8. Меняйте B и следите за выбором адаптера.')}</p>
+<div class="panel"><label>B − A <b id="dist"></b><input id="delta" type="range" min="-8" max="16" step="4" value="${delta}"></label><div id="live" aria-live="polite"></div></div>
+<p>${t('All 145 calls here fell back during the main test. Across the corpus only 65 of 232 calls subject to learned runtime equalities passed. Most remaining calls required only static checks or guards against address wraparound.','В основном тесте все 145 вызовов этого участка вернулись к исходному коду. Из 232 вызовов с выведенными проверками равенства прошли только 65. Для остальных участков хватало статических проверок или контроля переполнения адреса.')}</p>
+</section>
+<section><span class="label">05 / ${t('Evidence','Проверка')}</span><h2>${t('What held up in testing','Результаты проверки')}</h2>
+<p>${t('Outputs and final memory hashes agreed with the original modules in all 122 main and 25 follow-up cases. The follow-up suite rose from 3,008 to 4,261 positions. Its coverage overlaps the main suite. Independent tests compared all 951 adapters with the extracted originals on 62,766 inputs, including 14,343 matching traps.','Результаты и хеши памяти совпали с оригиналами во всех 122 основных и 25 дополнительных тестах. В дополнительной серии охват вырос с 3 008 до 4 261 позиции. Серии пересекаются. Отдельно проверены 951 адаптер и 62 766 входов, включая 14 343 совпавшие аварийные остановки.')}</p>
+<p class="warn">${t('The rewritten binaries grew by 11.2%. These results measure coverage and execution on this corpus. They do not establish general equivalence, speed improvements or recognition of complete algorithms.','Размер модулей вырос на 11,2 %. Эксперимент измеряет охват и выполнение на этом наборе. Он не доказывает универсальную эквивалентность, ускорение или распознавание алгоритмов целиком.')}</p>
+</section>`
+for(const k of ['auto','literal','seeded','free','loops'])$(k).onclick=()=>{mode=k;bars()}
+$('delta').oninput=()=>{delta=+$('delta').value;demo()}
+demo();bars()
+}
+function bars(){
+for(const k of ['auto','literal','seeded','free','loops'])on(k,mode===k)
+const key=({auto:'after',loops:'loopOnly'})[mode]||mode
+$('bars').innerHTML='<div class="label">'+t('Net reached positions','Прирост выполненных позиций')+' +'+fmt(data.main.arms[mode].workIns-6244)+'</div>'+data.main.rows.map(r=>{const v=r[key]-r.before;return '<div class="comp"><span>'+r.id+' '+r.name.replace('-wasm','')+'</span><div class="track"><i style="width:'+v/10.7+'%"></i></div><b>'+(v>0?'+':'')+fmt(v)+'</b></div>'}).join('')
+}
+function demo(){
+const a=128,b=a+delta,args=[a,b,3,0],fn='s12.u51.119'
+view.setInt32(a+8,10,true);view.setInt32(b+4,21,true)
+const pass=e[fn+'-guard'](...args),out=e[fn](...args)
+if(out!==24||view.getInt32(a+8,true)!==24)throw Error('demo')
+$('dist').textContent=delta
+$('live').innerHTML='<output>B + 4 = '+(b+4)+' · A + 8 = 136</output><strong>'+(pass?t('Shared kernel','Общее ядро'):t('Original body','Исходный код'))+'</strong><output>21 + 3 → '+out+' · memory[136] = 24</output>'
+}
+for(const k of ['en','ru'])$(k).onclick=()=>{ru=k==='ru';location.hash=k;draw()}
+window.onhashchange=()=>{ru=location.hash==='#ru';draw()}
+draw()
+</script></html>

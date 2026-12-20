@@ -1,0 +1,5 @@
+A 73 locations passed.
+B 99 locations passed.
+C 50 locations passed.
+222 locations including 25 alternate-form checks. 1818624 agreements.
+Boundary control at 512: 520 8

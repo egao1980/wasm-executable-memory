@@ -1,0 +1,8 @@
+id,name,site,parent,start,end,provider,target,kind,ins,netIns,workIns,netWork,calls,fallback,strictCalls,strictFallback,setup,iterations
+08,wasm-diff,500,31,48,74,photon.l1776,s08.l151,literal,16,7,15,6,89,0,89,0,0,178
+08,wasm-diff,539,39,21,133,D.l708,s08.l182,literal,69,55,0,0,0,0,0,0,0,0
+08,wasm-diff,585,52,75,98,photon.l1799,s08.l169,fill,14,14,13,13,830,0,830,0,0,313430
+08,wasm-diff,627,79,70,93,A.l819,s08.l152,copy,15,7,14,6,1996,0,317,1679,0,4948416
+12,h3-wasm,103,56,246,272,photon.l1903,s12.l195,fill,16,16,0,0,0,0,0,0,0,0
+12,h3-wasm,109,82,86,118,photon.l1903,s12.l138,fill,20,20,0,0,0,0,0,0,0,0
+12,h3-wasm,122,90,415,461,B.l747,s12.l158,copy,29,17,0,0,0,0,0,0,0,0

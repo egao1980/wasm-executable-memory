@@ -1,0 +1,4 @@
+# Preserve hashes, including literal line endings in the historical inputs.
+fixtures/** -text -whitespace
+results/** -text -whitespace
+notices/** -text -whitespace

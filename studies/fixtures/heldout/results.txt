@@ -1,0 +1,31 @@
+original 144 encodes, 288 decodes, 679968 compressed bytes
+curated 144 encodes, 288 decodes, 679968 compressed bytes
+medium 144 encodes, 288 decodes, 679968 compressed bytes
+full 144 encodes, 288 decodes, 679968 compressed bytes
+curated-coverage 144 encodes, 288 decodes, 679968 compressed bytes
+{
+  static: 6,
+  hit: 4,
+  parents: 3,
+  helpers: 3,
+  instructions: 28,
+  invocations: 36461
+}
+medium-coverage 144 encodes, 288 decodes, 679968 compressed bytes
+{
+  static: 190,
+  hit: 73,
+  parents: 43,
+  helpers: 28,
+  instructions: 500,
+  invocations: 16887931
+}
+coverage 144 encodes, 288 decodes, 679968 compressed bytes
+{
+  static: 1432,
+  hit: 818,
+  parents: 221,
+  helpers: 145,
+  instructions: 4261,
+  invocations: 216850089
+}

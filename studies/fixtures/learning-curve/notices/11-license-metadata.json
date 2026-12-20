@@ -1,0 +1,8 @@
+{
+  "package": "wasm-math",
+  "version": "0.1.0",
+  "url": "https://registry.npmjs.org/wasm-math/-/wasm-math-0.1.0.tgz",
+  "revision": "1c4fa27f820de91055342e73b7d5e05f969e6168",
+  "license": "MIT/Apache-2.0",
+  "licenseNote": "The npm registry declares the listed license. No standalone license file was included in the package or found via the repository license endpoint at the published revision."
+}

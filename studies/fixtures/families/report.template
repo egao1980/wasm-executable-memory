@@ -1,0 +1,73 @@
+<style>
+.row span{min-width:120px}.num{font:2rem Georgia,serif;color:var(--accent)}
+.meters{display:grid;grid-template-columns:1fr 1fr;gap:24px}.bar{display:grid;align-items:center;grid-template-columns:minmax(100px,1fr) 1.4fr 54px;gap:8px;margin:6px 0}.bar .track{margin:0;height:14px}.bar b{text-align:right}.bar span{overflow-wrap:anywhere}.cells{display:grid;grid-template-columns:repeat(8,1fr);gap:4px;margin:10px 0}.cells code{background:var(--soft);text-align:center;padding:6px 0}.cells .changed{color:var(--paper);background:var(--accent)}.flow{align-items:baseline}.flow div{min-width:135px}.flow b{font-size:1.15rem}
+@media(max-width:600px){.meters{grid-template-columns:1fr}.bar{font-size:.85rem}.flow div{min-width:0;overflow-wrap:anywhere}.num{font-size:1.65rem}}
+</style>
+<header><span class="label">WASM / 08 · <span id="title"></span></span><div><button id="en">EN</button> <button id="ru">RU</button></div></header>
+<main id="main"></main>
+<script>
+const d=__DATA__, $=id=>document.getElementById(id)
+let ru=location.hash==='#ru',metric='netWork',offset=4
+const t=(en,rus)=>ru?rus:en, fmt=x=>x.toLocaleString(t('en-US','ru-RU')),on=(id,b)=>$(id).setAttribute('aria-pressed',String(b))
+const memory=new WebAssembly.Memory({initial:1}),mem=new Uint8Array(memory.buffer)
+function load(s){return new WebAssembly.Instance(new WebAssembly.Module(Uint8Array.from(atob(s),c=>c.charCodeAt(0))),{env:{memory},test:{hit(){}}}).exports}
+const e=load(d.wasm),strict=load(d.strict)
+function render(){
+document.documentElement.lang=t('en','ru')
+on('en',!ru);on('ru',ru)
+$('title').textContent=t('Executable memory','Исполняемая память')
+$('main').innerHTML=`
+<section><h1>${t('One loop, many callers','Один цикл для разных задач')}</h1>
+<p class="lead">${t('Generated adapters raised the number of reused loop sites reached by the same 12 libraries from 15 to 25. Memory fills contributed 108 of the 158 extra instruction positions.','С автоматически созданными адаптерами те же 12 библиотек выполнили 25 заимствованных участков с циклами вместо 15. Из 158 новых выполненных позиций 108 пришлись на заполнение памяти.')}</p>
+<div class="row"><span><div class="num">+921</div>${t('recognized','распознано')}</span><span><div class="num">+158</div>${t('reached','выполнено')}</span><span><div class="num">977 / 1 032</div>${t('calls reused','вызовов с заменой')}</span></div></section>
+<section><span class="label">01 / ${t('Experiment','Эксперимент')}</span>
+<h2>${t('Which libraries benefited?','Где появился выигрыш?')}</h2>
+<div class="tabs"><button id="netWork">${t('Reached positions','Выполненные позиции')}</button><button id="netIns">${t('Recognized positions','Распознанные позиции')}</button><button id="calls">${t('Adapter calls accepted','Принятые вызовы')}</button></div>
+<div id="chart" class="panel" aria-live="polite"></div>
+<p>${t('The baseline already matches behavior. Both runs start with seven binaries and can use only earlier providers. The analyzer receives masked code. The original exports and data return for the workload tests.','Базовый метод уже учитывает поведение. Оба запуска начинают с семи модулей и используют только ранее полученный код. Анализатор получает обезличенные модули. Исходные экспорты и данные возвращаются для рабочих тестов.')}</p>
+<details><summary>${t('Three runs, same 122 cases','Три запуска, те же 122 теста')}</summary>
+<table><thead><tr><th>${t('Matcher','Метод')}</th><th>${t('Static','Статика')}</th><th>${t('Reached','Выполнено')}</th><th>${t('Loop sites entered','Циклы')}</th></tr></thead><tbody>
+${['semantic','strict','family'].map((k,j)=>{const r=d.main.totals[k];return '<tr><td>'+[t('Behavior','Поведение'),t('Disjoint copies','Без перекрытия'),t('Order-aware','С учётом порядка')][j]+'</td><td>'+fmt(r.ins)+'</td><td>'+fmt(r.workIns)+'</td><td>'+r.loopSites+'</td></tr>'}).join('')}
+</tbody></table>
+<p>${t('All 134,072 original instructions form the denominator. Repeated execution counts once per position. Setup and rejected calls receive no credit. The 31 replacements cover 1,509 instructions, of which 588 were already covered. Larger regions absorbed smaller sites, so total call-site count fell from 3,079 to 3,060.','Знаменатель — все 134 072 инструкции исходных модулей. Каждая выполненная позиция учитывается один раз. Инициализация и отклонённые вызовы не учитываются. В 31 замене 1 509 инструкций, из них 588 уже были охвачены. Крупные блоки поглотили мелкие, и общее число мест вызова сократилось с 3 079 до 3 060.')}</p></details></section>
+<section><span class="label">02 / ${t('Family inference','Выделение семейств')}</span>
+<h2>${t('How the adapter works','Как работает адаптер')}</h2>
+<div class="flow"><div><b>${t('Infer','Анализ')}</b>${t('Stride, width, bounds, order','Шаг, ширина, границы, порядок')}</div><span>→</span><div><b>${t('Check','Проверка')}</b>${t('Length and memory ranges','Длина и адреса')}</div><span>→</span><div><b>${t('Execute','Выполнение')}</b>${t('Earlier kernel or original loop','Ранее найденный код или исходный цикл')}</div><span>→</span><div><b>${t('Restore','Возврат')}</b>${t('Caller’s local variables','Локальные переменные')}</div></div>
+<p>${t('Copy and fill adapters translate loop counters into byte spans. A separate family lifts differing integer constants into typed parameters when every other operation agrees. That includes addresses into the caller’s own data tables.','Для копирования и заполнения адаптер переводит счётчики цикла в диапазоны байтов. Если различаются только целые константы, они становятся типизированными параметрами. Среди них встречаются адреса таблиц вызывающего модуля.')}</p>
+<table><thead><tr><th>${t('Family','Семейство')}</th><th>${t('Sites used','Места')}</th><th>${t('Static gain','Прирост статики')}</th><th>${t('Reached gain','Прирост охвата')}</th><th>${t('Calls','Вызовы')}</th></tr></thead><tbody>${['copy','fill','literal','all'].map((k,i)=>{const r=d.main.kinds[k];return '<tr><td>'+[t('Copy','Копирование'),t('Fill','Заполнение'),t('Constants','Константы'),t('All','Всего')][i]+'</td><td>'+r.used+' / '+r.sites+'</td><td>+'+r.netIns+'</td><td>+'+r.netWork+'</td><td>'+r.calls+'</td></tr>'}).join('')}</tbody></table>
+</section>
+<section><span class="label">03 / ${t('Live Wasm','Запуск Wasm')}</span><h2>${t('When buffers overlap','Когда буферы перекрываются')}</h2>
+<p>${t('Snappy copies two eight-byte words per iteration. The earlier Zstandard loop copies one. Both read and write each word before loading the next. Move the destination to see when a forward byte copy changes the result.','Snappy копирует по два восьмибайтовых слова за итерацию, а цикл из Zstandard — по одному. Оба записывают каждое слово до чтения следующего. Сдвигайте приёмник и следите, когда побайтовое копирование даёт другой результат.')}</p>
+<div class="panel"><label>${t('Destination minus source, bytes','Смещение приёмника в байтах')} <b id="dist"></b><input type="range" min="-32" max="32" value="${offset}" id="shift"></label>
+<div id="live" aria-live="polite"></div></div>
+<p>${t('The stricter version rejected 244 overlapping copies. Checking width and order recovered all 224 in Snappy and 20 in wasm-diff. The 55 remaining fallbacks were QR fill calls.','Строгая проверка отклонила 244 копирования с перекрытием. Проверка ширины и порядка вернула 224 вызова в Snappy и 20 в wasm-diff. В 55 оставшихся случаях генератор QR-кодов выполнил исходный цикл заполнения.')}</p>
+</section>
+<section><span class="label">04 / ${t('Checks','Проверки')}</span><h2>${t('What the tests establish','Что показали тесты')}</h2>
+<p>${t('The 122 main cases and 25 separate follow-ups agreed with original outputs and final memory hashes. The follow-ups gained 25 positions, from 2,983 to 3,008. Their coverage overlaps the main suite. A separate trace counts target instructions only when the adapter accepts a call.','В 122 основных и 25 дополнительных тестах результаты и хеши памяти совпали с оригиналом. В дополнительных тестах охват вырос на 25 позиций, с 2 983 до 3 008. Тесты пересекаются с основными. Отдельная трассировка считает исходные инструкции только при принятии вызова адаптером.')}</p>
+<p>${t('With the seven starting binaries held fixed, family coverage reached 5,819 positions. Allowing earlier targets raised this to 6,244. All newly selected family kernels in the main run came from the initial seven.','С фиксированными семью модулями метод охватил 5 819 выполненных позиций. С накоплением опыта охват вырос до 6 244. Все новые ядра семейств в основном запуске взяты из исходной семёрки.')}</p>
+<p class="warn">${t('The linked modules grew by 5,079 bytes in total. Coverage measures reuse. Speed was not measured. Testing cannot prove universal equivalence. The order-aware variant was refined after observing the first run.','Общий размер модулей вырос на 5 079 байтов. Охват измеряет повторное использование. Скорость не измерялась. Тесты не доказывают эквивалентность на всех входах. Проверку порядка добавили после первого запуска.')}</p></section>`
+for(const k of ['netIns','netWork','calls'])$(k).onclick=()=>{metric=k;chart()}
+$('shift').oninput=()=>{offset=+$('shift').value;demo()};chart();demo()
+}
+function chart(){
+for(const k of ['netIns','netWork','calls'])on(k,metric===k)
+const max=Math.max(...d.main.rows.map(x=>x[metric])),sum=d.main.rows.reduce((n,x)=>n+x[metric],0)
+$('chart').innerHTML='<div class="label">'+t('Total','Всего')+' · '+(metric==='calls'?'':'+')+fmt(sum)+'</div>'+d.main.rows.map(r=>'<div class="bar"><span>'+r.id+' '+r.name.replace('-wasm','')+'</span><div class="track"><i style="width:'+r[metric]/max*100+'%"></i></div><b>'+(r[metric]&&metric!=='calls'?'+':'')+r[metric]+'</b></div>').join('')
+}
+function demo(){
+$('dist').textContent=offset
+const args=[128+offset,128,0,32],a=strict['s07.l28-guard'](...args),b=e['s07.l28-guard'](...args)
+for(let i=0;i<256;i++)mem[i]=i&255
+const ref=mem.slice(0,256),bytes=ref.slice()
+for(let i=0;i<32;i++)bytes[args[0]+i]=bytes[128+i]
+for(let i=0;i<32;i+=8)ref.set(ref.slice(128+i,136+i),args[0]+i)
+e['s07.l28'](...args)
+const result=mem.slice(args[0],args[0]+32),mismatch=result.filter((v,i)=>v!==bytes[args[0]+i]).length
+if(!ref.every((v,i)=>v===mem[i]))throw Error('memory mismatch')
+const status=x=>x?t('reuse','замена'):t('fallback','исходный цикл')
+$('live').innerHTML='<p>'+t('Disjoint only','Без перекрытия')+' · '+status(a)+'<br>'+t('Order-aware','С учётом порядка')+' · <strong>'+status(b)+'</strong></p><small>'+t('Destination bytes · hexadecimal','Байты приёмника · шестнадцатеричные')+'</small><div class="cells">'+Array.from(result,(v,i)=>'<code class="'+(v===bytes[args[0]+i]?'':'changed')+'">'+v.toString(16).padStart(2,'0')+'</code>').join('')+'</div><p>'+t('Wasm matches all 32 reference bytes. Positions differing from a naive byte copy','Wasm совпал с эталоном во всех 32 байтах. Отличий от побайтового копирования')+' · <strong>'+mismatch+'</strong></p>'
+}
+for(const id of ['en','ru'])$(id).onclick=()=>{location.hash=id;ru=id==='ru';render()}
+window.onhashchange=()=>{ru=location.hash==='#ru';render()}
+render()
+</script></html>

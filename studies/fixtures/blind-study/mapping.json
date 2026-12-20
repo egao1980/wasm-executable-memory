@@ -1,0 +1,57 @@
+{
+  "A": {
+    "package": "@jsquash/jpeg",
+    "version": "1.6.0",
+    "url": "https://registry.npmjs.org/@jsquash/jpeg/-/jpeg-1.6.0.tgz",
+    "npmIntegrity": "sha512-zwN46Awh1VM6gXlIcALwb5WzqK5H2e6+Awcs1QP8AvS8ohsK/sbE4esvmH4jhlhW7+CgiUUww66vg0aTnlSIMA==",
+    "path": "package/codec/enc/mozjpeg_enc.wasm",
+    "sha256": "24d4177f1c4963e2058b107189249651c61fdef125570e79b1dfb63c8bb49326",
+    "license": "Apache-2.0",
+    "repository": "git+https://github.com/jamsinclair/jSquash.git",
+    "revision": "1f62015f53e28bd18b2d7c8a3ca3326577efc445",
+    "maskedSha256": "4f82306dc71f4f2da40b6e651f20eb6c1a3e29744b1e9168ab7e3b5d9ac7eb86",
+    "originalCodeUnchanged": true,
+    "codeSha256": "b8ff4b463062a5a0a4ae6c29d1c5c1c1d27fe49e12f86f8adbbaf5f61bd8c7e1",
+    "licenseFiles": [
+      "A-LICENSE.codec.md",
+      "A-LICENSE"
+    ]
+  },
+  "B": {
+    "package": "@bokuweb/zstd-wasm",
+    "version": "0.0.28",
+    "url": "https://registry.npmjs.org/@bokuweb/zstd-wasm/-/zstd-wasm-0.0.28.tgz",
+    "npmIntegrity": "sha512-Dr3nA0oo1ZpoesYLurdoDAYJfLyomjzHT3emXJYsCLPqajv8O17VEwUE6Vve94ERqoNopD81tS5EurXymOp2aw==",
+    "path": "package/dist/web/zstd.wasm",
+    "sha256": "c2b26d1969ae6f4d52bcc04b506cc480312e71b28023da4d0eb2e6b3b7ed664b",
+    "license": "MIT",
+    "repository": "git+ssh://git@github.com/bokuweb/zstd-wasm.git",
+    "revision": null,
+    "maskedSha256": "9cb15eaffcc30f91529cb6b046837b1dbdcd0abdd1c8ac5b92282fd2c13309b5",
+    "originalCodeUnchanged": true,
+    "codeSha256": "42d0500a985aec5416082e01b7155405bff95a3fcc280f0c995b852c620cf200",
+    "licenseFiles": [
+      "B-LICENSE.codec"
+    ],
+    "licenseNote": "npm registry metadata declares MIT. No standalone wrapper license file was shipped. The underlying Zstandard codec notice is copied from https://raw.githubusercontent.com/facebook/zstd/dev/LICENSE and may postdate this build."
+  },
+  "C": {
+    "package": "webp-wasm",
+    "version": "1.0.6",
+    "url": "https://registry.npmjs.org/webp-wasm/-/webp-wasm-1.0.6.tgz",
+    "npmIntegrity": "sha512-RqBXDs/pwLc4dCChFfOw9FvBULRW6o/XGKMSbkWaPuTVtQ0oQx12A/k0rtiKF9fSsb9dxzOFGT7kE2R3jxMszA==",
+    "path": "package/webp_node_enc.wasm",
+    "sha256": "86ad63e3a82b3011a55779264042152bc37c99360ef9140dd8eed543b35c080a",
+    "license": "MIT",
+    "repository": "git+https://github.com/jhuckaby/webp-wasm.git",
+    "revision": "366ef1bb9d6dcb31036acf76742d53dd5c5d2f3a",
+    "maskedSha256": "26632ca0ae43acf55cde3405e96e53d2a7b051cdfbfa878bc462f146a719fed2",
+    "originalCodeUnchanged": true,
+    "codeSha256": "aea5eb77e3811a6a5100b3d4b507eda34b978c7d5a6ad4db04ac09f1b0b8445a",
+    "licenseFiles": [
+      "C-LICENSE.md",
+      "C-LICENSE.codec"
+    ],
+    "licenseNote": "Package license included. Underlying WebP copyright notice copied from https://raw.githubusercontent.com/webmproject/libwebp/main/COPYING and may postdate this build."
+  }
+}

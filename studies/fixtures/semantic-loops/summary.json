@@ -1,0 +1,89 @@
+{
+  "instructions": 134072,
+  "tests": 122,
+  "seed": {
+    "ins": 24573,
+    "workIns": 5473,
+    "sites": 2969,
+    "workSites": 762,
+    "procs": 1747,
+    "reached": 429,
+    "withLoop": 54,
+    "loopSites": 6,
+    "loopStoreSites": 3,
+    "calls": 3814978,
+    "iterations": 1969
+  },
+  "frozen": {
+    "ins": 24926,
+    "workIns": 5585,
+    "sites": 2971,
+    "workSites": 766,
+    "procs": 1750,
+    "reached": 433,
+    "withLoop": 70,
+    "loopSites": 11,
+    "loopStoreSites": 4,
+    "calls": 3766881,
+    "iterations": 63030
+  },
+  "learned": {
+    "ins": 25762,
+    "workIns": 5942,
+    "sites": 3076,
+    "workSites": 804,
+    "procs": 1830,
+    "reached": 460,
+    "withLoop": 60,
+    "loopSites": 8,
+    "loopStoreSites": 5,
+    "calls": 6305588,
+    "iterations": 17852
+  },
+  "semantic": {
+    "ins": 26132,
+    "workIns": 6086,
+    "sites": 3079,
+    "workSites": 810,
+    "procs": 1834,
+    "reached": 466,
+    "withLoop": 76,
+    "loopSites": 15,
+    "loopStoreSites": 8,
+    "calls": 6265933,
+    "iterations": 104552
+  },
+  "linked": 18,
+  "used": 7,
+  "semanticCalls": 15760,
+  "iterations": 86700,
+  "extra": {
+    "tests": 25,
+    "learned": {
+      "ins": 10892,
+      "workIns": 2866,
+      "sites": 1448,
+      "workSites": 352,
+      "procs": 838,
+      "reached": 269,
+      "withLoop": 12,
+      "loopSites": 4,
+      "loopStoreSites": 3,
+      "calls": 8968528,
+      "iterations": 2630061
+    },
+    "semantic": {
+      "ins": 11086,
+      "workIns": 2983,
+      "sites": 1453,
+      "workSites": 356,
+      "procs": 843,
+      "reached": 273,
+      "withLoop": 22,
+      "loopSites": 9,
+      "loopStoreSites": 4,
+      "calls": 9099334,
+      "iterations": 3196233
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "package": "qrcode-wasm",
+  "version": "1.2.0",
+  "url": "https://registry.npmjs.org/qrcode-wasm/-/qrcode-wasm-1.2.0.tgz",
+  "revision": "8b9fbda402fba196cc03287e7130a61e588a181b",
+  "license": "MIT",
+  "licenseNote": "The npm registry declares the listed license. No standalone license file was included in the package or found via the repository license endpoint at the published revision."
+}

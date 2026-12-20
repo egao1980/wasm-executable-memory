@@ -1,0 +1,12 @@
+01 levenshtein-wasm 8 static 151 265 reached 122 165 procedures 8 loops 0 writes 4 calls 5316
+02 base64-wasm 11 static 112 284 reached 97 148 procedures 6 loops 0 writes 4 calls 41
+03 kissfft-wasm 10 static 1295 2995 reached 262 391 procedures 15 loops 0 writes 12 calls 6206
+04 qrcode-wasm 8 static 481 1092 reached 335 766 procedures 50 loops 2 writes 21 calls 6068503
+05 markdown-wasm 8 static 1576 4708 reached 325 840 procedures 74 loops 3 writes 32 calls 664
+06 qoi-wasm 8 static 20 46 reached 0 15 procedures 2 loops 0 writes 2 calls 9598
+07 snappy-wasm 8 static 761 3426 reached 122 534 procedures 30 loops 1 writes 23 calls 2050
+08 wasm-diff 8 static 1387 5472 reached 540 2393 procedures 227 loops 2 writes 138 calls 122014
+09 mandelbrot-wasm 8 static 638 2016 reached 53 179 procedures 16 loops 0 writes 13 calls 67253
+10 wasm-sort 8 static 0 28 reached 0 14 procedures 2 loops 0 writes 1 calls 21944
+11 wasm-math 13 static 463 2072 reached 5 5 procedures 0 loops 0 writes 0 calls 0
+12 h3-wasm 24 static 2022 3358 reached 289 492 procedures 30 loops 0 writes 24 calls 1999

@@ -1,0 +1,8 @@
+arm,verified,refused,abstained,limit,total,successful,paired,allMatched,reuse
+cold,76,1,20,3,9404,7262,7262,6753,0
+structural,79,1,20,0,4061,3455,,3218,29
+base,79,1,20,0,5937,5331,,4909,49
+semantic,79,1,20,0,4637,4031,3802,3739,49
+shuffled,78,1,20,1,8708,7590,,6854,49
+ascending,79,1,20,0,4287,3681,,3362,0
+dyadic,79,1,20,0,3847,3241,,3070,0

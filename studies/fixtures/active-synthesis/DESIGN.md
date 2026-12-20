@@ -1,0 +1,8 @@
+# Active retrieval protocol
+
+This is an exploratory rerun of the five-domain study on ten familiar functions. No previous solutions of those ten functions enter the bank. Do not train on the evaluation answers. Test the value of query guidance separately from program compression.
+
+* Start each run with the corners and four deterministic pseudorandom pairs. Use ten paired seeds. Charge once per distinct queried coordinate, including the eight seeds. Stop at 512 total points. Use independent oracle processes and terminal verification without feedback.
+* Use the same active hypothesis language in all arms. Try shifted extrema, clipped affine functions, bit mappings, additive sections, translations, bounded intervals, equality classes and exceptions. Use probes to distinguish competing predictions, bracket boundaries and split nonlinear regions. All final guesses face unseen guard points and the same admission tests.
+* Vary the order of potential landmarks. Cold uses a seeded permutation, structural scores literals in stored instructions, semantic scores changes in stored Wasm responses, base uses the earlier Wasm bank alone, shuffled scrambles the semantic ranking. Compare identical seeds. Apply the stored code rewriting pass only after the query transcript is closed.
+* Primary endpoint is total labels over jointly verified task-seed pairs. Report coverage and actual cost including failures separately. Break the result down per task to identify concentrated effects. Do not credit early abstention as a saving. Also count terminal verification separately, with all 65,536 input pairs for each candidate. No timings or unseen-benchmark generalization claim.

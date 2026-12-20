@@ -1,0 +1,84 @@
+{
+ "version": 1,
+ "id": "wasm-cross-match",
+ "steps": [
+  {
+   "transcripts": [
+    {
+     "lisp": "README.md",
+     "after": {
+      "2": [
+       "node",
+       "compare.mjs",
+       "--write-pairs",
+       "--discover-only"
+      ]
+     }
+    }
+   ]
+  },
+  [
+   "node",
+   "compare.mjs"
+  ]
+ ],
+ "directories": [],
+ "files": {
+  "LICENSE-photon.md": [
+   "fixtures/wasm-cross-match/LICENSE-photon.md",
+   "c984c291167af70cc5fb7c7f4cec9b4560565110b766a718b3e12aba650327a7"
+  ],
+  "LICENSE-resize": [
+   "fixtures/wasm-cross-match/LICENSE-resize",
+   "8c3690b09c168f196446cf5904332023bbc15eb92b6a7cee470ac829e6a65d20"
+  ],
+  "LICENSE.codec.md": [
+   "fixtures/wasm-cross-match/LICENSE.codec.md",
+   "373fec335329f8e4c9c8839871606e6ed5bfaa513a4dea2ebee4b7a418853320"
+  ],
+  "README.md": [
+   "fixtures/wasm-cross-match/README.in.md",
+   "778c5e5a2dba49f8135c317c0dac7d65861c3cf25b505838a70048bd7767f5a2"
+  ],
+  "blind.wasm": [
+   "fixtures/wasm-cross-match/blind.wasm",
+   "39f86b2569fba46500b7725df10a7b23e296189e7c0999bb9cf6616b64d08a90"
+  ],
+  "compare.html": [
+   "fixtures/wasm-cross-match/compare.html",
+   "f4f8e799160f896ddd360bed734e505a8c31192263b0a641ebee786ff18fce94"
+  ],
+  "compare.mjs": [
+   "@pipelines/match/compare.mjs",
+   "b857cee35e75f36edfb61f78e6b270dc9d066c7e56afab20f9b2a5edf3008d1a"
+  ],
+  "photon_rs_bg.wasm": [
+   "fixtures/wasm-cross-match/photon_rs_bg.wasm",
+   "06e9f6b245d53b488244e04dfe30e6731c029526101c6400e6490057fcfbdd04"
+  ],
+  "results.txt": [
+   "fixtures/wasm-cross-match/results.txt",
+   "ce85c6d8473ae97b1e89c481c5c8041ee041a1673c6f3e201179fe23d3532d4c"
+  ],
+  "squoosh_resize_bg.wasm": [
+   "fixtures/resize-discovery/squoosh_resize_bg.wasm",
+   "5b1f702d502c4d0a70b99f78691bd554d566ba95859e4c57af5435955a1d74a5"
+  ]
+ },
+ "expected": {
+  "a-linked.wasm": "f43815a1a486237cbee270a5b0042932c9270ad3197c1e6e8ade948f8625a975",
+  "b-linked.wasm": "2c76abb4204c952186f7bbc07e0d73a25232d268b25542d1a037797ca3a31d23",
+  "pairs.tsv": "b530371ea7be9b929ef185818ba5dc0c67099e25aaf14d5396208b56ed1cadfb",
+  "shared.wasm": "465cdfe4df72b6e025f95b294c1d672dcd00872b07eaf9ad2e0f305e2aa97f68",
+  "a-probe.wasm": "923e8db3c3cfcbc1bfb9ee08f0324f4776c9a6b2db7713d53fef6d7a649a902d",
+  "a.wasm": "d504d43d1b92cf4465d6a31bca5c4e2a1c78dc030a3d5da480bf14609909cf5d",
+  "b-probe.wasm": "c9910629478aa82058032873f3e62eaa83b3a0a6c487a2b09c50b7dd65705577",
+  "b.wasm": "7e22b6e47e999601c2e5473b1433f61eacc766a3c8795839f3422c2360719872",
+  "photon-kernels.wasm": "4328af927bd95275a6a5d93a6248d79a1b7bc626de53b5ec9e7303d88155504b",
+  "photon-kernels.wat": "5409f13d1f5f12581648a20883c333988dae30e1eb1ffaed0cc4ebc9590b6b97",
+  "resize-kernels.wasm": "e6f45a197bb099c5d33df91501495f3c224f4db6908fb45c53a50934dd4683a2",
+  "resize-kernels.wat": "7427771c89ee4db266add797d4f4b97115cfc1f16e5749894a5749b439fa365a",
+  "scan.tsv": "52adb333b4a1a7d23df1e4ef1a4e99ac8b4db43aff6dc7d39651e08b33c5e4b2",
+  "shared.wat": "8c0ec15654627eb1020e766158ae70280c56e866fdb7d3ace7454f7b16cd8c09"
+ }
+}

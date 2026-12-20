@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RGB / Wasm</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f3f5f3;color:#172c29;font:16px/1.48 system-ui,sans-serif}
+main{max-width:1000px;margin:auto;padding:26px 4% 60px}
+header,.line{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+header{font:600 13px ui-monospace,monospace;letter-spacing:.07em;border-bottom:1px solid #b3c6c0;padding-bottom:15px}
+h1{font-size:clamp(32px,5vw,55px);line-height:1.1;letter-spacing:-.045em;margin:32px 0 12px}
+p{max-width:74ch}h2{font-size:19px;margin:0 0 12px}
+.panel{background:white;border:1px solid #d3ded7;border-radius:15px;padding:clamp(15px,3vw,30px);margin:24px 0}
+button,select{border-radius:8px;background:#f7faf8;color:#16332c;padding:10px;border:1px solid #9caea8;max-width:100%;font:inherit}
+button{cursor:pointer}button:hover{border-color:#137053}button:disabled{opacity:.6}
+#check{background:#145942;color:white;padding:12px 18px}
+.grid{display:grid;grid-template-columns:1fr 1.15fr;gap:24px;margin:26px 0}
+#color{height:80px;border-radius:8px;margin-bottom:14px;box-shadow:inset 0 0 0 1px #0001}
+.slider{display:grid;grid-template-columns:18px 1fr 40px;align-items:center;margin:9px 0;gap:6px}
+input{width:100%;accent-color:#166652}output{text-align:right;font-variant-numeric:tabular-nums}
+table{border-collapse:collapse;width:100%;text-align:right;font-variant-numeric:tabular-nums}
+td,th{padding:10px 2px;border-bottom:1px solid #dce4df}
+th{font-weight:500;color:#4e6862;font-size:14px}th:first-child,td:first-child{text-align:left}
+#result{margin-top:14px;font-weight:600;color:#17664d}
+#result.bad,.bad{color:#a83216;font-weight:bold}
+code{font:14px ui-monospace,monospace}
+.flow{display:flex;flex-wrap:wrap;align-items:center;gap:8px;color:#095039}
+.flow b{font:14px ui-monospace,monospace;background:#e2ebe4;border-radius:6px;padding:8px}
+#verdict{flex:1;min-width:180px}
+@media(max-width:660px){.grid{grid-template-columns:1fr}.line select{width:100%}}
+</style>
+<main>
+<header>WASM / MAP3_PLANAR_V1 <button id="lang">Русский</button></header>
+<h1 data-k="title"></h1><p data-k="intro"></p>
+<div class="flow"><b>rgb.wasm</b> + <b>catalog.wasm</b> → <span data-k="build"></span> → <b id="target"></b></div>
+<section class="panel">
+<div class="line"><label for="variant" data-k="implementation"></label>
+<select id="variant"><option value="convert" data-k="good"></option><option value="alternate" data-k="other"></option><option value="wrong-order" data-k="mutant"></option></select></div>
+<div class="grid">
+<div><div id="color"></div>
+<label class="slider">R<input id="r" type="range" min="0" max="255" value="217"><output id="rv"></output></label>
+<label class="slider">G<input id="g" type="range" min="0" max="255" value="112"><output id="gv"></output></label>
+<label class="slider">B<input id="b" type="range" min="0" max="255" value="61"><output id="bv"></output></label>
+<button id="example" data-k="example"></button></div>
+<div>
+<table><thead><tr><th data-k="plane"></th><th data-k="donor"></th><th data-k="spec"></th><th data-k="app"></th></tr></thead><tbody id="rows"></tbody></table>
+<div id="result" aria-live="polite"></div><p id="why"></p></div></div>
+<div class="line"><button id="check" data-k="check"></button><div role="status" id="verdict"></div></div>
+</section>
+<h2 data-k="scope"></h2><p data-k="details"></p><p data-k="limits"></p>
+</main>
+<script>
+const binaries=__BINARY_DATA__
+const copy={
+ en:{title:'From a pixel contract to a frame converter',intro:'Change the input bytes. The executable contract computes one pixel. The compiled application reads that pixel from memory and writes three separate planes.',build:'synthesis',implementation:'Compiled application',good:'Selected · #105',other:'Donor #105 removed · #108',mutant:'Fault injected · #105',example:'Set RGB to (0, 1, 2)',plane:'Plane',donor:'Donor',spec:'Contract',app:'App',ok:'All three bytes match',fail:'Different output',check:'Check all RGB values',running:'Running…',passed:'All 16,777,216 pixels match.',first:'First mismatch at RGB ',why:'The compiler passes G, R, B to #105 to compute Cr.',alt:'The alternate function #108 takes R, G, B.',bug:'The faulty app passes R, G, B to #105. Some colors still agree.',scope:'What this checks',details:'The offline compiler found 27 eligible functions among 2,209. It linked three WebP fragments and generated the loop and bounds checks. This page runs the compiled files locally. The exhaustive test compares 256 batches of 65,536 pixels.',limits:'The test covers every input color at one memory layout. The bundle includes separate checks for address arithmetic, overlaps, unchanged bytes and donor provenance. The deliberately faulty app is a negative control.'},
+ ru:{title:'От контракта пикселя к преобразованию кадров',intro:'Измените входные байты. Исполняемый контракт вычисляет один пиксель. Собранное приложение читает его из памяти и записывает результат в три отдельные плоскости.',build:'синтез',implementation:'Собранное приложение',good:'Выбранная функция · №105',other:'Без функции №105 · №108',mutant:'С ошибкой · №105',example:'Задать RGB (0, 1, 2)',plane:'Канал',donor:'Код',spec:'Контракт',app:'Итог',ok:'Все три байта совпали',fail:'Результаты различаются',check:'Проверить все цвета RGB',running:'Идёт проверка…',passed:'Все 16 777 216 цветов совпали.',first:'Первое расхождение при RGB ',why:'Для вычисления Cr компилятор передаёт функции №105 значения G, R, B.',alt:'Альтернативная функция №108 принимает R, G, B.',bug:'В этой версии функция №105 получает R, G, B. Для некоторых цветов результаты всё же совпадают.',scope:'Что проверяется',details:'Из 2 209 функций компилятор отобрал 27 подходящих. Он связал три фрагмента WebP, создал цикл и проверки границ. Здесь готовые модули исполняются локально. Полный тест сравнивает 256 групп по 65 536 пикселей.',limits:'Перебор охватывает все входные цвета при одном расположении памяти. В архиве также проверяются адреса, пересечения буферов, неизменность остальных байтов и происхождение кода. Версия с ошибкой проверяет, способен ли тест найти расхождение.'}}
+const el=id=>document.getElementById(id)
+const instantiate=(key,imports={})=>new WebAssembly.Instance(new WebAssembly.Module(Uint8Array.from(atob(binaries[key]),c=>c.charCodeAt(0))),imports).exports
+const env={memory:new WebAssembly.Memory({initial:6})},spec=instantiate('rgb'),bytes=new Uint8Array(env.memory.buffer)
+let app,lang='en',answer=null
+function render(){
+ const t=copy[lang],name=el('variant').value
+ const rgb=['r','g','b'].map(k=>Number(el(k+'v').value=el(k).value))
+ el('color').style.backgroundColor='rgb('+rgb.join(',')+')'
+ el('target').textContent=name+'.wasm'
+ const expected=spec.map3_planar_v1(...rgb)
+ bytes.set(rgb)
+ if(app.run(0,3,1)!==1) throw Error('Refused')
+ const result=bytes.slice(3,6),same=expected.every((v,k)=>v===result[k])
+ el('rows').innerHTML=['Y','Cb','Cr'].map((key,i)=>'<tr><td>'+key+'</td><td>#'+[107,106,name==='alternate'?108:105][i]+'</td><td>'+expected[i]+'</td><td class="'+(expected[i]!==result[i]?'bad':'')+'">'+result[i]+'</td></tr>').join('')
+ el('result').textContent=same?t.ok:t.fail
+ el('result').className=same?'':'bad'
+ el('why').textContent=name==='convert'?t.why:name==='alternate'?t.alt:t.bug
+ el('verdict').textContent=answer===null?'':answer===-1?t.passed:t.first+'(' + [answer>>>16,(answer>>>8)&255,answer&255].join(', ')+')'
+}
+function localize(){
+ document.documentElement.lang=lang
+ document.querySelectorAll('[data-k]').forEach(e=>e.textContent=copy[lang][e.dataset.k])
+ el('lang').textContent=lang==='en'?'Русский':'English'
+ render()
+}
+function selectApp(){answer=null;app=instantiate(el('variant').value,{env});render()}
+for(const id of ['r','g','b'])el(id).oninput=render
+el('lang').onclick=()=>{lang=lang==='en'?'ru':'en';localize()}
+el('example').onclick=()=>{['r','g','b'].forEach((k,i)=>el(k).value=i);render()}
+el('variant').onchange=selectApp
+el('check').onclick=()=>{
+ el('check').disabled=true
+ el('verdict').textContent=copy[lang].running
+ setTimeout(()=>{answer=instantiate('test-rgb',{env,app,spec}).check();el('check').disabled=false;render()},30)
+}
+selectApp();localize()
+</script></html>

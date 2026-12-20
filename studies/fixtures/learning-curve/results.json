@@ -1,0 +1,1799 @@
+[
+  {
+    "id": "01",
+    "before": 7222,
+    "after": 7273,
+    "functions": 33,
+    "forms": 61,
+    "outerForms": 45,
+    "outerSites": 80,
+    "outerFunctions": 20,
+    "eligible": 526,
+    "instructions": 3328,
+    "comparisons": 15872,
+    "fixed": {
+      "forms": 10,
+      "forms3": 0,
+      "raw": 31,
+      "sites": 31,
+      "helpers": 10,
+      "parents": 10,
+      "ins": 151
+    },
+    "growing": {
+      "forms": 10,
+      "forms3": 0,
+      "raw": 31,
+      "sites": 31,
+      "helpers": 10,
+      "parents": 10,
+      "ins": 151
+    },
+    "runs": {
+      "fixed": {
+        "prefix": 0,
+        "all": {
+          "sites": 31,
+          "ins": 151,
+          "reached": 27,
+          "active": 7,
+          "activeIns": 132,
+          "work": 315,
+          "setup": 759,
+          "workSites": 25,
+          "workIns": 122,
+          "workHelpers": 6
+        },
+        "learned": {
+          "sites": 0,
+          "ins": 0,
+          "reached": 0,
+          "active": 0,
+          "activeIns": 0,
+          "work": 0,
+          "setup": 0,
+          "workSites": 0,
+          "workIns": 0,
+          "workHelpers": 0
+        }
+      },
+      "growing": {
+        "prefix": 0,
+        "all": {
+          "sites": 31,
+          "ins": 151,
+          "reached": 27,
+          "active": 7,
+          "activeIns": 132,
+          "work": 315,
+          "setup": 759,
+          "workSites": 25,
+          "workIns": 122,
+          "workHelpers": 6
+        },
+        "learned": {
+          "sites": 0,
+          "ins": 0,
+          "reached": 0,
+          "active": 0,
+          "activeIns": 0,
+          "work": 0,
+          "setup": 0,
+          "workSites": 0,
+          "workIns": 0,
+          "workHelpers": 0
+        }
+      }
+    },
+    "tests": 8,
+    "example": "3"
+  },
+  {
+    "id": "02",
+    "before": 7273,
+    "after": 7286,
+    "functions": 6,
+    "forms": 28,
+    "outerForms": 23,
+    "outerSites": 33,
+    "outerFunctions": 5,
+    "eligible": 190,
+    "instructions": 1676,
+    "comparisons": 11776,
+    "fixed": {
+      "forms": 15,
+      "forms3": 0,
+      "raw": 23,
+      "sites": 23,
+      "helpers": 15,
+      "parents": 4,
+      "ins": 112
+    },
+    "growing": {
+      "forms": 15,
+      "forms3": 0,
+      "raw": 23,
+      "sites": 23,
+      "helpers": 15,
+      "parents": 4,
+      "ins": 112
+    },
+    "runs": {
+      "fixed": {
+        "prefix": 0,
+        "all": {
+          "sites": 23,
+          "ins": 112,
+          "reached": 20,
+          "active": 12,
+          "activeIns": 97,
+          "work": 25951,
+          "setup": 0,
+          "workSites": 20,
+          "workIns": 97,
+          "workHelpers": 12
+        },
+        "learned": {
+          "sites": 0,
+          "ins": 0,
+          "reached": 0,
+          "active": 0,
+          "activeIns": 0,
+          "work": 0,
+          "setup": 0,
+          "workSites": 0,
+          "workIns": 0,
+          "workHelpers": 0
+        }
+      },
+      "growing": {
+        "prefix": 1,
+        "all": {
+          "sites": 23,
+          "ins": 112,
+          "reached": 20,
+          "active": 12,
+          "activeIns": 97,
+          "work": 25951,
+          "setup": 0,
+          "workSites": 20,
+          "workIns": 97,
+          "workHelpers": 12
+        },
+        "learned": {
+          "sites": 0,
+          "ins": 0,
+          "reached": 0,
+          "active": 0,
+          "activeIns": 0,
+          "work": 0,
+          "setup": 0,
+          "workSites": 0,
+          "workIns": 0,
+          "workHelpers": 0
+        }
+      }
+    },
+    "tests": 11,
+    "example": "CQ=="
+  },
+  {
+    "id": "03",
+    "before": 7286,
+    "after": 7333,
+    "functions": 74,
+    "forms": 168,
+    "outerForms": 119,
+    "outerSites": 271,
+    "outerFunctions": 30,
+    "eligible": 1657,
+    "instructions": 11205,
+    "comparisons": 152064,
+    "fixed": {
+      "forms": 121,
+      "forms3": 39,
+      "raw": 297,
+      "sites": 218,
+      "helpers": 88,
+      "parents": 29,
+      "ins": 1295
+    },
+    "growing": {
+      "forms": 121,
+      "forms3": 39,
+      "raw": 297,
+      "sites": 218,
+      "helpers": 88,
+      "parents": 29,
+      "ins": 1295
+    },
+    "runs": {
+      "fixed": {
+        "prefix": 0,
+        "all": {
+          "sites": 218,
+          "ins": 1295,
+          "reached": 52,
+          "active": 33,
+          "activeIns": 314,
+          "work": 19681,
+          "setup": 56,
+          "workSites": 44,
+          "workIns": 262,
+          "workHelpers": 25
+        },
+        "learned": {
+          "sites": 0,
+          "ins": 0,
+          "reached": 0,
+          "active": 0,
+          "activeIns": 0,
+          "work": 0,
+          "setup": 0,
+          "workSites": 0,
+          "workIns": 0,
+          "workHelpers": 0
+        }
+      },
+      "growing": {
+        "prefix": 2,
+        "all": {
+          "sites": 218,
+          "ins": 1295,
+          "reached": 52,
+          "active": 33,
+          "activeIns": 314,
+          "work": 19681,
+          "setup": 56,
+          "workSites": 44,
+          "workIns": 262,
+          "workHelpers": 25
+        },
+        "learned": {
+          "sites": 0,
+          "ins": 0,
+          "reached": 0,
+          "active": 0,
+          "activeIns": 0,
+          "work": 0,
+          "setup": 0,
+          "workSites": 0,
+          "workIns": 0,
+          "workHelpers": 0
+        }
+      }
+    },
+    "tests": 10,
+    "example": "1,0,0,-1,-1,0,0,1"
+  },
+  {
+    "id": "04",
+    "before": 7333,
+    "after": 7412,
+    "functions": 135,
+    "forms": 131,
+    "outerForms": 84,
+    "outerSites": 126,
+    "outerFunctions": 50,
+    "eligible": 855,
+    "instructions": 12143,
+    "comparisons": 51200,
+    "fixed": {
+      "forms": 28,
+      "forms3": 0,
+      "raw": 64,
+      "sites": 64,
+      "helpers": 28,
+      "parents": 32,
+      "ins": 326
+    },
+    "growing": {
+      "forms": 52,
+      "forms3": 12,
+      "raw": 100,
+      "sites": 86,
+      "helpers": 44,
+      "parents": 39,
+      "ins": 481
+    },
+    "runs": {
+      "fixed": {
+        "prefix": 0,
+        "all": {
+          "sites": 64,
+          "ins": 326,
+          "reached": 47,
+          "active": 25,
+          "activeIns": 238,
+          "work": 2357409,
+          "setup": 91444,
+          "workSites": 43,
+          "workIns": 218,
+          "workHelpers": 22
+        },
+        "learned": {
+          "sites": 0,
+          "ins": 0,
+          "reached": 0,
+          "active": 0,
+          "activeIns": 0,
+          "work": 0,
+          "setup": 0,
+          "workSites": 0,
+          "workIns": 0,
+          "workHelpers": 0
+        }
+      },
+      "growing": {
+        "prefix": 3,
+        "all": {
+          "sites": 86,
+          "ins": 481,
+          "reached": 68,
+          "active": 41,
+          "activeIns": 387,
+          "work": 3436708,
+          "setup": 159908,
+          "workSites": 61,
+          "workIns": 335,
+          "workHelpers": 35
+        },
+        "learned": {
+          "sites": 23,
+          "ins": 160,
+          "reached": 22,
+          "active": 17,
+          "activeIns": 154,
+          "work": 1079299,
+          "setup": 71408,
+          "workSites": 18,
+          "workIns": 117,
+          "workHelpers": 13
+        }
+      }
+    },
+    "tests": 8,
+    "example": "21,1,1,1,1,1,1,1,0,0,0,0,0,1,0,1,1,1,1,1,1,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0"
+  },
+  {
+    "id": "05",
+    "before": 7412,
+    "after": 7580,
+    "functions": 93,
+    "forms": 293,
+    "outerForms": 200,
+    "outerSites": 406,
+    "outerFunctions": 57,
+    "eligible": 2631,
+    "instructions": 25903,
+    "comparisons": 179712,
+    "fixed": {
+      "forms": 125,
+      "forms3": 30,
+      "raw": 351,
+      "sites": 270,
+      "helpers": 97,
+      "parents": 45,
+      "ins": 1576
+    },
+    "growing": {
+      "forms": 125,
+      "forms3": 30,
+      "raw": 351,
+      "sites": 270,
+      "helpers": 97,
+      "parents": 45,
+      "ins": 1576
+    },
+    "runs": {
+      "fixed": {
+        "prefix": 0,
+        "all": {
+          "sites": 270,
+          "ins": 1576,
+          "reached": 68,
+          "active": 36,
+          "activeIns": 372,
+          "work": 565,
+          "setup": 64,
+          "workSites": 62,
+          "workIns": 325,
+          "workHelpers": 30
+        },
+        "learned": {
+          "sites": 0,
+          "ins": 0,
+          "reached": 0,
+          "active": 0,
+          "activeIns": 0,
+          "work": 0,
+          "setup": 0,
+          "workSites": 0,
+          "workIns": 0,
+          "workHelpers": 0
+        }
+      },
+      "growing": {
+        "prefix": 4,
+        "all": {
+          "sites": 270,
+          "ins": 1576,
+          "reached": 68,
+          "active": 36,
+          "activeIns": 372,
+          "work": 565,
+          "setup": 64,
+          "workSites": 62,
+          "workIns": 325,
+          "workHelpers": 30
+        },
+        "learned": {
+          "sites": 0,
+          "ins": 0,
+          "reached": 0,
+          "active": 0,
+          "activeIns": 0,
+          "work": 0,
+          "setup": 0,
+          "workSites": 0,
+          "workIns": 0,
+          "workHelpers": 0
+        }
+      }
+    },
+    "tests": 8,
+    "example": "<h1><a id=\"title\" class=\"anchor\" aria-hidden=\"true\" href=\"#title\"></a>Title</h1>"
+  },
+  {
+    "id": "06",
+    "before": 7580,
+    "after": 7595,
+    "functions": 3,
+    "forms": 19,
+    "outerForms": 10,
+    "outerSites": 10,
+    "outerFunctions": 1,
+    "eligible": 75,
+    "instructions": 262,
+    "comparisons": 2048,
+    "fixed": {
+      "forms": 4,
+      "forms3": 0,
+      "raw": 4,
+      "sites": 4,
+      "helpers": 4,
+      "parents": 1,
+      "ins": 20
+    },
+    "growing": {
+      "forms": 4,
+      "forms3": 0,
+      "raw": 4,
+      "sites": 4,
+      "helpers": 4,
+      "parents": 1,
+      "ins": 20
+    },
+    "runs": {
+      "fixed": {
+        "prefix": 0,
+        "all": {
+          "sites": 4,
+          "ins": 20,
+          "reached": 0,
+          "active": 0,
+          "activeIns": 0,
+          "work": 0,
+          "setup": 0,
+          "workSites": 0,
+          "workIns": 0,
+          "workHelpers": 0
+        },
+        "learned": {
+          "sites": 0,
+          "ins": 0,
+          "reached": 0,
+          "active": 0,
+          "activeIns": 0,
+          "work": 0,
+          "setup": 0,
+          "workSites": 0,
+          "workIns": 0,
+          "workHelpers": 0
+        }
+      },
+      "growing": {
+        "prefix": 5,
+        "all": {
+          "sites": 4,
+          "ins": 20,
+          "reached": 0,
+          "active": 0,
+          "activeIns": 0,
+          "work": 0,
+          "setup": 0,
+          "workSites": 0,
+          "workIns": 0,
+          "workHelpers": 0
+        },
+        "learned": {
+          "sites": 0,
+          "ins": 0,
+          "reached": 0,
+          "active": 0,
+          "activeIns": 0,
+          "work": 0,
+          "setup": 0,
+          "workSites": 0,
+          "workIns": 0,
+          "workHelpers": 0
+        }
+      }
+    },
+    "tests": 8,
+    "example": "000000ff"
+  },
+  {
+    "id": "07",
+    "before": 7595,
+    "after": 7644,
+    "functions": 130,
+    "forms": 152,
+    "outerForms": 102,
+    "outerSites": 157,
+    "outerFunctions": 40,
+    "eligible": 965,
+    "instructions": 12949,
+    "comparisons": 91136,
+    "fixed": {
+      "forms": 103,
+      "forms3": 29,
+      "raw": 178,
+      "sites": 131,
+      "helpers": 77,
+      "parents": 36,
+      "ins": 761
+    },
+    "growing": {
+      "forms": 103,
+      "forms3": 29,
+      "raw": 178,
+      "sites": 131,
+      "helpers": 77,
+      "parents": 36,
+      "ins": 761
+    },
+    "runs": {
+      "fixed": {
+        "prefix": 0,
+        "all": {
+          "sites": 131,
+          "ins": 761,
+          "reached": 28,
+          "active": 23,
+          "activeIns": 150,
+          "work": 2878,
+          "setup": 92,
+          "workSites": 23,
+          "workIns": 122,
+          "workHelpers": 18
+        },
+        "learned": {
+          "sites": 0,
+          "ins": 0,
+          "reached": 0,
+          "active": 0,
+          "activeIns": 0,
+          "work": 0,
+          "setup": 0,
+          "workSites": 0,
+          "workIns": 0,
+          "workHelpers": 0
+        }
+      },
+      "growing": {
+        "prefix": 6,
+        "all": {
+          "sites": 131,
+          "ins": 761,
+          "reached": 28,
+          "active": 23,
+          "activeIns": 150,
+          "work": 2878,
+          "setup": 92,
+          "workSites": 23,
+          "workIns": 122,
+          "workHelpers": 18
+        },
+        "learned": {
+          "sites": 0,
+          "ins": 0,
+          "reached": 0,
+          "active": 0,
+          "activeIns": 0,
+          "work": 0,
+          "setup": 0,
+          "workSites": 0,
+          "workIns": 0,
+          "workHelpers": 0
+        }
+      }
+    },
+    "tests": 8,
+    "example": "ee051068656c6c6ffe0500fe0500fe0500fe0500fe0500fe0500fe0500fe0500fe0500fe0500fe05"
+  },
+  {
+    "id": "08",
+    "before": 7644,
+    "after": 7740,
+    "functions": 142,
+    "forms": 198,
+    "outerForms": 135,
+    "outerSites": 348,
+    "outerFunctions": 53,
+    "eligible": 2161,
+    "instructions": 26081,
+    "comparisons": 155648,
+    "fixed": {
+      "forms": 101,
+      "forms3": 28,
+      "raw": 302,
+      "sites": 240,
+      "helpers": 80,
+      "parents": 47,
+      "ins": 1377
+    },
+    "growing": {
+      "forms": 102,
+      "forms3": 28,
+      "raw": 304,
+      "sites": 242,
+      "helpers": 81,
+      "parents": 47,
+      "ins": 1387
+    },
+    "runs": {
+      "fixed": {
+        "prefix": 0,
+        "all": {
+          "sites": 240,
+          "ins": 1377,
+          "reached": 92,
+          "active": 36,
+          "activeIns": 545,
+          "work": 59546,
+          "setup": 28,
+          "workSites": 91,
+          "workIns": 540,
+          "workHelpers": 35
+        },
+        "learned": {
+          "sites": 0,
+          "ins": 0,
+          "reached": 0,
+          "active": 0,
+          "activeIns": 0,
+          "work": 0,
+          "setup": 0,
+          "workSites": 0,
+          "workIns": 0,
+          "workHelpers": 0
+        }
+      },
+      "growing": {
+        "prefix": 7,
+        "all": {
+          "sites": 242,
+          "ins": 1387,
+          "reached": 92,
+          "active": 36,
+          "activeIns": 545,
+          "work": 59546,
+          "setup": 28,
+          "workSites": 91,
+          "workIns": 540,
+          "workHelpers": 35
+        },
+        "learned": {
+          "sites": 2,
+          "ins": 10,
+          "reached": 0,
+          "active": 0,
+          "activeIns": 0,
+          "work": 0,
+          "setup": 0,
+          "workSites": 0,
+          "workIns": 0,
+          "workHelpers": 0
+        }
+      }
+    },
+    "tests": 8,
+    "example": "[{\"Delete\":\"one\"},{\"Insert\":\"two\"}]"
+  },
+  {
+    "id": "09",
+    "before": 7740,
+    "after": 7777,
+    "functions": 72,
+    "forms": 100,
+    "outerForms": 64,
+    "outerSites": 137,
+    "outerFunctions": 19,
+    "eligible": 863,
+    "instructions": 7605,
+    "comparisons": 77824,
+    "fixed": {
+      "forms": 53,
+      "forms3": 12,
+      "raw": 121,
+      "sites": 93,
+      "helpers": 42,
+      "parents": 18,
+      "ins": 532
+    },
+    "growing": {
+      "forms": 63,
+      "forms3": 19,
+      "raw": 152,
+      "sites": 106,
+      "helpers": 45,
+      "parents": 18,
+      "ins": 638
+    },
+    "runs": {
+      "fixed": {
+        "prefix": 0,
+        "all": {
+          "sites": 93,
+          "ins": 532,
+          "reached": 8,
+          "active": 7,
+          "activeIns": 53,
+          "work": 1745332,
+          "setup": 0,
+          "workSites": 8,
+          "workIns": 53,
+          "workHelpers": 7
+        },
+        "learned": {
+          "sites": 0,
+          "ins": 0,
+          "reached": 0,
+          "active": 0,
+          "activeIns": 0,
+          "work": 0,
+          "setup": 0,
+          "workSites": 0,
+          "workIns": 0,
+          "workHelpers": 0
+        }
+      },
+      "growing": {
+        "prefix": 8,
+        "all": {
+          "sites": 106,
+          "ins": 638,
+          "reached": 8,
+          "active": 7,
+          "activeIns": 53,
+          "work": 1745332,
+          "setup": 0,
+          "workSites": 8,
+          "workIns": 53,
+          "workHelpers": 7
+        },
+        "learned": {
+          "sites": 21,
+          "ins": 146,
+          "reached": 0,
+          "active": 0,
+          "activeIns": 0,
+          "work": 0,
+          "setup": 0,
+          "workSites": 0,
+          "workIns": 0,
+          "workHelpers": 0
+        }
+      }
+    },
+    "tests": 8,
+    "example": "ff3600ffff3600ffff3600ffff3600ffff4c00ffff3600ffff3600ffff3600ffff3600ffff4c00ff"
+  },
+  {
+    "id": "10",
+    "before": 7777,
+    "after": 7778,
+    "functions": 3,
+    "forms": 1,
+    "outerForms": 1,
+    "outerSites": 1,
+    "outerFunctions": 1,
+    "eligible": 10,
+    "instructions": 165,
+    "comparisons": 0,
+    "fixed": {
+      "forms": 0,
+      "forms3": 0,
+      "raw": 0,
+      "sites": 0,
+      "helpers": 0,
+      "parents": 0,
+      "ins": 0
+    },
+    "growing": {
+      "forms": 0,
+      "forms3": 0,
+      "raw": 0,
+      "sites": 0,
+      "helpers": 0,
+      "parents": 0,
+      "ins": 0
+    },
+    "runs": {
+      "fixed": {
+        "prefix": 0,
+        "all": {
+          "sites": 0,
+          "ins": 0,
+          "reached": 0,
+          "active": 0,
+          "activeIns": 0,
+          "work": 0,
+          "setup": 0,
+          "workSites": 0,
+          "workIns": 0,
+          "workHelpers": 0
+        },
+        "learned": {
+          "sites": 0,
+          "ins": 0,
+          "reached": 0,
+          "active": 0,
+          "activeIns": 0,
+          "work": 0,
+          "setup": 0,
+          "workSites": 0,
+          "workIns": 0,
+          "workHelpers": 0
+        }
+      },
+      "growing": {
+        "prefix": 9,
+        "all": {
+          "sites": 0,
+          "ins": 0,
+          "reached": 0,
+          "active": 0,
+          "activeIns": 0,
+          "work": 0,
+          "setup": 0,
+          "workSites": 0,
+          "workIns": 0,
+          "workHelpers": 0
+        },
+        "learned": {
+          "sites": 0,
+          "ins": 0,
+          "reached": 0,
+          "active": 0,
+          "activeIns": 0,
+          "work": 0,
+          "setup": 0,
+          "workSites": 0,
+          "workIns": 0,
+          "workHelpers": 0
+        }
+      },
+      "p1": {
+        "prefix": 1,
+        "all": {
+          "sites": 0,
+          "ins": 0,
+          "reached": 0,
+          "active": 0,
+          "activeIns": 0,
+          "work": 0,
+          "setup": 0,
+          "workSites": 0,
+          "workIns": 0,
+          "workHelpers": 0
+        },
+        "learned": {
+          "sites": 0,
+          "ins": 0,
+          "reached": 0,
+          "active": 0,
+          "activeIns": 0,
+          "work": 0,
+          "setup": 0,
+          "workSites": 0,
+          "workIns": 0,
+          "workHelpers": 0
+        }
+      },
+      "p2": {
+        "prefix": 2,
+        "all": {
+          "sites": 0,
+          "ins": 0,
+          "reached": 0,
+          "active": 0,
+          "activeIns": 0,
+          "work": 0,
+          "setup": 0,
+          "workSites": 0,
+          "workIns": 0,
+          "workHelpers": 0
+        },
+        "learned": {
+          "sites": 0,
+          "ins": 0,
+          "reached": 0,
+          "active": 0,
+          "activeIns": 0,
+          "work": 0,
+          "setup": 0,
+          "workSites": 0,
+          "workIns": 0,
+          "workHelpers": 0
+        }
+      },
+      "p3": {
+        "prefix": 3,
+        "all": {
+          "sites": 0,
+          "ins": 0,
+          "reached": 0,
+          "active": 0,
+          "activeIns": 0,
+          "work": 0,
+          "setup": 0,
+          "workSites": 0,
+          "workIns": 0,
+          "workHelpers": 0
+        },
+        "learned": {
+          "sites": 0,
+          "ins": 0,
+          "reached": 0,
+          "active": 0,
+          "activeIns": 0,
+          "work": 0,
+          "setup": 0,
+          "workSites": 0,
+          "workIns": 0,
+          "workHelpers": 0
+        }
+      },
+      "p4": {
+        "prefix": 4,
+        "all": {
+          "sites": 0,
+          "ins": 0,
+          "reached": 0,
+          "active": 0,
+          "activeIns": 0,
+          "work": 0,
+          "setup": 0,
+          "workSites": 0,
+          "workIns": 0,
+          "workHelpers": 0
+        },
+        "learned": {
+          "sites": 0,
+          "ins": 0,
+          "reached": 0,
+          "active": 0,
+          "activeIns": 0,
+          "work": 0,
+          "setup": 0,
+          "workSites": 0,
+          "workIns": 0,
+          "workHelpers": 0
+        }
+      },
+      "p5": {
+        "prefix": 5,
+        "all": {
+          "sites": 0,
+          "ins": 0,
+          "reached": 0,
+          "active": 0,
+          "activeIns": 0,
+          "work": 0,
+          "setup": 0,
+          "workSites": 0,
+          "workIns": 0,
+          "workHelpers": 0
+        },
+        "learned": {
+          "sites": 0,
+          "ins": 0,
+          "reached": 0,
+          "active": 0,
+          "activeIns": 0,
+          "work": 0,
+          "setup": 0,
+          "workSites": 0,
+          "workIns": 0,
+          "workHelpers": 0
+        }
+      },
+      "p6": {
+        "prefix": 6,
+        "all": {
+          "sites": 0,
+          "ins": 0,
+          "reached": 0,
+          "active": 0,
+          "activeIns": 0,
+          "work": 0,
+          "setup": 0,
+          "workSites": 0,
+          "workIns": 0,
+          "workHelpers": 0
+        },
+        "learned": {
+          "sites": 0,
+          "ins": 0,
+          "reached": 0,
+          "active": 0,
+          "activeIns": 0,
+          "work": 0,
+          "setup": 0,
+          "workSites": 0,
+          "workIns": 0,
+          "workHelpers": 0
+        }
+      },
+      "p7": {
+        "prefix": 7,
+        "all": {
+          "sites": 0,
+          "ins": 0,
+          "reached": 0,
+          "active": 0,
+          "activeIns": 0,
+          "work": 0,
+          "setup": 0,
+          "workSites": 0,
+          "workIns": 0,
+          "workHelpers": 0
+        },
+        "learned": {
+          "sites": 0,
+          "ins": 0,
+          "reached": 0,
+          "active": 0,
+          "activeIns": 0,
+          "work": 0,
+          "setup": 0,
+          "workSites": 0,
+          "workIns": 0,
+          "workHelpers": 0
+        }
+      },
+      "p8": {
+        "prefix": 8,
+        "all": {
+          "sites": 0,
+          "ins": 0,
+          "reached": 0,
+          "active": 0,
+          "activeIns": 0,
+          "work": 0,
+          "setup": 0,
+          "workSites": 0,
+          "workIns": 0,
+          "workHelpers": 0
+        },
+        "learned": {
+          "sites": 0,
+          "ins": 0,
+          "reached": 0,
+          "active": 0,
+          "activeIns": 0,
+          "work": 0,
+          "setup": 0,
+          "workSites": 0,
+          "workIns": 0,
+          "workHelpers": 0
+        }
+      },
+      "p9": {
+        "prefix": 9,
+        "all": {
+          "sites": 0,
+          "ins": 0,
+          "reached": 0,
+          "active": 0,
+          "activeIns": 0,
+          "work": 0,
+          "setup": 0,
+          "workSites": 0,
+          "workIns": 0,
+          "workHelpers": 0
+        },
+        "learned": {
+          "sites": 0,
+          "ins": 0,
+          "reached": 0,
+          "active": 0,
+          "activeIns": 0,
+          "work": 0,
+          "setup": 0,
+          "workSites": 0,
+          "workIns": 0,
+          "workHelpers": 0
+        }
+      }
+    },
+    "tests": 8,
+    "example": "-37,2"
+  },
+  {
+    "id": "11",
+    "before": 7778,
+    "after": 7815,
+    "functions": 47,
+    "forms": 100,
+    "outerForms": 66,
+    "outerSites": 109,
+    "outerFunctions": 17,
+    "eligible": 687,
+    "instructions": 6459,
+    "comparisons": 51712,
+    "fixed": {
+      "forms": 63,
+      "forms3": 20,
+      "raw": 101,
+      "sites": 78,
+      "helpers": 47,
+      "parents": 16,
+      "ins": 463
+    },
+    "growing": {
+      "forms": 63,
+      "forms3": 20,
+      "raw": 101,
+      "sites": 78,
+      "helpers": 47,
+      "parents": 16,
+      "ins": 463
+    },
+    "runs": {
+      "fixed": {
+        "prefix": 0,
+        "all": {
+          "sites": 78,
+          "ins": 463,
+          "reached": 1,
+          "active": 1,
+          "activeIns": 5,
+          "work": 4,
+          "setup": 0,
+          "workSites": 1,
+          "workIns": 5,
+          "workHelpers": 1
+        },
+        "learned": {
+          "sites": 0,
+          "ins": 0,
+          "reached": 0,
+          "active": 0,
+          "activeIns": 0,
+          "work": 0,
+          "setup": 0,
+          "workSites": 0,
+          "workIns": 0,
+          "workHelpers": 0
+        }
+      },
+      "growing": {
+        "prefix": 10,
+        "all": {
+          "sites": 78,
+          "ins": 463,
+          "reached": 1,
+          "active": 1,
+          "activeIns": 5,
+          "work": 4,
+          "setup": 0,
+          "workSites": 1,
+          "workIns": 5,
+          "workHelpers": 1
+        },
+        "learned": {
+          "sites": 0,
+          "ins": 0,
+          "reached": 0,
+          "active": 0,
+          "activeIns": 0,
+          "work": 0,
+          "setup": 0,
+          "workSites": 0,
+          "workIns": 0,
+          "workHelpers": 0
+        }
+      },
+      "p1": {
+        "prefix": 1,
+        "all": {
+          "sites": 78,
+          "ins": 463,
+          "reached": 1,
+          "active": 1,
+          "activeIns": 5,
+          "work": 4,
+          "setup": 0,
+          "workSites": 1,
+          "workIns": 5,
+          "workHelpers": 1
+        },
+        "learned": {
+          "sites": 0,
+          "ins": 0,
+          "reached": 0,
+          "active": 0,
+          "activeIns": 0,
+          "work": 0,
+          "setup": 0,
+          "workSites": 0,
+          "workIns": 0,
+          "workHelpers": 0
+        }
+      },
+      "p2": {
+        "prefix": 2,
+        "all": {
+          "sites": 78,
+          "ins": 463,
+          "reached": 1,
+          "active": 1,
+          "activeIns": 5,
+          "work": 4,
+          "setup": 0,
+          "workSites": 1,
+          "workIns": 5,
+          "workHelpers": 1
+        },
+        "learned": {
+          "sites": 0,
+          "ins": 0,
+          "reached": 0,
+          "active": 0,
+          "activeIns": 0,
+          "work": 0,
+          "setup": 0,
+          "workSites": 0,
+          "workIns": 0,
+          "workHelpers": 0
+        }
+      },
+      "p3": {
+        "prefix": 3,
+        "all": {
+          "sites": 78,
+          "ins": 463,
+          "reached": 1,
+          "active": 1,
+          "activeIns": 5,
+          "work": 4,
+          "setup": 0,
+          "workSites": 1,
+          "workIns": 5,
+          "workHelpers": 1
+        },
+        "learned": {
+          "sites": 0,
+          "ins": 0,
+          "reached": 0,
+          "active": 0,
+          "activeIns": 0,
+          "work": 0,
+          "setup": 0,
+          "workSites": 0,
+          "workIns": 0,
+          "workHelpers": 0
+        }
+      },
+      "p4": {
+        "prefix": 4,
+        "all": {
+          "sites": 78,
+          "ins": 463,
+          "reached": 1,
+          "active": 1,
+          "activeIns": 5,
+          "work": 4,
+          "setup": 0,
+          "workSites": 1,
+          "workIns": 5,
+          "workHelpers": 1
+        },
+        "learned": {
+          "sites": 0,
+          "ins": 0,
+          "reached": 0,
+          "active": 0,
+          "activeIns": 0,
+          "work": 0,
+          "setup": 0,
+          "workSites": 0,
+          "workIns": 0,
+          "workHelpers": 0
+        }
+      },
+      "p5": {
+        "prefix": 5,
+        "all": {
+          "sites": 78,
+          "ins": 463,
+          "reached": 1,
+          "active": 1,
+          "activeIns": 5,
+          "work": 4,
+          "setup": 0,
+          "workSites": 1,
+          "workIns": 5,
+          "workHelpers": 1
+        },
+        "learned": {
+          "sites": 0,
+          "ins": 0,
+          "reached": 0,
+          "active": 0,
+          "activeIns": 0,
+          "work": 0,
+          "setup": 0,
+          "workSites": 0,
+          "workIns": 0,
+          "workHelpers": 0
+        }
+      },
+      "p6": {
+        "prefix": 6,
+        "all": {
+          "sites": 78,
+          "ins": 463,
+          "reached": 1,
+          "active": 1,
+          "activeIns": 5,
+          "work": 4,
+          "setup": 0,
+          "workSites": 1,
+          "workIns": 5,
+          "workHelpers": 1
+        },
+        "learned": {
+          "sites": 0,
+          "ins": 0,
+          "reached": 0,
+          "active": 0,
+          "activeIns": 0,
+          "work": 0,
+          "setup": 0,
+          "workSites": 0,
+          "workIns": 0,
+          "workHelpers": 0
+        }
+      },
+      "p7": {
+        "prefix": 7,
+        "all": {
+          "sites": 78,
+          "ins": 463,
+          "reached": 1,
+          "active": 1,
+          "activeIns": 5,
+          "work": 4,
+          "setup": 0,
+          "workSites": 1,
+          "workIns": 5,
+          "workHelpers": 1
+        },
+        "learned": {
+          "sites": 0,
+          "ins": 0,
+          "reached": 0,
+          "active": 0,
+          "activeIns": 0,
+          "work": 0,
+          "setup": 0,
+          "workSites": 0,
+          "workIns": 0,
+          "workHelpers": 0
+        }
+      },
+      "p8": {
+        "prefix": 8,
+        "all": {
+          "sites": 78,
+          "ins": 463,
+          "reached": 1,
+          "active": 1,
+          "activeIns": 5,
+          "work": 4,
+          "setup": 0,
+          "workSites": 1,
+          "workIns": 5,
+          "workHelpers": 1
+        },
+        "learned": {
+          "sites": 0,
+          "ins": 0,
+          "reached": 0,
+          "active": 0,
+          "activeIns": 0,
+          "work": 0,
+          "setup": 0,
+          "workSites": 0,
+          "workIns": 0,
+          "workHelpers": 0
+        }
+      },
+      "p9": {
+        "prefix": 9,
+        "all": {
+          "sites": 78,
+          "ins": 463,
+          "reached": 1,
+          "active": 1,
+          "activeIns": 5,
+          "work": 4,
+          "setup": 0,
+          "workSites": 1,
+          "workIns": 5,
+          "workHelpers": 1
+        },
+        "learned": {
+          "sites": 0,
+          "ins": 0,
+          "reached": 0,
+          "active": 0,
+          "activeIns": 0,
+          "work": 0,
+          "setup": 0,
+          "workSites": 0,
+          "workIns": 0,
+          "workHelpers": 0
+        }
+      }
+    },
+    "tests": 13,
+    "example": "1"
+  },
+  {
+    "id": "12",
+    "before": 7815,
+    "after": 8092,
+    "functions": 283,
+    "forms": 378,
+    "outerForms": 259,
+    "outerSites": 620,
+    "outerFunctions": 157,
+    "eligible": 3906,
+    "instructions": 26296,
+    "comparisons": 225792,
+    "fixed": {
+      "forms": 100,
+      "forms3": 8,
+      "raw": 440,
+      "sites": 382,
+      "helpers": 95,
+      "parents": 133,
+      "ins": 2017
+    },
+    "growing": {
+      "forms": 101,
+      "forms3": 8,
+      "raw": 441,
+      "sites": 383,
+      "helpers": 96,
+      "parents": 133,
+      "ins": 2022
+    },
+    "runs": {
+      "fixed": {
+        "prefix": 0,
+        "all": {
+          "sites": 382,
+          "ins": 2017,
+          "reached": 55,
+          "active": 20,
+          "activeIns": 289,
+          "work": 3785,
+          "setup": 0,
+          "workSites": 55,
+          "workIns": 289,
+          "workHelpers": 20
+        },
+        "learned": {
+          "sites": 0,
+          "ins": 0,
+          "reached": 0,
+          "active": 0,
+          "activeIns": 0,
+          "work": 0,
+          "setup": 0,
+          "workSites": 0,
+          "workIns": 0,
+          "workHelpers": 0
+        }
+      },
+      "growing": {
+        "prefix": 11,
+        "all": {
+          "sites": 383,
+          "ins": 2022,
+          "reached": 55,
+          "active": 20,
+          "activeIns": 289,
+          "work": 3785,
+          "setup": 0,
+          "workSites": 55,
+          "workIns": 289,
+          "workHelpers": 20
+        },
+        "learned": {
+          "sites": 1,
+          "ins": 5,
+          "reached": 0,
+          "active": 0,
+          "activeIns": 0,
+          "work": 0,
+          "setup": 0,
+          "workSites": 0,
+          "workIns": 0,
+          "workHelpers": 0
+        }
+      },
+      "p1": {
+        "prefix": 1,
+        "all": {
+          "sites": 382,
+          "ins": 2017,
+          "reached": 55,
+          "active": 20,
+          "activeIns": 289,
+          "work": 3785,
+          "setup": 0,
+          "workSites": 55,
+          "workIns": 289,
+          "workHelpers": 20
+        },
+        "learned": {
+          "sites": 0,
+          "ins": 0,
+          "reached": 0,
+          "active": 0,
+          "activeIns": 0,
+          "work": 0,
+          "setup": 0,
+          "workSites": 0,
+          "workIns": 0,
+          "workHelpers": 0
+        }
+      },
+      "p2": {
+        "prefix": 2,
+        "all": {
+          "sites": 382,
+          "ins": 2017,
+          "reached": 55,
+          "active": 20,
+          "activeIns": 289,
+          "work": 3785,
+          "setup": 0,
+          "workSites": 55,
+          "workIns": 289,
+          "workHelpers": 20
+        },
+        "learned": {
+          "sites": 0,
+          "ins": 0,
+          "reached": 0,
+          "active": 0,
+          "activeIns": 0,
+          "work": 0,
+          "setup": 0,
+          "workSites": 0,
+          "workIns": 0,
+          "workHelpers": 0
+        }
+      },
+      "p3": {
+        "prefix": 3,
+        "all": {
+          "sites": 382,
+          "ins": 2017,
+          "reached": 55,
+          "active": 20,
+          "activeIns": 289,
+          "work": 3785,
+          "setup": 0,
+          "workSites": 55,
+          "workIns": 289,
+          "workHelpers": 20
+        },
+        "learned": {
+          "sites": 0,
+          "ins": 0,
+          "reached": 0,
+          "active": 0,
+          "activeIns": 0,
+          "work": 0,
+          "setup": 0,
+          "workSites": 0,
+          "workIns": 0,
+          "workHelpers": 0
+        }
+      },
+      "p4": {
+        "prefix": 4,
+        "all": {
+          "sites": 382,
+          "ins": 2017,
+          "reached": 55,
+          "active": 20,
+          "activeIns": 289,
+          "work": 3785,
+          "setup": 0,
+          "workSites": 55,
+          "workIns": 289,
+          "workHelpers": 20
+        },
+        "learned": {
+          "sites": 0,
+          "ins": 0,
+          "reached": 0,
+          "active": 0,
+          "activeIns": 0,
+          "work": 0,
+          "setup": 0,
+          "workSites": 0,
+          "workIns": 0,
+          "workHelpers": 0
+        }
+      },
+      "p5": {
+        "prefix": 5,
+        "all": {
+          "sites": 382,
+          "ins": 2017,
+          "reached": 55,
+          "active": 20,
+          "activeIns": 289,
+          "work": 3785,
+          "setup": 0,
+          "workSites": 55,
+          "workIns": 289,
+          "workHelpers": 20
+        },
+        "learned": {
+          "sites": 0,
+          "ins": 0,
+          "reached": 0,
+          "active": 0,
+          "activeIns": 0,
+          "work": 0,
+          "setup": 0,
+          "workSites": 0,
+          "workIns": 0,
+          "workHelpers": 0
+        }
+      },
+      "p6": {
+        "prefix": 6,
+        "all": {
+          "sites": 382,
+          "ins": 2017,
+          "reached": 55,
+          "active": 20,
+          "activeIns": 289,
+          "work": 3785,
+          "setup": 0,
+          "workSites": 55,
+          "workIns": 289,
+          "workHelpers": 20
+        },
+        "learned": {
+          "sites": 0,
+          "ins": 0,
+          "reached": 0,
+          "active": 0,
+          "activeIns": 0,
+          "work": 0,
+          "setup": 0,
+          "workSites": 0,
+          "workIns": 0,
+          "workHelpers": 0
+        }
+      },
+      "p7": {
+        "prefix": 7,
+        "all": {
+          "sites": 382,
+          "ins": 2017,
+          "reached": 55,
+          "active": 20,
+          "activeIns": 289,
+          "work": 3785,
+          "setup": 0,
+          "workSites": 55,
+          "workIns": 289,
+          "workHelpers": 20
+        },
+        "learned": {
+          "sites": 0,
+          "ins": 0,
+          "reached": 0,
+          "active": 0,
+          "activeIns": 0,
+          "work": 0,
+          "setup": 0,
+          "workSites": 0,
+          "workIns": 0,
+          "workHelpers": 0
+        }
+      },
+      "p8": {
+        "prefix": 8,
+        "all": {
+          "sites": 382,
+          "ins": 2017,
+          "reached": 55,
+          "active": 20,
+          "activeIns": 289,
+          "work": 3785,
+          "setup": 0,
+          "workSites": 55,
+          "workIns": 289,
+          "workHelpers": 20
+        },
+        "learned": {
+          "sites": 0,
+          "ins": 0,
+          "reached": 0,
+          "active": 0,
+          "activeIns": 0,
+          "work": 0,
+          "setup": 0,
+          "workSites": 0,
+          "workIns": 0,
+          "workHelpers": 0
+        }
+      },
+      "p9": {
+        "prefix": 9,
+        "all": {
+          "sites": 383,
+          "ins": 2022,
+          "reached": 55,
+          "active": 20,
+          "activeIns": 289,
+          "work": 3785,
+          "setup": 0,
+          "workSites": 55,
+          "workIns": 289,
+          "workHelpers": 20
+        },
+        "learned": {
+          "sites": 1,
+          "ins": 5,
+          "reached": 0,
+          "active": 0,
+          "activeIns": 0,
+          "work": 0,
+          "setup": 0,
+          "workSites": 0,
+          "workIns": 0,
+          "workHelpers": 0
+        }
+      }
+    },
+    "tests": 24,
+    "example": "4294967295,134701055,0.04015796854812644,-0.0915493312309268"
+  }
+]

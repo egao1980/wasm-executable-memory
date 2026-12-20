@@ -1,0 +1,28 @@
+{
+  name: 'convert',
+  sha256: '6fcfc2b61018580061cf5784473efcfffbff2dc7b00f293e4024da91fc3d774b',
+  pixels: 16777216,
+  accepted: 306,
+  rejected: 368
+}
+{
+  name: 'alternate',
+  sha256: '9de500f51270b716126cba341ad1dd8798e8a3637f608186e74a186fcc982222',
+  pixels: 16777216,
+  accepted: 304,
+  rejected: 370
+}
+{
+  name: 'wrong-order',
+  firstMismatch: [ 0, 1, 2 ],
+  actual: [ 17, 129, 128 ],
+  wanted: [ 17, 129, 127 ]
+}
+{
+  name: 'gray',
+  sha256: 'fa909a293a638900c8344d09cf8db4fae75722dbb2fabb246a5f831ea818f375',
+  pixels: 16777216,
+  accepted: 310,
+  rejected: 364
+}
+Both repeat builds match. All checks passed.

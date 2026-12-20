@@ -1,0 +1,7 @@
+# Blind learning curve
+
+Start from the prior bank including both Brotli and LZ4. Compare the same masked input at each step against this fixed baseline and the growing bank, preserving earlier providers. Numbered samples are selected by a separate agent without access to the results. Work in supplied order. Never admit a sample into its own memory. Freeze plans before unmasking, then run linked builds. Retain difficult cases and zero gains.
+
+Use exact typed expression trees with 1 to 3 local arguments and at least 2 scalar operations, normalized by first use. Count distinct forms and select outermost hits per tree. Measure instructions in matches including reads and constants, normalized by all instructions in the target including end markers and excluding local declarations. Report incremental coverage relative to the paired baseline. Also track changes to the inventory. Distinguish isolated expression probes from actual calls to linked helpers during whole-library workloads. Track exercised sites and instructions in those sites, plus calls into providers learned during the series. Do not count forecasts or probes as workload hits.
+
+For a same-target comparison, replay the last three samples against each prefix ending before those three. Keep these checkpoints separate from the sequential run. This controls for changing library difficulty but is a small panel. The live check uses the same host workload and compares outputs against the original. No claim of equivalence for arbitrary inputs or performance improvement.
