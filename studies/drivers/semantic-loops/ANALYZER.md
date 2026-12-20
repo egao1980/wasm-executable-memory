@@ -8,11 +8,9 @@ Uses only the original bank and the corresponding earlier expression catalogs. C
 
 ```lisp
 
-(asdf:load-system "wasm-backend-lisp")
-(asdf:load-system "logic-backend-datalog")
-(load "pipeline.lisp")
-(load "api/semantic.lisp")
-(in-package #:wasm-analysis.semantic)
+(asdf:load-asd (truename "toolkit/wasm-analysis-tools.asd"))
+(asdf:load-system "wasm-analysis-tools/semantic")
+(in-package #:wasm-analysis-tools/semantic)
 
 (defvar *fields* nil)
 (defparameter *out-dir* #p"./")

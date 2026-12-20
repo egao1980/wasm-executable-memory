@@ -73,11 +73,9 @@ The following forms reproduce this experiment in the pipeline package selected b
 
 ```lisp
 
-(asdf:load-system "wasm-backend-lisp")
-(asdf:load-system "logic-backend-datalog")
-(load "pipeline.lisp")
-(load "api/incremental.lisp")
-(in-package #:wasm-analysis.incremental)
+(asdf:load-asd (truename "toolkit/wasm-analysis-tools.asd"))
+(asdf:load-system "wasm-analysis-tools/incremental")
+(in-package #:wasm-analysis-tools/incremental)
 
 (defvar *fields* nil)
 (defparameter *out-dir* #p"./")

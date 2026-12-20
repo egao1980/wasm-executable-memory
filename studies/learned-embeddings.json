@@ -85,7 +85,7 @@
   ],
   "run.lisp": [
    "fixtures/learned-embeddings/run.lisp",
-   "41e3794b054c5e70d30b8eed0daddf1ca7ca8095707dc133d46fc44ddbe929e6"
+   "9ef36ef256239aae3d75d1e4f8c51b7dd23b635d020ac02e17a7a92918b7d6d7"
   ],
   "sources.txt": [
    "fixtures/learned-embeddings/sources.txt",
@@ -359,57 +359,61 @@
    "fixtures/learned-embeddings/wasm-retrieval-run.asd",
    "76b195c1bc5d89fd0ece53d14e5d36b26ade17f2aeaf425803e2154f0cd03763"
   ],
-  "pipeline.lisp": [
-   "@pipeline.lisp",
-   "cd52715d388f4ee690947a56bd35f19d7d7a82d01252a699221873e0595fd3c3"
+  "toolkit/api/pipeline.lisp": [
+   "@api/pipeline.lisp",
+   "47c322a6b142494374559bee66141a4e61879a7eb32e5547903d9a46674cf204"
   ],
-  "api/embeddings.lisp": [
+  "toolkit/api/embeddings.lisp": [
    "@api/embeddings.lisp",
-   "10710e004f9b11368af27ad0fcd3cdca9b53c146d68f7eee2cdd791520643a06"
+   "0baa61f239f4df12e1e71b11d6c6a125ee60d84fec11cc723eba81647b164458"
   ],
-  "pipelines/embeddings/collect.lisp": [
+  "toolkit/pipelines/embeddings/collect.lisp": [
    "@pipelines/embeddings/collect.lisp",
    "08fc3da8e562be8b11fb8c29948455493d6abff509d6d4c7fbe884d5d477bff7"
   ],
-  "pipelines/embeddings/filter.lisp": [
+  "toolkit/pipelines/embeddings/filter.lisp": [
    "@pipelines/embeddings/filter.lisp",
    "9dcc0fe1fbdee9b8fd4623e84efdec097f5d40493756eccbb57bf7a35a80905f"
   ],
-  "pipelines/embeddings/builds.lisp": [
+  "toolkit/pipelines/embeddings/builds.lisp": [
    "@pipelines/embeddings/builds.lisp",
    "8535644e5182f7293f1f5f63613094aec7b3408688151b38fd28052505307f6a"
   ],
-  "pipelines/embeddings/features.lisp": [
+  "toolkit/pipelines/embeddings/features.lisp": [
    "@pipelines/embeddings/features.lisp",
    "6f2968f08843d1f34c8ed58f1f8fbc2cfd0c6e6571dab6d0c6aa4a170713259c"
   ],
-  "pipelines/embeddings/abi.lisp": [
+  "toolkit/pipelines/embeddings/abi.lisp": [
    "@pipelines/embeddings/abi.lisp",
    "ef3958ca19c0fe1a959c39f530a28d2a030be4dd54c8ebe4be311572e4479780"
   ],
-  "pipelines/embeddings/client.lisp": [
+  "toolkit/pipelines/embeddings/client.lisp": [
    "@pipelines/embeddings/client.lisp",
    "97edd6c8b045a37912c29d08e18b8657aa87f624a614add10fb695f2a3f91c0e"
   ],
-  "pipelines/embeddings/batches.lisp": [
+  "toolkit/pipelines/embeddings/batches.lisp": [
    "@pipelines/embeddings/batches.lisp",
    "d261342d81390d818e4f7d9793ae70cb15a275113ea12289ff78cb8ca9df2791"
   ],
-  "pipelines/embeddings/score.lisp": [
+  "toolkit/pipelines/embeddings/score.lisp": [
    "@pipelines/embeddings/score.lisp",
    "7fdacbeaecbce0046d837c4b7ffb921ff3f604f2895be84d5cfcf7524835619d"
   ],
-  "pipelines/embeddings/controls.lisp": [
+  "toolkit/pipelines/embeddings/controls.lisp": [
    "@pipelines/embeddings/controls.lisp",
    "81e474a37c43a455f978e57a83d25bd315fcb2fcfc103c82e08b7b23d6a75767"
   ],
-  "pipelines/embeddings/summary.lisp": [
+  "toolkit/pipelines/embeddings/summary.lisp": [
    "@pipelines/embeddings/summary.lisp",
    "f3003e9965ee12a2573e20fb26d38327126fa7443fd002c6baf8fab6d3a9c6e7"
   ],
-  "pipelines/embeddings/runner.lisp": [
+  "toolkit/pipelines/embeddings/runner.lisp": [
    "@pipelines/embeddings/runner.lisp",
    "b69a2fed29832839814a006924a79506d55006f04c3db35ce0939436cb3010d2"
+  ],
+  "toolkit/wasm-analysis-tools.asd": [
+   "@wasm-analysis-tools.asd",
+   "915634548d05280a2d3d39b59e2db8418007c4334e4fc1b73d1fa3e8ad17d012"
   ]
  },
  "expected": {

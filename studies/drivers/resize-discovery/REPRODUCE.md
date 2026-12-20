@@ -5,11 +5,9 @@ Use a scratch copy of this directory as the working directory. Evaluate in the p
 ## Inspect types and operations
 
 ```lisp
-(asdf:load-system "wasm-backend-lisp")
-(asdf:load-system "logic-backend-datalog")
-(load "pipeline.lisp")
-(load "api/resize.lisp")
-(in-package #:wasm-analysis.resize)
+(asdf:load-asd (truename "toolkit/wasm-analysis-tools.asd"))
+(asdf:load-system "wasm-analysis-tools/resize")
+(in-package #:wasm-analysis-tools/resize)
 (defparameter *engine* (make-instance 'wasm-backend-lisp:lisp-engine))
 (defparameter *source-bin* #p"squoosh_resize_bg.wasm")
 (defparameter *original* (stack-wasm:validate-module (stack-wasm:read-wasm *source-bin*)))

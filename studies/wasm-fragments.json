@@ -37,7 +37,7 @@
   ],
   "README.md": [
    "drivers/wasm-fragments/README.md",
-   "510edc60973e394f1b23462ab4b48358213f1f13a8f22bb3f2b42626a4b10b2e"
+   "4931dcffb6e433a8162b39b514bc7ee5da3344cf750c92037b0d8952cf1a8a8c"
   ],
   "blind.wasm": [
    "fixtures/wasm-cross-match/blind.wasm",
@@ -63,45 +63,49 @@
    "fixtures/wasm-fragments/verify.mjs",
    "b8eb9c4aa2e9da2db61471068dbb4d40bd855dddeb2a94f60db3e992dad6b066"
   ],
-  "pipeline.lisp": [
-   "@pipeline.lisp",
-   "cd52715d388f4ee690947a56bd35f19d7d7a82d01252a699221873e0595fd3c3"
+  "toolkit/api/pipeline.lisp": [
+   "@api/pipeline.lisp",
+   "47c322a6b142494374559bee66141a4e61879a7eb32e5547903d9a46674cf204"
   ],
-  "api/fragments.lisp": [
+  "toolkit/api/fragments.lisp": [
    "@api/fragments.lisp",
-   "d72ff8c00cbdbab2edd095ded830fb286c80f629959d6f1d93b1b386f89f267d"
+   "4d0918638e1fb18046bace35b285d5fc043c6ac4003017ce10841968f0484e82"
   ],
-  "pipelines/resize/fields-of.lisp": [
+  "toolkit/pipelines/resize/fields-of.lisp": [
    "@pipelines/resize/fields-of.lisp",
    "a9f3fdc649a98a354682c5b38fa2541b4afda3fa3e3db594f5a95a7f752bbda1"
   ],
-  "pipelines/fragments/emit-module.lisp": [
+  "toolkit/pipelines/fragments/emit-module.lisp": [
    "@pipelines/fragments/emit-module.lisp",
    "e59be7730755a601d70863fbd9c6fb0350889f0d6ba46cffa2064a7f78b3e413"
   ],
-  "pipelines/fragments/arithmetic-tree.lisp": [
+  "toolkit/pipelines/fragments/arithmetic-tree.lisp": [
    "@pipelines/fragments/arithmetic-tree.lisp",
    "4addbc942c40ffdffbdb37d0023f19a56fd25e82cf6f92f687300f510e1cfede"
   ],
-  "pipelines/fragments/infer-key.lisp": [
+  "toolkit/pipelines/fragments/infer-key.lisp": [
    "@pipelines/fragments/infer-key.lisp",
    "67fe9251484638fa1db6300ade46c674165eb2dec60cccb6c96d1f5b424b7345"
   ],
-  "pipelines/fragments/fragment-fn.lisp": [
+  "toolkit/pipelines/fragments/fragment-fn.lisp": [
    "@pipelines/fragments/fragment-fn.lisp",
    "4b9e158c798d09dff516f24cb1b9ee2ddc59f0f9a9bcc5cbfc787b9918e5396e"
   ],
-  "pipelines/fragments/fragment-program.lisp": [
+  "toolkit/pipelines/fragments/fragment-program.lisp": [
    "@pipelines/fragments/fragment-program.lisp",
    "e9f8017505bfbdac18ccee27b9558d5c3ef3ad0bb1f136dccd2a007c1709284d"
   ],
-  "pipelines/fragments/fkey.lisp": [
+  "toolkit/pipelines/fragments/fkey.lisp": [
    "@pipelines/fragments/fkey.lisp",
    "e4fd5fb533b5c7150c625719bd47d1bd9e4446c2562b9ef51226e7738737ca99"
   ],
-  "pipelines/fragments/linearize.lisp": [
+  "toolkit/pipelines/fragments/linearize.lisp": [
    "@pipelines/fragments/linearize.lisp",
    "c25f17d64e5e6c07f3fe50394903c95f9ed9633d3371c81653172790a8ab8eee"
+  ],
+  "toolkit/wasm-analysis-tools.asd": [
+   "@wasm-analysis-tools.asd",
+   "915634548d05280a2d3d39b59e2db8418007c4334e4fc1b73d1fa3e8ad17d012"
   ]
  },
  "expected": {

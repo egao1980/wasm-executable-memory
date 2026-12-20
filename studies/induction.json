@@ -539,7 +539,7 @@
   ],
   "prior/baseline/ANALYZER.md": [
    "drivers/induction/prior/baseline/ANALYZER.md",
-   "f94e23273664657eb70506978d185e2035a129d9c65bb79869a98a4a5cfcff41"
+   "9602e33cf15eb4e30ae759f183e9dfbef80c69e4dd063a414c477e0775046c0d"
   ],
   "prior/baseline/README.md": [
    "fixtures/semantic-loops/README.md",
@@ -1345,153 +1345,157 @@
    "fixtures/induction/test.mjs",
    "e746454f922845a484222115b74bf429f580b29cadcde0c9d813f5f2a8a5ddb5"
   ],
-  "pipeline.lisp": [
-   "@pipeline.lisp",
-   "cd52715d388f4ee690947a56bd35f19d7d7a82d01252a699221873e0595fd3c3"
+  "toolkit/api/pipeline.lisp": [
+   "@api/pipeline.lisp",
+   "47c322a6b142494374559bee66141a4e61879a7eb32e5547903d9a46674cf204"
   ],
-  "api/induction.lisp": [
+  "toolkit/api/induction.lisp": [
    "@api/induction.lisp",
-   "4a89d81656803c833ff351e7b60b96a95cf349ab7e274a65c016671d1688561d"
+   "3fe43d4640bbe751779336bee8daa42ba997dfb4e7c6ddc09489ab2aa7e11c3d"
   ],
-  "pipelines/resize/fields-of.lisp": [
+  "toolkit/pipelines/resize/fields-of.lisp": [
    "@pipelines/resize/fields-of.lisp",
    "a9f3fdc649a98a354682c5b38fa2541b4afda3fa3e3db594f5a95a7f752bbda1"
   ],
-  "pipelines/blind/emit-module.lisp": [
+  "toolkit/pipelines/blind/emit-module.lisp": [
    "@pipelines/blind/emit-module.lisp",
    "8c3ef57b2f0f144bb48e06bce870b534c398a5028ec5a0261856d676cc9a5101"
   ],
-  "pipelines/heldout/anon-scan.lisp": [
+  "toolkit/pipelines/heldout/anon-scan.lisp": [
    "@pipelines/heldout/anon-scan.lisp",
    "b9d80868d53f6aaa3de908f2d578ed1cc44b25fb9ca41293db412ef32c30bf5a"
   ],
-  "pipelines/heldout/mod-fields.lisp": [
+  "toolkit/pipelines/heldout/mod-fields.lisp": [
    "@pipelines/heldout/mod-fields.lisp",
    "32e5d0aae2372981f12d278a7e0780bedf6ab3129142dce082a5b54207aec502"
   ],
-  "pipelines/procedures/occ.lisp": [
+  "toolkit/pipelines/procedures/occ.lisp": [
    "@pipelines/procedures/occ.lisp",
    "8a1726aef0204ea42410131ebd1b74151dfa6d0f1e18086d643defcbfeffe8cf"
   ],
-  "pipelines/procedures/curve-panel.lisp": [
+  "toolkit/pipelines/procedures/curve-panel.lisp": [
    "@pipelines/procedures/curve-panel.lisp",
    "8acf3ccab90650c9bc2150c272c74c33d0d29d7c2f2f8b85b6edfbc2d1c080df"
   ],
-  "pipelines/procedures/mem-attr.lisp": [
+  "toolkit/pipelines/procedures/mem-attr.lisp": [
    "@pipelines/procedures/mem-attr.lisp",
    "51162ff1c333c398f29e06ed6a217c3e33e5a8079aed29d00b540c0ab10ed630"
   ],
-  "pipelines/procedures/p-type.lisp": [
+  "toolkit/pipelines/procedures/p-type.lisp": [
    "@pipelines/procedures/p-type.lisp",
    "29e0c4a9ba052824f96cd72cb1b2ba22338859ca5092efcc7c126b42bb65c949"
   ],
-  "pipelines/procedures/p-row.lisp": [
+  "toolkit/pipelines/procedures/p-row.lisp": [
    "@pipelines/procedures/p-row.lisp",
    "8af45805b1f03ee90531afd254ffa546cab93ea6322737e6fee332ab294987f2"
   ],
-  "pipelines/procedures/p-gather.lisp": [
+  "toolkit/pipelines/procedures/p-gather.lisp": [
    "@pipelines/procedures/p-gather.lisp",
    "7f59223a3e248eb733c4dc9e9f0a18edd95277d13cfd7ae275b49d47be37d399"
   ],
-  "pipelines/procedures/p-provider.lisp": [
+  "toolkit/pipelines/procedures/p-provider.lisp": [
    "@pipelines/procedures/p-provider.lisp",
    "0b47e99a32e31ed70bc04dd3896ae8306109662ff3d63b5dc1c3334a97942591"
   ],
-  "pipelines/procedures/p-load.lisp": [
+  "toolkit/pipelines/procedures/p-load.lisp": [
    "@pipelines/procedures/p-load.lisp",
    "aa999a19bae2d7d05abd5ca7e0f19e79c451a962a4e6e702c24d626a8055fcb1"
   ],
-  "pipelines/procedures/p-instrument.lisp": [
+  "toolkit/pipelines/procedures/p-instrument.lisp": [
    "@pipelines/procedures/p-instrument.lisp",
    "75a26bba6b8b8193d5dd98694cd55c88d2b923208dd995a978d5231572d23688"
   ],
-  "pipelines/semantic/sx-type.lisp": [
+  "toolkit/pipelines/semantic/sx-type.lisp": [
    "@pipelines/semantic/sx-type.lisp",
    "8ee0194a8363e21f70ad105a7d305993cd08fcaab71959cb1f040aa01cb3d8a2"
   ],
-  "pipelines/semantic/sx-read.lisp": [
+  "toolkit/pipelines/semantic/sx-read.lisp": [
    "@pipelines/semantic/sx-read.lisp",
    "74e6e67ba6d271a31955b21b36ffc5e08e0bf8094acc8cee2bef9396caf5f1ba"
   ],
-  "pipelines/semantic/sx-locate.lisp": [
+  "toolkit/pipelines/semantic/sx-locate.lisp": [
    "@pipelines/semantic/sx-locate.lisp",
    "35e56232877bf935bc4c95919fde1d3e3ae78651f47578d54f66acce39a9d9cd"
   ],
-  "pipelines/semantic/sx-select.lisp": [
+  "toolkit/pipelines/semantic/sx-select.lisp": [
    "@pipelines/semantic/sx-select.lisp",
    "f02918dc0fde1431662d12c5fa96e65944cbb8812739d342275e89cf66adab73"
   ],
-  "pipelines/semantic/sx-name.lisp": [
+  "toolkit/pipelines/semantic/sx-name.lisp": [
    "@pipelines/semantic/sx-name.lisp",
    "941320e6739e2dab4aa0b8edaad7711e62b44db7a3c12f0fc2fbf678f50b0136"
   ],
-  "pipelines/semantic/sx-demo.lisp": [
+  "toolkit/pipelines/semantic/sx-demo.lisp": [
    "@pipelines/semantic/sx-demo.lisp",
    "edc8f04e1d692335f90689b45423ababf8a472830af21fd7a4a041aeca395fc8"
   ],
-  "pipelines/families/fx-mask.lisp": [
+  "toolkit/pipelines/families/fx-mask.lisp": [
    "@pipelines/families/fx-mask.lisp",
    "d263168ccb13b8fafac2996f8bef0a8b33819b799f30a9404234fb78f12f8593"
   ],
-  "pipelines/families/fx-locate.lisp": [
+  "toolkit/pipelines/families/fx-locate.lisp": [
    "@pipelines/families/fx-locate.lisp",
    "92c96e24b490ac027ed02ce6ff05bec1cafc727accd9f76d9715767b15ef1b95"
   ],
-  "pipelines/families/fx-select.lisp": [
+  "toolkit/pipelines/families/fx-select.lisp": [
    "@pipelines/families/fx-select.lisp",
    "8832f4f30cdf35d5b095ade1ab35eb7e95d262d3fafb28d99b1f84a84b202e9f"
   ],
-  "pipelines/families/fx-name.lisp": [
+  "toolkit/pipelines/families/fx-name.lisp": [
    "@pipelines/families/fx-name.lisp",
    "a998fe768950ac27a40734049d06be827a9a10c0a1fb8268705c3641e83b56d3"
   ],
-  "pipelines/families/fx-link.lisp": [
+  "toolkit/pipelines/families/fx-link.lisp": [
    "@pipelines/families/fx-link.lisp",
    "9a8df038dd40ba8aee83163e5d348abe8db7904694bfcb3b970bcd3883eee47d"
   ],
-  "pipelines/families/fx-verify-lift.lisp": [
+  "toolkit/pipelines/families/fx-verify-lift.lisp": [
    "@pipelines/families/fx-verify-lift.lisp",
    "dad22fa47f00fb0c7cf549f64c9e7fc9aeca73f5a608f91ca20a5c4c13f5a8e7"
   ],
-  "pipelines/induction/u-source.lisp": [
+  "toolkit/pipelines/induction/u-source.lisp": [
    "@pipelines/induction/u-source.lisp",
    "a64698e2bbbcd5e1f66ce5f65bdcf78dce8c9fddd4f4612bf86c8d4f6c8c6320"
   ],
-  "pipelines/induction/u-bindings.lisp": [
+  "toolkit/pipelines/induction/u-bindings.lisp": [
    "@pipelines/induction/u-bindings.lisp",
    "4b3d5703bfca3b1f6049662df8c9523c69cd876a0602e8465f993b555b58e303"
   ],
-  "pipelines/induction/u-locate.lisp": [
+  "toolkit/pipelines/induction/u-locate.lisp": [
    "@pipelines/induction/u-locate.lisp",
    "20d7290d820f6cfd9cf64e878002fd55fea5c679c82993ea0ed7593e4875ad41"
   ],
-  "pipelines/induction/u-select.lisp": [
+  "toolkit/pipelines/induction/u-select.lisp": [
    "@pipelines/induction/u-select.lisp",
    "8a5b02f7e91da7450f9a124e44d14e4dde11c5e4dade28a99da6c750e05cc682"
   ],
-  "pipelines/induction/u-fixed.lisp": [
+  "toolkit/pipelines/induction/u-fixed.lisp": [
    "@pipelines/induction/u-fixed.lisp",
    "1bbfeababedca70b8e0a68433dcf34ccbb71ce9e514d59ba6d36320df96b2ca2"
   ],
-  "pipelines/induction/u-kernel.lisp": [
+  "toolkit/pipelines/induction/u-kernel.lisp": [
    "@pipelines/induction/u-kernel.lisp",
    "693118990df96e6f96ccf6924866fc546fcbf2b4871bd474991c449d8eaa7646"
   ],
-  "pipelines/induction/u-link.lisp": [
+  "toolkit/pipelines/induction/u-link.lisp": [
    "@pipelines/induction/u-link.lisp",
    "e254e5e8dfa18430e48f96429b0c6435f6424e0ac9fa70eaf1f0e1c52ceab397"
   ],
-  "pipelines/induction/u-raw-view.lisp": [
+  "toolkit/pipelines/induction/u-raw-view.lisp": [
    "@pipelines/induction/u-raw-view.lisp",
    "7f75afe795069fa63ed9adfa514409e11c23004a7ba8cb938333dd465a9a42d1"
   ],
-  "pipelines/induction/u-check-body.lisp": [
+  "toolkit/pipelines/induction/u-check-body.lisp": [
    "@pipelines/induction/u-check-body.lisp",
    "18d8182d0b9ce96749a6cfcd9e2ee7580a2a9b950b715c369a5a593c9a65946b"
   ],
-  "pipelines/induction/u-only.lisp": [
+  "toolkit/pipelines/induction/u-only.lisp": [
    "@pipelines/induction/u-only.lisp",
    "e30e62c065a71aafc6fdfcd0b554c5ddbf6a6df239867d3fb7a4de982cc97b38"
+  ],
+  "toolkit/wasm-analysis-tools.asd": [
+   "@wasm-analysis-tools.asd",
+   "915634548d05280a2d3d39b59e2db8418007c4334e4fc1b73d1fa3e8ad17d012"
   ]
  },
  "expected": {

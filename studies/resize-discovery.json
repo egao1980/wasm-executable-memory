@@ -30,7 +30,7 @@
   ],
   "REPRODUCE.md": [
    "drivers/resize-discovery/REPRODUCE.md",
-   "cc686d92a061cdf678f10ffb32db6c0f4c77faf18d860de501dd8c86d74ca01e"
+   "49535a4fe6e6d875a1ec6faf878e0cd53b94102bfb239909e76ef24ffe04542d"
   ],
   "functions.tsv": [
    "fixtures/resize-discovery/functions.tsv",
@@ -56,37 +56,41 @@
    "fixtures/resize-discovery/verify.mjs",
    "f0fc37c81808dcae9b2560c1e9c3aa06857c699b85484a26edba011e3aafe30d"
   ],
-  "pipeline.lisp": [
-   "@pipeline.lisp",
-   "cd52715d388f4ee690947a56bd35f19d7d7a82d01252a699221873e0595fd3c3"
+  "toolkit/api/pipeline.lisp": [
+   "@api/pipeline.lisp",
+   "47c322a6b142494374559bee66141a4e61879a7eb32e5547903d9a46674cf204"
   ],
-  "api/resize.lisp": [
+  "toolkit/api/resize.lisp": [
    "@api/resize.lisp",
-   "7cd8362c194798a67d26a056835806bc5443c102a9c54c5ad7e7e173adfa6ca9"
+   "9e16935431cc6efe1ee55ba6d9e0ebc175f92726d22cf7504883998bd8fa12a9"
   ],
-  "pipelines/resize/fields-of.lisp": [
+  "toolkit/pipelines/resize/fields-of.lisp": [
    "@pipelines/resize/fields-of.lisp",
    "a9f3fdc649a98a354682c5b38fa2541b4afda3fa3e3db594f5a95a7f752bbda1"
   ],
-  "pipelines/resize/direct-calls.lisp": [
+  "toolkit/pipelines/resize/direct-calls.lisp": [
    "@pipelines/resize/direct-calls.lisp",
    "e865dcdfd325d83b09e0a8c7340d1c77c3b6c3d4b9690ece837c3aa86c609c36"
   ],
-  "pipelines/resize/ids-for.lisp": [
+  "toolkit/pipelines/resize/ids-for.lisp": [
    "@pipelines/resize/ids-for.lisp",
    "6035afe4c0760c57d66f1f1f8a9e3f33d6f2b9c15901367e503e4dd925669d05"
   ],
-  "pipelines/resize/emit-module.lisp": [
+  "toolkit/pipelines/resize/emit-module.lisp": [
    "@pipelines/resize/emit-module.lisp",
    "1ff3cef2cc51baadec99096d2333ba81ef6d8c48fe10077dd14bc68314ed3907"
   ],
-  "pipelines/resize/extract-set.lisp": [
+  "toolkit/pipelines/resize/extract-set.lisp": [
    "@pipelines/resize/extract-set.lisp",
    "a4c8194758da4c0bd26d4ebf0c3f9ce158419f663daab5175f16f0f1dbdd4dcb"
   ],
-  "pipelines/resize/load-artifact.lisp": [
+  "toolkit/pipelines/resize/load-artifact.lisp": [
    "@pipelines/resize/load-artifact.lisp",
    "751f233848db0708e98f0ae189816237da8450e252a06f0c9411371f5d0959f9"
+  ],
+  "toolkit/wasm-analysis-tools.asd": [
+   "@wasm-analysis-tools.asd",
+   "915634548d05280a2d3d39b59e2db8418007c4334e4fc1b73d1fa3e8ad17d012"
   ]
  },
  "expected": {

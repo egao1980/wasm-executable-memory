@@ -6,11 +6,9 @@ This notebook is the build input. The launcher extracts the Lisp blocks and runs
 
 ```lisp
 (require :asdf)
-(asdf:load-system "wasm-backend-lisp")
-(asdf:load-system "logic-backend-datalog")
-(load "pipeline.lisp")
-(load "api/contracts.lisp")
-(in-package #:wasm-analysis.contracts)
+(asdf:load-asd (truename "toolkit/wasm-analysis-tools.asd"))
+(asdf:load-system "wasm-analysis-tools/contracts")
+(in-package #:wasm-analysis-tools/contracts)
 ```
 
 ## Read, validate and emit Wasm

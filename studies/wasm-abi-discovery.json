@@ -66,7 +66,7 @@
   ],
   "challenge.lisp": [
    "fixtures/wasm-abi-discovery/challenge.lisp",
-   "c77a1eccb42b0cd299ee8248e1022895fb29d5491203b01d2a95ac2f6c66219b"
+   "8c88a8b39367cec32106b05601a049362d724a7fbd4bdff28fe502bfe12212e7"
   ],
   "cl-repo.lock": [
    "fixtures/wasm-abi-discovery/cl-repo.lock",
@@ -126,7 +126,7 @@
   ],
   "run.lisp": [
    "fixtures/wasm-abi-discovery/run.lisp",
-   "6cc6ae125e8ff14854a6b690a2523904ca12f8b6466c3c9c38a741e4d275ac17"
+   "dfa138e39a6fcb895cd958d9e05b21c30005f9fe6310847859d2615e1f2cfe8e"
   ],
   "sources.txt": [
    "fixtures/wasm-loop-reuse/sources.txt",
@@ -140,33 +140,37 @@
    "fixtures/wasm-abi-discovery/wasm-retrieval-run.asd",
    "76b195c1bc5d89fd0ece53d14e5d36b26ade17f2aeaf425803e2154f0cd03763"
   ],
-  "pipeline.lisp": [
-   "@pipeline.lisp",
-   "cd52715d388f4ee690947a56bd35f19d7d7a82d01252a699221873e0595fd3c3"
+  "toolkit/api/pipeline.lisp": [
+   "@api/pipeline.lisp",
+   "47c322a6b142494374559bee66141a4e61879a7eb32e5547903d9a46674cf204"
   ],
-  "api/abi.lisp": [
+  "toolkit/api/abi.lisp": [
    "@api/abi.lisp",
-   "8e83d1a4d9f6cc43202812c5a43a77e257271188589482de04837743e6ffc66d"
+   "0b5cc405de3677c5d53d9007f2e65a901ba74ed1e88647bf011ad298dac23fec"
   ],
-  "pipelines/abi/base.lisp": [
+  "toolkit/pipelines/abi/base.lisp": [
    "@pipelines/abi/base.lisp",
    "bb9eb0f22c23be534bd52528fa663d44165bc330898040acc4bde49769134446"
   ],
-  "pipelines/abi/discovery.lisp": [
+  "toolkit/pipelines/abi/discovery.lisp": [
    "@pipelines/abi/discovery.lisp",
    "61e5589686b66c4e9e98bbd192ca38d5ad622d56c529a4ff6980eeb750cd637b"
   ],
-  "pipelines/abi/profiles.lisp": [
+  "toolkit/pipelines/abi/profiles.lisp": [
    "@pipelines/abi/profiles.lisp",
    "25a894100ccea2d11cec14f7966670bd0ae66f986b482ceb27d92eed211645d3"
   ],
-  "pipelines/abi/solve.lisp": [
+  "toolkit/pipelines/abi/solve.lisp": [
    "@pipelines/abi/solve.lisp",
    "c7940de2531f76616043267402e2f7ebca7365cb4770736476e0a638447f7f74"
   ],
-  "pipelines/abi/evaluate.lisp": [
+  "toolkit/pipelines/abi/evaluate.lisp": [
    "@pipelines/abi/evaluate.lisp",
    "a30a1a29e833088ae0eee9e1e1fd0176037eab6fa456e2917fe0fb9b7e0265ef"
+  ],
+  "toolkit/wasm-analysis-tools.asd": [
+   "@wasm-analysis-tools.asd",
+   "915634548d05280a2d3d39b59e2db8418007c4334e4fc1b73d1fa3e8ad17d012"
   ]
  },
  "expected": {

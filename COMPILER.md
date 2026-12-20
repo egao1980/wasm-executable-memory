@@ -4,8 +4,6 @@ The pinned Common Lisp [active synthesis API](verification/tools/api/active.lisp
 
 ```lisp
 (require :asdf)
-(asdf:load-system "wasm-backend-lisp")
-(asdf:load-system "logic-backend-datalog")
-(load "verification/tools/pipeline.lisp")
-(load "verification/tools/api/active.lisp")
+(asdf:load-asd (truename "verification/tools/wasm-analysis-tools.asd"))
+(asdf:load-system "wasm-analysis-tools/active")
 ```

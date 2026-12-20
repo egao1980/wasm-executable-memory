@@ -18,7 +18,7 @@
  "files": {
   "README.md": [
    "drivers/wasm-reuse/README.md",
-   "f3368fecdca5b6b0e5da3d00bf722f2853f0b33b62ddddc9dd23d6456e5ce39b"
+   "71a3114c55fba4edea5fbed78a3cba0bfc218f511dcc044f90906ba3d1116679"
   ],
   "inline.c": [
    "fixtures/wasm-reuse/inline.c",
@@ -40,17 +40,21 @@
    "fixtures/wasm-reuse/verify.mjs",
    "0d8ad19c2522a4090a13234bf772c2fa9a7857af5b46f7e03d15c49bdbe4142d"
   ],
-  "pipeline.lisp": [
-   "@pipeline.lisp",
-   "cd52715d388f4ee690947a56bd35f19d7d7a82d01252a699221873e0595fd3c3"
+  "toolkit/api/pipeline.lisp": [
+   "@api/pipeline.lisp",
+   "47c322a6b142494374559bee66141a4e61879a7eb32e5547903d9a46674cf204"
   ],
-  "api/extraction.lisp": [
+  "toolkit/api/extraction.lisp": [
    "@api/extraction.lisp",
-   "3077e43923c7f2c7fe7a8e99321c7bc398ac5fa07c39e5a93f89aa095d9cb0d5"
+   "dda46fc11ce24cfcda9234b45dccf0c8d7e8bcbae732af5b10adca212dd997f1"
   ],
-  "pipelines/extraction/reload-example.lisp": [
+  "toolkit/pipelines/extraction/reload-example.lisp": [
    "@pipelines/extraction/reload-example.lisp",
    "ca015860a11ae2e73355c6ce12ad8ccd89073c9e3f0b88b403aaeea8a268688b"
+  ],
+  "toolkit/wasm-analysis-tools.asd": [
+   "@wasm-analysis-tools.asd",
+   "915634548d05280a2d3d39b59e2db8418007c4334e4fc1b73d1fa3e8ad17d012"
   ]
  },
  "expected": {

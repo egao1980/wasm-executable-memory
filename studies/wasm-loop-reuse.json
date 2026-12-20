@@ -118,7 +118,7 @@
   ],
   "run.lisp": [
    "fixtures/wasm-loop-reuse/run.lisp",
-   "1b0ffa539e35e60ef5e92ba48a98097506ef393c8539bbc060492b7d87a1179e"
+   "0fda80db083874efa1ecd0ac7e45059c96737dc9b73024ce0878d8d0ba3bc17c"
   ],
   "sources.txt": [
    "fixtures/wasm-loop-reuse/sources.txt",
@@ -788,49 +788,53 @@
    "fixtures/wasm-loop-reuse/wasm-retrieval-run.asd",
    "76b195c1bc5d89fd0ece53d14e5d36b26ade17f2aeaf425803e2154f0cd03763"
   ],
-  "pipeline.lisp": [
-   "@pipeline.lisp",
-   "cd52715d388f4ee690947a56bd35f19d7d7a82d01252a699221873e0595fd3c3"
+  "toolkit/api/pipeline.lisp": [
+   "@api/pipeline.lisp",
+   "47c322a6b142494374559bee66141a4e61879a7eb32e5547903d9a46674cf204"
   ],
-  "api/loops.lisp": [
+  "toolkit/api/loops.lisp": [
    "@api/loops.lisp",
-   "1a96c1c04b1a6b58b3413530b293a2e9dedad0781e49236c6ff801b0d3203f9f"
+   "c4f6eaaf667e24eee2570e24e00f8bdcc0410acc129610f1fb975822217d355c"
   ],
-  "pipelines/embeddings/client.lisp": [
+  "toolkit/pipelines/embeddings/client.lisp": [
    "@pipelines/embeddings/client.lisp",
    "97edd6c8b045a37912c29d08e18b8657aa87f624a614add10fb695f2a3f91c0e"
   ],
-  "pipelines/loops/corpus.lisp": [
+  "toolkit/pipelines/loops/corpus.lisp": [
    "@pipelines/loops/corpus.lisp",
    "a5500736cc7973fd987482e9cd32a20ff187c65cc8c3e56b029200d4165429d0"
   ],
-  "pipelines/loops/compile.lisp": [
+  "toolkit/pipelines/loops/compile.lisp": [
    "@pipelines/loops/compile.lisp",
    "685646a7d815550747aa47e6d26e8aff2d9c5a6161e1794b16a35e6adf0b29c8"
   ],
-  "pipelines/loops/transplant.lisp": [
+  "toolkit/pipelines/loops/transplant.lisp": [
    "@pipelines/loops/transplant.lisp",
    "cd4055ba58e18edb34b4421fea141bb43d5c8388605dd0eb941f4b6d77150497"
   ],
-  "pipelines/loops/embed.lisp": [
+  "toolkit/pipelines/loops/embed.lisp": [
    "@pipelines/loops/embed.lisp",
    "805c8dbfdf1b99fa9f03d1ce0314160707f14892120089a197cf7aefa3d75809"
   ],
-  "pipelines/loops/profile.lisp": [
+  "toolkit/pipelines/loops/profile.lisp": [
    "@pipelines/loops/profile.lisp",
    "7f36b2d763723209f5bf885d795c9d420140755f8995b1513badfc41ee53b7d2"
   ],
-  "pipelines/loops/rank.lisp": [
+  "toolkit/pipelines/loops/rank.lisp": [
    "@pipelines/loops/rank.lisp",
    "b672786114506240d0747c041805b949049cd91704ce4b24166893b5e2e85655"
   ],
-  "pipelines/loops/summary.lisp": [
+  "toolkit/pipelines/loops/summary.lisp": [
    "@pipelines/loops/summary.lisp",
    "66d20f155a1309dc9df297ab98835649b8595c7b40344a89ec3988e039dc47a2"
   ],
-  "pipelines/loops/runner.lisp": [
+  "toolkit/pipelines/loops/runner.lisp": [
    "@pipelines/loops/runner.lisp",
    "c5ac0eb4232451e590dd9a85cce08eb1710f39f230c7bc8160aa573125b2409f"
+  ],
+  "toolkit/wasm-analysis-tools.asd": [
+   "@wasm-analysis-tools.asd",
+   "915634548d05280a2d3d39b59e2db8418007c4334e4fc1b73d1fa3e8ad17d012"
   ]
  },
  "expected": {

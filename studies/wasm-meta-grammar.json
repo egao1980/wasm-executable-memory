@@ -31,11 +31,11 @@
  "files": {
   "README.md": [
    "fixtures/wasm-meta-grammar/README.md",
-   "d73d8bf2a1ab1c39fabdc802920eb16d08dbf6900acc7b8093ca2504b3fa3ea2"
+   "34b900bff391b6c768d2550ed389f9dd0cff4b04d39406a5c5c04196e4ed5846"
   ],
   "README.ru.md": [
    "fixtures/wasm-meta-grammar/README.ru.md",
-   "54a9627660a0e6a84294cd6e52f8a2a465cdf02de544c6dbb4f3fec74c612e4d"
+   "1f5b5c8584a6f9e54209fceeed67ce44e6e187bdf5b5febada4c5b451832a6f7"
   ],
   "SHA256SUMS": [
    "fixtures/wasm-meta-grammar/SHA256SUMS",
@@ -2139,7 +2139,7 @@
   ],
   "run.lisp": [
    "fixtures/wasm-meta-grammar/run.lisp",
-   "cd94fc8ff249fc836cce76d5cd3f594fe2fc9a5520d8ba2a9071b987b84fe9fd"
+   "78c91f30272a3e0cbee5c761f18c9f9617005c297f1c1031cc5832e4e7ca1b62"
   ],
   "scoring/extra-controls/s000.wasm": [
    "fixtures/wasm-recursive-abi/extra-controls/s000.wasm",
@@ -6361,49 +6361,53 @@
    "fixtures/wasm-meta-grammar/wasm-retrieval-run.asd",
    "76b195c1bc5d89fd0ece53d14e5d36b26ade17f2aeaf425803e2154f0cd03763"
   ],
-  "pipeline.lisp": [
-   "@pipeline.lisp",
-   "cd52715d388f4ee690947a56bd35f19d7d7a82d01252a699221873e0595fd3c3"
+  "toolkit/api/pipeline.lisp": [
+   "@api/pipeline.lisp",
+   "47c322a6b142494374559bee66141a4e61879a7eb32e5547903d9a46674cf204"
   ],
-  "api/meta.lisp": [
+  "toolkit/api/meta.lisp": [
    "@api/meta.lisp",
-   "d65f677ad314e614308a573290c24a08b3e6bf880cd0519baa7526744aca20be"
+   "35512a5fcc9136653ec7e168fd80ca7da7440e0a2625fdac3d914057cc334e54"
   ],
-  "pipelines/abi/base.lisp": [
+  "toolkit/pipelines/abi/base.lisp": [
    "@pipelines/abi/base.lisp",
    "bb9eb0f22c23be534bd52528fa663d44165bc330898040acc4bde49769134446"
   ],
-  "pipelines/meta/meter.lisp": [
+  "toolkit/pipelines/meta/meter.lisp": [
    "@pipelines/meta/meter.lisp",
    "3f8c056e57f8b97b12320e20effd0f48751bc1bff805be61d3a6066ff96d9697"
   ],
-  "pipelines/meta/observations.lisp": [
+  "toolkit/pipelines/meta/observations.lisp": [
    "@pipelines/meta/observations.lisp",
    "07f14afc1f7fbd866b85396de7ad880f205f8e9a89301a8d5825847573ff9ec5"
   ],
-  "pipelines/meta/collect.lisp": [
+  "toolkit/pipelines/meta/collect.lisp": [
    "@pipelines/meta/collect.lisp",
    "211af095cbd578f4b91fa6075b3b0483f15f310ca31148ff0514273b2e0d8236"
   ],
-  "pipelines/meta/induce.lisp": [
+  "toolkit/pipelines/meta/induce.lisp": [
    "@pipelines/meta/induce.lisp",
    "cec55f7543d9b8e018e7bdabf2389ab5a0546409fa5461b8c5d146e50ef37fcc"
   ],
-  "pipelines/meta/emit.lisp": [
+  "toolkit/pipelines/meta/emit.lisp": [
    "@pipelines/meta/emit.lisp",
    "d73a29d7babb21791ebf346fefd0e5cb850d00be5e5df2b5008c59c8a7c863c8"
   ],
-  "pipelines/meta/factor.lisp": [
+  "toolkit/pipelines/meta/factor.lisp": [
    "@pipelines/meta/factor.lisp",
    "fbe38170820bf229fa4f4b3517fcfec263773f7274ebfe471c223050a5d1b4b9"
   ],
-  "pipelines/meta/match.lisp": [
+  "toolkit/pipelines/meta/match.lisp": [
    "@pipelines/meta/match.lisp",
    "78dca5611980d473b9f8d283fac4a9aac7c036262058031376edf3f38d2639c4"
   ],
-  "pipelines/meta/search.lisp": [
+  "toolkit/pipelines/meta/search.lisp": [
    "@pipelines/meta/search.lisp",
    "b8c3132fd1ed1b67f05da211632a5f7532cae94d8f493386fe20ae82a93202d8"
+  ],
+  "toolkit/wasm-analysis-tools.asd": [
+   "@wasm-analysis-tools.asd",
+   "915634548d05280a2d3d39b59e2db8418007c4334e4fc1b73d1fa3e8ad17d012"
   ]
  },
  "expected": {

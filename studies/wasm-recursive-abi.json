@@ -26,11 +26,11 @@
  "files": {
   "README.md": [
    "fixtures/wasm-recursive-abi/README.md",
-   "c5637eae2a1c3da929e48f8777f51dbdb195aa0e8e891f407fd84d51bb45fa6a"
+   "985426279af469397612bb4f9b5fc1a0b90d5bd11217e91d50f467ddfd3a4ca6"
   ],
   "README.ru.md": [
    "fixtures/wasm-recursive-abi/README.ru.md",
-   "2aed2849210db9e6e3dc7e77a2622eb4ffa5d28f91bf6366c2b2e23f40231c99"
+   "f7846b766cf4d52a83290dc51f0443a32103d51500733af381a153cab6100c98"
   ],
   "SHA256SUMS": [
    "fixtures/wasm-recursive-abi/SHA256SUMS",
@@ -70,7 +70,7 @@
   ],
   "challenge.lisp": [
    "fixtures/wasm-recursive-abi/challenge.lisp",
-   "5c5fb2a63d5f4cf02541c3074df101c406274f7f9ad937e2bf3d7a679dbf4c8a"
+   "07de3cdf767d258f13dba10737ebbabe57803d866a273f67d6c834b9ebce1e56"
   ],
   "cl-repo.lock": [
    "fixtures/wasm-recursive-abi/cl-repo.lock",
@@ -126,7 +126,7 @@
   ],
   "run.lisp": [
    "fixtures/wasm-recursive-abi/run.lisp",
-   "6e88d93e8938a9213f9da95f33b35cee04d9660f4c1ea0ede14e3593391d6ca7"
+   "60c51f2f1efc010c2a91f0df2207cc8f235c5af95b9cdb1f72932b4680b25e6c"
   ],
   "sources.txt": [
    "fixtures/wasm-loop-reuse/sources.txt",
@@ -140,49 +140,53 @@
    "fixtures/wasm-recursive-abi/wasm-retrieval-run.asd",
    "76b195c1bc5d89fd0ece53d14e5d36b26ade17f2aeaf425803e2154f0cd03763"
   ],
-  "pipeline.lisp": [
-   "@pipeline.lisp",
-   "cd52715d388f4ee690947a56bd35f19d7d7a82d01252a699221873e0595fd3c3"
+  "toolkit/api/pipeline.lisp": [
+   "@api/pipeline.lisp",
+   "47c322a6b142494374559bee66141a4e61879a7eb32e5547903d9a46674cf204"
   ],
-  "api/recursive-abi.lisp": [
+  "toolkit/api/recursive-abi.lisp": [
    "@api/recursive-abi.lisp",
-   "82462e950f52f59ebb35f53f56e73487ce6f546e10d13fc7a86b0c61656ee06a"
+   "b0b259cb1f4c7acec65cd5fcd48f50f5ddf92579a11da72768511378d6c0e0ed"
   ],
-  "pipelines/abi/base.lisp": [
+  "toolkit/pipelines/abi/base.lisp": [
    "@pipelines/abi/base.lisp",
    "bb9eb0f22c23be534bd52528fa663d44165bc330898040acc4bde49769134446"
   ],
-  "pipelines/abi/discovery.lisp": [
+  "toolkit/pipelines/abi/discovery.lisp": [
    "@pipelines/abi/discovery.lisp",
    "61e5589686b66c4e9e98bbd192ca38d5ad622d56c529a4ff6980eeb750cd637b"
   ],
-  "pipelines/abi/solve.lisp": [
+  "toolkit/pipelines/abi/solve.lisp": [
    "@pipelines/abi/solve.lisp",
    "c7940de2531f76616043267402e2f7ebca7365cb4770736476e0a638447f7f74"
   ],
-  "pipelines/abi/profiles.lisp": [
+  "toolkit/pipelines/abi/profiles.lisp": [
    "@pipelines/abi/profiles.lisp",
    "25a894100ccea2d11cec14f7966670bd0ae66f986b482ceb27d92eed211645d3"
   ],
-  "pipelines/recursive-abi/emit.lisp": [
+  "toolkit/pipelines/recursive-abi/emit.lisp": [
    "@pipelines/recursive-abi/emit.lisp",
    "3da13119f27bfc4c4c7b712c2f5648f9aecb7efc1f038742437e4d143099a629"
   ],
-  "pipelines/recursive-abi/observe.lisp": [
+  "toolkit/pipelines/recursive-abi/observe.lisp": [
    "@pipelines/recursive-abi/observe.lisp",
    "4398031fb8acca4f94cb8a6cd3808c6a023d8b0f507b0050930f04a1a203321f"
   ],
-  "pipelines/recursive-abi/rules.lisp": [
+  "toolkit/pipelines/recursive-abi/rules.lisp": [
    "@pipelines/recursive-abi/rules.lisp",
    "f97b7973e2a7ca62d2ec759ab808e0c7baa8b86a9572fdff1a3f39b71959b051"
   ],
-  "pipelines/recursive-abi/search.lisp": [
+  "toolkit/pipelines/recursive-abi/search.lisp": [
    "@pipelines/recursive-abi/search.lisp",
    "9a96b9841e9ddec2ba6c96da5ac64c34fadc5b23231e404a32db3e4cdf407e55"
   ],
-  "pipelines/recursive-abi/stress.lisp": [
+  "toolkit/pipelines/recursive-abi/stress.lisp": [
    "@pipelines/recursive-abi/stress.lisp",
    "74aa0d421a16b37848cc8d37c1b2b49328fc4a5469df2bed00a70e3da6f11772"
+  ],
+  "toolkit/wasm-analysis-tools.asd": [
+   "@wasm-analysis-tools.asd",
+   "915634548d05280a2d3d39b59e2db8418007c4334e4fc1b73d1fa3e8ad17d012"
   ]
  },
  "expected": {

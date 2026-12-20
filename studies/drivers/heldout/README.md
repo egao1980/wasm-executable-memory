@@ -55,11 +55,9 @@ The following is the experiment transcript for SBCL 2.6.11 in the pipeline packa
 
 ```lisp
 
-(asdf:load-system "wasm-backend-lisp")
-(asdf:load-system "logic-backend-datalog")
-(load "pipeline.lisp")
-(load "api/heldout.lisp")
-(in-package #:wasm-analysis.heldout)
+(asdf:load-asd (truename "toolkit/wasm-analysis-tools.asd"))
+(asdf:load-system "wasm-analysis-tools/heldout")
+(in-package #:wasm-analysis-tools/heldout)
 
 (defvar *fields* nil)
 (defparameter *out-dir* #p"./")

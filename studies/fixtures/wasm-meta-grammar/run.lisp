@@ -1,11 +1,7 @@
 (require :asdf)
-(asdf:load-asd (truename "wasm-retrieval-run.asd"))
-(asdf:load-system "wasm-retrieval-run")
-(progn
-  (load "pipeline.lisp")
-  (load "api/meta.lisp"))
-
-(in-package #:wasm-analysis.meta)
+(asdf:load-asd (truename "toolkit/wasm-analysis-tools.asd"))
+(asdf:load-system "wasm-analysis-tools/meta")
+(in-package #:wasm-analysis-tools/meta)
 (ensure-directories-exist "adapters/out")
 (m-load-assets)
 (format t "~&Observations ~s~%" (x-collect))

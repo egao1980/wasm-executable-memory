@@ -22,11 +22,9 @@ Start from the anonymous inbox in a scratch copy of this directory. Start SBCL w
 
 ```lisp
 
-(asdf:load-system "wasm-backend-lisp")
-(asdf:load-system "logic-backend-datalog")
-(load "pipeline.lisp")
-(load "api/blind.lisp")
-(in-package #:wasm-analysis.blind)
+(asdf:load-asd (truename "toolkit/wasm-analysis-tools.asd"))
+(asdf:load-system "wasm-analysis-tools/blind")
+(in-package #:wasm-analysis-tools/blind)
 
 (defvar *fields* nil)
 (defparameter *out-dir* #p"./")

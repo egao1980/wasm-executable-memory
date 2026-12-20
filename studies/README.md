@@ -1,18 +1,20 @@
 # Replaying 27 WebAssembly experiments
 
-[Русский](README.ru.md) · [Public toolkit](https://github.com/egao1980/wasm-analysis-tools/tree/cff37da1e7c9200f595c76e1a35b61d121051578) · [Counterexample study](../verification/README.md)
+[Русский](README.ru.md) · [Public toolkit](https://github.com/egao1980/wasm-analysis-tools/tree/ddf1e1dae0d1d5ef395e7d838ba3451f032a366f) · [Counterexample study](../verification/README.md)
 
 Start with **wasm-reuse** to recover a clamp function from stripped Wasm. Try **hierarchy** to build compositions from learned kernels, or **wasm-interface-discovery** to reproduce the substitutions that motivated formal checking.
 
 ## Use the analysis independently
 
-Each study loads a named Common Lisp package from the [toolkit API index](https://github.com/egao1980/wasm-analysis-tools/tree/cff37da1e7c9200f595c76e1a35b61d121051578/api). The drivers set up experiment data and call the package. The algorithms live in native Lisp sources. For example, the first study uses `wasm-analysis.extraction`. Try the following from the repository root without preparing a dataset.
+Each study loads an ASDF system and Common Lisp package with the same name. See the [toolkit API index](https://github.com/egao1980/wasm-analysis-tools/tree/ddf1e1dae0d1d5ef395e7d838ba3451f032a366f/api). The drivers set up experiment data and call the package. The algorithms live in native Lisp sources. For example, the first study uses `wasm-analysis-tools/extraction`. Try the following from the repository root without preparing a dataset.
 
 ```sh
 (cd verification/tools && cl-repo run -- sbcl --no-userinit --no-sysinit --script standalone.lisp)
 ```
 
-The replay uses the same source definitions as the ASDF systems. It loads only the selected package with each experiment's historical dependencies. Some studies still run V8 probes or invoke an external scoring script. All 27 manifests retain the execution steps and expected SHA-256 values from the [pre-refactor baseline](https://github.com/egao1980/wasm-executable-memory/tree/a384085be190dfcd4a14588fe47d23e4211be949/studies).
+Each manifest stages the ASDF definition and the selected API under `toolkit/`. The driver calls `asdf:load-system` on that module. For example, `(asdf:load-system "wasm-analysis-tools/extraction")` loads extraction in an image configured for the toolkit. The package definition tells ASDF which dependencies to load. The two ABI challenge generators load CL-PPCRE separately. Some studies still run V8 probes or invoke an external scoring script. All 27 manifests retain the execution steps and expected SHA-256 values from the [pre-refactor baseline](https://github.com/egao1980/wasm-executable-memory/tree/a384085be190dfcd4a14588fe47d23e4211be949/studies).
+
+Run `(cd verification/tools && sh check-modules.sh)` to check each module in a fresh SBCL process.
 
 ## Run a study
 
@@ -61,32 +63,32 @@ flowchart LR
 
 ## Catalog
 
-| Manifest | Common Lisp package | Files checked | Example result |
+| Manifest | ASDF system and package | Files checked | Example result |
 |---|---|---:|---|
-| [wasm-reuse](wasm-reuse.json) | [wasm-analysis.extraction](https://github.com/egao1980/wasm-analysis-tools/blob/cff37da1e7c9200f595c76e1a35b61d121051578/api/extraction.lisp) | 8 | [clamp8.wat](results/wasm-reuse/clamp8.wat) |
-| [resize-discovery](resize-discovery.json) | [wasm-analysis.resize](https://github.com/egao1980/wasm-analysis-tools/blob/cff37da1e7c9200f595c76e1a35b61d121051578/api/resize.lisp) | 11 | [channels.wat](results/resize-discovery/channels.wat) |
-| [wasm-cross-match](wasm-cross-match.json) | [wasm-analysis.match](https://github.com/egao1980/wasm-analysis-tools/blob/cff37da1e7c9200f595c76e1a35b61d121051578/api/match.lisp) | 14 | [pairs.tsv](results/wasm-cross-match/pairs.tsv) |
-| [wasm-fragments](wasm-fragments.json) | [wasm-analysis.fragments](https://github.com/egao1980/wasm-analysis-tools/blob/cff37da1e7c9200f595c76e1a35b61d121051578/api/fragments.lisp) | 13 | [coverage.json](results/wasm-fragments/coverage.json) |
-| [blind-study](blind-study.json) | [wasm-analysis.blind](https://github.com/egao1980/wasm-analysis-tools/blob/cff37da1e7c9200f595c76e1a35b61d121051578/api/blind.lisp) | 9 | [catalog.tsv](results/blind-study/catalog.tsv) |
-| [heldout](heldout.json) | [wasm-analysis.heldout](https://github.com/egao1980/wasm-analysis-tools/blob/cff37da1e7c9200f595c76e1a35b61d121051578/api/heldout.lisp) | 18 | [evidence.json](results/heldout/evidence.json) |
-| [incremental](incremental.json) | [wasm-analysis.incremental](https://github.com/egao1980/wasm-analysis-tools/blob/cff37da1e7c9200f595c76e1a35b61d121051578/api/incremental.lisp) | 23 | [evidence.json](results/incremental/evidence.json) |
-| [learning-curve](learning-curve.json) | [wasm-analysis.curve](https://github.com/egao1980/wasm-analysis-tools/blob/cff37da1e7c9200f595c76e1a35b61d121051578/api/curve.lisp) | 354 | [curve.csv](results/learning-curve/curve.csv) |
-| [procedures](procedures.json) | [wasm-analysis.procedures](https://github.com/egao1980/wasm-analysis-tools/blob/cff37da1e7c9200f595c76e1a35b61d121051578/api/procedures.lisp) | 270 | [measures.csv](results/procedures/measures.csv) |
-| [semantic-loops](semantic-loops.json) | [wasm-analysis.semantic](https://github.com/egao1980/wasm-analysis-tools/blob/cff37da1e7c9200f595c76e1a35b61d121051578/api/semantic.lisp) | 594 | [comparison.csv](results/semantic-loops/comparison.csv) |
-| [families](families.json) | [wasm-analysis.families](https://github.com/egao1980/wasm-analysis-tools/blob/cff37da1e7c9200f595c76e1a35b61d121051578/api/families.lisp) | 840 | [comparison.csv](results/families/comparison.csv) |
-| [induction](induction.json) | [wasm-analysis.induction](https://github.com/egao1980/wasm-analysis-tools/blob/cff37da1e7c9200f595c76e1a35b61d121051578/api/induction.lisp) | 1380 | [comparison.csv](results/induction/comparison.csv) |
-| [hierarchy](hierarchy.json) | [wasm-analysis.hierarchy](https://github.com/egao1980/wasm-analysis-tools/blob/cff37da1e7c9200f595c76e1a35b61d121051578/api/hierarchy.lisp) | 1849 | [comparison.csv](results/hierarchy/comparison.csv) |
-| [contracts](contracts.json) | [wasm-analysis.contracts](https://github.com/egao1980/wasm-analysis-tools/blob/cff37da1e7c9200f595c76e1a35b61d121051578/api/contracts.lisp) | 28 | [gray.proof.sexp](results/contracts/gray.proof.sexp) |
-| [discovery](discovery.json) | [wasm-analysis.discovery](https://github.com/egao1980/wasm-analysis-tools/blob/cff37da1e7c9200f595c76e1a35b61d121051578/api/discovery.lisp) | 56 | [staged.plan.sexp](results/discovery/staged.plan.sexp) |
-| [recursive](recursive.json) | [wasm-analysis.recursive](https://github.com/egao1980/wasm-analysis-tools/blob/cff37da1e7c9200f595c76e1a35b61d121051578/api/recursive.lisp) | 382 | [comparison.csv](results/recursive/comparison.csv) |
-| [cross-domain](cross-domain.json) | [wasm-analysis.cross-domain](https://github.com/egao1980/wasm-analysis-tools/blob/cff37da1e7c9200f595c76e1a35b61d121051578/api/cross-domain.lisp) | 1310 | [transfer.csv](results/cross-domain/transfer.csv) |
-| [semantic-retrieval](semantic-retrieval.json) | [wasm-analysis.retrieval](https://github.com/egao1980/wasm-analysis-tools/blob/cff37da1e7c9200f595c76e1a35b61d121051578/api/retrieval.lisp) | 637 | [totals.csv](results/semantic-retrieval/totals.csv) |
-| [active-synthesis](active-synthesis.json) | [wasm-analysis.active](https://github.com/egao1980/wasm-analysis-tools/blob/cff37da1e7c9200f595c76e1a35b61d121051578/api/active.lisp) | 110 | [stats.csv](results/active-synthesis/stats.csv) |
-| [learned-embeddings](learned-embeddings.json) | [wasm-analysis.embeddings](https://github.com/egao1980/wasm-analysis-tools/blob/cff37da1e7c9200f595c76e1a35b61d121051578/api/embeddings.lisp) | 20 | [queries-summary.csv](results/learned-embeddings/queries-summary.csv) |
-| [wasm-loop-reuse](wasm-loop-reuse.json) | [wasm-analysis.loops](https://github.com/egao1980/wasm-analysis-tools/blob/cff37da1e7c9200f595c76e1a35b61d121051578/api/loops.lisp) | 521 | [summary.csv](results/wasm-loop-reuse/summary.csv) |
-| [wasm-abi-discovery](wasm-abi-discovery.json) | [wasm-analysis.abi](https://github.com/egao1980/wasm-analysis-tools/blob/cff37da1e7c9200f595c76e1a35b61d121051578/api/abi.lisp) | 508 | [summary.csv](results/wasm-abi-discovery/summary.csv) |
-| [wasm-grammar-induction](wasm-grammar-induction.json) | [wasm-analysis.grammar](https://github.com/egao1980/wasm-analysis-tools/blob/cff37da1e7c9200f595c76e1a35b61d121051578/api/grammar.lisp) | 1012 | [summary.csv](results/wasm-grammar-induction/summary.csv) |
-| [wasm-recursive-abi](wasm-recursive-abi.json) | [wasm-analysis.recursive-abi](https://github.com/egao1980/wasm-analysis-tools/blob/cff37da1e7c9200f595c76e1a35b61d121051578/api/recursive-abi.lisp) | 1557 | [summary.csv](results/wasm-recursive-abi/summary.csv) |
-| [wasm-meta-grammar](wasm-meta-grammar.json) | [wasm-analysis.meta](https://github.com/egao1980/wasm-analysis-tools/blob/cff37da1e7c9200f595c76e1a35b61d121051578/api/meta.lisp) | 4 | [summary.csv](results/wasm-meta-grammar/summary.csv) |
-| [wasm-contract-induction](wasm-contract-induction.json) | [wasm-analysis.contracts-abi](https://github.com/egao1980/wasm-analysis-tools/blob/cff37da1e7c9200f595c76e1a35b61d121051578/api/contracts-abi.lisp) | 3 | [totals.csv](results/wasm-contract-induction/totals.csv) |
-| [wasm-interface-discovery](wasm-interface-discovery.json) | [wasm-analysis.interfaces](https://github.com/egao1980/wasm-analysis-tools/blob/cff37da1e7c9200f595c76e1a35b61d121051578/api/interfaces.lisp) | 5 | [scores.json](results/wasm-interface-discovery/scores.json) |
+| [wasm-reuse](wasm-reuse.json) | [wasm-analysis-tools/extraction](https://github.com/egao1980/wasm-analysis-tools/blob/ddf1e1dae0d1d5ef395e7d838ba3451f032a366f/api/extraction.lisp) | 8 | [clamp8.wat](results/wasm-reuse/clamp8.wat) |
+| [resize-discovery](resize-discovery.json) | [wasm-analysis-tools/resize](https://github.com/egao1980/wasm-analysis-tools/blob/ddf1e1dae0d1d5ef395e7d838ba3451f032a366f/api/resize.lisp) | 11 | [channels.wat](results/resize-discovery/channels.wat) |
+| [wasm-cross-match](wasm-cross-match.json) | [wasm-analysis-tools/match](https://github.com/egao1980/wasm-analysis-tools/blob/ddf1e1dae0d1d5ef395e7d838ba3451f032a366f/api/match.lisp) | 14 | [pairs.tsv](results/wasm-cross-match/pairs.tsv) |
+| [wasm-fragments](wasm-fragments.json) | [wasm-analysis-tools/fragments](https://github.com/egao1980/wasm-analysis-tools/blob/ddf1e1dae0d1d5ef395e7d838ba3451f032a366f/api/fragments.lisp) | 13 | [coverage.json](results/wasm-fragments/coverage.json) |
+| [blind-study](blind-study.json) | [wasm-analysis-tools/blind](https://github.com/egao1980/wasm-analysis-tools/blob/ddf1e1dae0d1d5ef395e7d838ba3451f032a366f/api/blind.lisp) | 9 | [catalog.tsv](results/blind-study/catalog.tsv) |
+| [heldout](heldout.json) | [wasm-analysis-tools/heldout](https://github.com/egao1980/wasm-analysis-tools/blob/ddf1e1dae0d1d5ef395e7d838ba3451f032a366f/api/heldout.lisp) | 18 | [evidence.json](results/heldout/evidence.json) |
+| [incremental](incremental.json) | [wasm-analysis-tools/incremental](https://github.com/egao1980/wasm-analysis-tools/blob/ddf1e1dae0d1d5ef395e7d838ba3451f032a366f/api/incremental.lisp) | 23 | [evidence.json](results/incremental/evidence.json) |
+| [learning-curve](learning-curve.json) | [wasm-analysis-tools/curve](https://github.com/egao1980/wasm-analysis-tools/blob/ddf1e1dae0d1d5ef395e7d838ba3451f032a366f/api/curve.lisp) | 354 | [curve.csv](results/learning-curve/curve.csv) |
+| [procedures](procedures.json) | [wasm-analysis-tools/procedures](https://github.com/egao1980/wasm-analysis-tools/blob/ddf1e1dae0d1d5ef395e7d838ba3451f032a366f/api/procedures.lisp) | 270 | [measures.csv](results/procedures/measures.csv) |
+| [semantic-loops](semantic-loops.json) | [wasm-analysis-tools/semantic](https://github.com/egao1980/wasm-analysis-tools/blob/ddf1e1dae0d1d5ef395e7d838ba3451f032a366f/api/semantic.lisp) | 594 | [comparison.csv](results/semantic-loops/comparison.csv) |
+| [families](families.json) | [wasm-analysis-tools/families](https://github.com/egao1980/wasm-analysis-tools/blob/ddf1e1dae0d1d5ef395e7d838ba3451f032a366f/api/families.lisp) | 840 | [comparison.csv](results/families/comparison.csv) |
+| [induction](induction.json) | [wasm-analysis-tools/induction](https://github.com/egao1980/wasm-analysis-tools/blob/ddf1e1dae0d1d5ef395e7d838ba3451f032a366f/api/induction.lisp) | 1380 | [comparison.csv](results/induction/comparison.csv) |
+| [hierarchy](hierarchy.json) | [wasm-analysis-tools/hierarchy](https://github.com/egao1980/wasm-analysis-tools/blob/ddf1e1dae0d1d5ef395e7d838ba3451f032a366f/api/hierarchy.lisp) | 1849 | [comparison.csv](results/hierarchy/comparison.csv) |
+| [contracts](contracts.json) | [wasm-analysis-tools/contracts](https://github.com/egao1980/wasm-analysis-tools/blob/ddf1e1dae0d1d5ef395e7d838ba3451f032a366f/api/contracts.lisp) | 28 | [gray.proof.sexp](results/contracts/gray.proof.sexp) |
+| [discovery](discovery.json) | [wasm-analysis-tools/discovery](https://github.com/egao1980/wasm-analysis-tools/blob/ddf1e1dae0d1d5ef395e7d838ba3451f032a366f/api/discovery.lisp) | 56 | [staged.plan.sexp](results/discovery/staged.plan.sexp) |
+| [recursive](recursive.json) | [wasm-analysis-tools/recursive](https://github.com/egao1980/wasm-analysis-tools/blob/ddf1e1dae0d1d5ef395e7d838ba3451f032a366f/api/recursive.lisp) | 382 | [comparison.csv](results/recursive/comparison.csv) |
+| [cross-domain](cross-domain.json) | [wasm-analysis-tools/cross-domain](https://github.com/egao1980/wasm-analysis-tools/blob/ddf1e1dae0d1d5ef395e7d838ba3451f032a366f/api/cross-domain.lisp) | 1310 | [transfer.csv](results/cross-domain/transfer.csv) |
+| [semantic-retrieval](semantic-retrieval.json) | [wasm-analysis-tools/retrieval](https://github.com/egao1980/wasm-analysis-tools/blob/ddf1e1dae0d1d5ef395e7d838ba3451f032a366f/api/retrieval.lisp) | 637 | [totals.csv](results/semantic-retrieval/totals.csv) |
+| [active-synthesis](active-synthesis.json) | [wasm-analysis-tools/active](https://github.com/egao1980/wasm-analysis-tools/blob/ddf1e1dae0d1d5ef395e7d838ba3451f032a366f/api/active.lisp) | 110 | [stats.csv](results/active-synthesis/stats.csv) |
+| [learned-embeddings](learned-embeddings.json) | [wasm-analysis-tools/embeddings](https://github.com/egao1980/wasm-analysis-tools/blob/ddf1e1dae0d1d5ef395e7d838ba3451f032a366f/api/embeddings.lisp) | 20 | [queries-summary.csv](results/learned-embeddings/queries-summary.csv) |
+| [wasm-loop-reuse](wasm-loop-reuse.json) | [wasm-analysis-tools/loops](https://github.com/egao1980/wasm-analysis-tools/blob/ddf1e1dae0d1d5ef395e7d838ba3451f032a366f/api/loops.lisp) | 521 | [summary.csv](results/wasm-loop-reuse/summary.csv) |
+| [wasm-abi-discovery](wasm-abi-discovery.json) | [wasm-analysis-tools/abi](https://github.com/egao1980/wasm-analysis-tools/blob/ddf1e1dae0d1d5ef395e7d838ba3451f032a366f/api/abi.lisp) | 508 | [summary.csv](results/wasm-abi-discovery/summary.csv) |
+| [wasm-grammar-induction](wasm-grammar-induction.json) | [wasm-analysis-tools/grammar](https://github.com/egao1980/wasm-analysis-tools/blob/ddf1e1dae0d1d5ef395e7d838ba3451f032a366f/api/grammar.lisp) | 1012 | [summary.csv](results/wasm-grammar-induction/summary.csv) |
+| [wasm-recursive-abi](wasm-recursive-abi.json) | [wasm-analysis-tools/recursive-abi](https://github.com/egao1980/wasm-analysis-tools/blob/ddf1e1dae0d1d5ef395e7d838ba3451f032a366f/api/recursive-abi.lisp) | 1557 | [summary.csv](results/wasm-recursive-abi/summary.csv) |
+| [wasm-meta-grammar](wasm-meta-grammar.json) | [wasm-analysis-tools/meta](https://github.com/egao1980/wasm-analysis-tools/blob/ddf1e1dae0d1d5ef395e7d838ba3451f032a366f/api/meta.lisp) | 4 | [summary.csv](results/wasm-meta-grammar/summary.csv) |
+| [wasm-contract-induction](wasm-contract-induction.json) | [wasm-analysis-tools/contracts-abi](https://github.com/egao1980/wasm-analysis-tools/blob/ddf1e1dae0d1d5ef395e7d838ba3451f032a366f/api/contracts-abi.lisp) | 3 | [totals.csv](results/wasm-contract-induction/totals.csv) |
+| [wasm-interface-discovery](wasm-interface-discovery.json) | [wasm-analysis-tools/interfaces](https://github.com/egao1980/wasm-analysis-tools/blob/ddf1e1dae0d1d5ef395e7d838ba3451f032a366f/api/interfaces.lisp) | 5 | [scores.json](results/wasm-interface-discovery/scores.json) |

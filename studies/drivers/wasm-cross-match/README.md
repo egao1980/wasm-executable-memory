@@ -25,11 +25,9 @@ Start in a scratch copy of the unpacked directory with wasm-protocol 0.18.0, was
 ### 1. Load and scan
 
 ```lisp
-(asdf:load-system "wasm-backend-lisp")
-(asdf:load-system "logic-backend-datalog")
-(load "pipeline.lisp")
-(load "api/match.lisp")
-(in-package #:wasm-analysis.match)
+(asdf:load-asd (truename "toolkit/wasm-analysis-tools.asd"))
+(asdf:load-system "wasm-analysis-tools/match")
+(in-package #:wasm-analysis-tools/match)
 (defparameter *source-bin* #p"squoosh_resize_bg.wasm")
 (defparameter *original* (stack-wasm:validate-module (stack-wasm:read-wasm *source-bin*)))
 (defparameter *fields* (rest (first (stack-wasm:wat-forms *original* :style :flat))))

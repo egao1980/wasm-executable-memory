@@ -1,11 +1,7 @@
 (require :asdf)
-(asdf:load-asd (truename "wasm-retrieval-run.asd"))
-(asdf:load-system "wasm-retrieval-run")
-(progn
-  (load "pipeline.lisp")
-  (load "api/grammar.lisp"))
-
-(in-package #:wasm-analysis.grammar)
+(asdf:load-asd (truename "toolkit/wasm-analysis-tools.asd"))
+(asdf:load-system "wasm-analysis-tools/grammar")
+(in-package #:wasm-analysis-tools/grammar)
 (dolist (path '("bank/out" "loose/out" "adapters/out" "oracle/out"))
  (ensure-directories-exist path))
 (m-load-assets)
