@@ -1,0 +1,28 @@
+
+("memory-core" 1236) 
+("replacement" 1286) {
+  entry: 't20',
+  y: 37,
+  hits: 3584,
+  calls: 4096,
+  generic: 10,
+  guarded: 7,
+  choice: 1,
+  objective: 'hot path expression operations plus two guard units',
+  fallback: 'fallback',
+  roots: 8,
+  fragments: 33,
+  verifiedExports: 41,
+  found: { name: 'k3', shortlist: 1, checked: 65536 },
+  collisionRejected: true,
+  firstBytes: 25863,
+  secondBytes: 26176
+}
+memory-core.wasm: OK
+memory-v1.wasm: OK
+memory-v2.wasm: OK
+replacement.wasm: OK
+memory-v1.json: OK
+memory-v2.json: OK
+checks/runtime.json: OK
+Both image generations reproduced.

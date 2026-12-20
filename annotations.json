@@ -1,0 +1,66 @@
+[
+  {
+    "id": "t04",
+    "title": "Linear light",
+    "domain": "Raster blending",
+    "file": "apps/p100-t04",
+    "entry": "apply",
+    "sha256": "16a698a9f565995a348d7b7e66734512ead48bfc4f042468a1197f3ece9327b8"
+  },
+  {
+    "id": "t09",
+    "title": "Complete kits available",
+    "domain": "Warehouse operations",
+    "file": "apps/p101-t09",
+    "entry": "apply",
+    "sha256": "7a1b59b0d2ad3c93160d7d598aa2c4134aa5b460204bd4a10b1c2888cf4651bf"
+  },
+  {
+    "id": "t14",
+    "title": "Find first line feed",
+    "domain": "Text processing",
+    "file": "apps/p102-t14",
+    "entry": "apply",
+    "sha256": "b2837f12df3fcf54c9b32d2b2d270be66adec89b507ba505ac4db89f059891f1"
+  },
+  {
+    "id": "t15",
+    "title": "Compare bytes ignoring ASCII case",
+    "domain": "Text processing",
+    "file": "apps/p103-t15",
+    "entry": "apply",
+    "sha256": "6c9416b786583a51514ffc6894367bc6e5d71f309d0559312db9cab6b5669a0e"
+  },
+  {
+    "id": "t19",
+    "title": "Steps to rectangular goal zone",
+    "domain": "Grid navigation",
+    "file": "apps/p104-t19",
+    "entry": "apply",
+    "sha256": "944af1659951f9e517a83c99468e609778ac7df37c6cacb32050978ed1e56e8e"
+  },
+  {
+    "id": "t20",
+    "title": "Cell address in tiled map storage",
+    "domain": "Grid navigation",
+    "file": "apps/p105-t20",
+    "entry": "apply",
+    "sha256": "4f69230b91725f650c1b303317c1b92572e1f249a1d7afdda7b3f725b1b17d70"
+  },
+  {
+    "id": "t24",
+    "title": "Narrow-loss bonus",
+    "domain": "Scorekeeping",
+    "file": "apps/p106-t24",
+    "entry": "apply",
+    "sha256": "b40667a2f0a8b66c890476d8f6cfd41e973063298d94a0288bbe0a82ac011c66"
+  },
+  {
+    "id": "t25",
+    "title": "Points remaining to reach capped win threshold",
+    "domain": "Scorekeeping",
+    "file": "apps/p107-t25",
+    "entry": "apply",
+    "sha256": "6a0bc4812b2827c41f009743d98bbefc88758bfd0e8387221a44713f60182f49"
+  }
+]
