@@ -1,12 +1,12 @@
 # Как повторить 27 экспериментов с WebAssembly
 
-[English](README.md) · [Каталог с результатами](README.md#catalog) · [Исходный код инструментов](https://github.com/egao1980/wasm-analysis-tools/tree/ddf1e1dae0d1d5ef395e7d838ba3451f032a366f) · [Проверка эквивалентности](../verification/README.ru.md)
+[English](README.md) · [Каталог с результатами](README.md#catalog) · [Исходный код инструментов](https://github.com/egao1980/wasm-analysis-tools/tree/fca5bd5ddee3e8b6ef9f2e4c2f4b97d6a648e1c6) · [Проверка эквивалентности](../verification/README.ru.md)
 
 Для первого запуска подойдёт **wasm-reuse**. Анализатор извлекает функцию ограничения диапазона из бинарного модуля без отладочных имён. В **hierarchy** он составляет программы из изученных фрагментов. В **wasm-interface-discovery** он восстанавливает интерфейсы и предлагает замены процедур.
 
 ## Как использовать библиотеку отдельно
 
-Для каждого эксперимента выделен [пакет Common Lisp](https://github.com/egao1980/wasm-analysis-tools/tree/ddf1e1dae0d1d5ef395e7d838ba3451f032a366f/api). Сценарий подготавливает входные данные и вызывает функции пакета. Реализации алгоритмов теперь находятся в файлах Lisp. Пример без экспериментальных данных можно запустить из корня репозитория.
+Для каждого эксперимента выделен [пакет Common Lisp](https://github.com/egao1980/wasm-analysis-tools/tree/fca5bd5ddee3e8b6ef9f2e4c2f4b97d6a648e1c6/api). Сценарий подготавливает входные данные и вызывает функции пакета. Реализации алгоритмов теперь находятся в файлах Lisp. Пример без экспериментальных данных можно запустить из корня репозитория.
 
 ```sh
 (cd verification/tools && cl-repo run -- sbcl --no-userinit --no-sysinit --script standalone.lisp)

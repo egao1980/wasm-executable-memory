@@ -1156,7 +1156,7 @@
   ],
   "toolkit/wasm-analysis-tools.asd": [
    "@wasm-analysis-tools.asd",
-   "915634548d05280a2d3d39b59e2db8418007c4334e4fc1b73d1fa3e8ad17d012"
+   "9263362db4943a2c3c37b9bb147f0b101e74542aaaaf03344256e9c82b2573b3"
   ]
  },
  "expected": {
